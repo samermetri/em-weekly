@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "4398963a9b4c1ce4ccbc384b08aa321a94457b9119ed183ceb10cb766c6a10e9",
+  "snapshotHash": "ebb6bb5b52a62e93d318f02d2017e11059a9edde283ceca0077226b5ea6f5b08",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -129,6 +129,7 @@
     "audit:daily-2026-11-25": 2,
     "audit:daily-2026-11-26": 2,
     "audit:daily-2026-11-27": 2,
+    "audit:daily-2026-11-28": 2,
     "audit:weekly-2026-11-02": 2,
     "audit:weekly-2026-11-09": 1,
     "issue:2024-06-17": 1,
@@ -138,7 +139,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 39
+    "state:publishing": 41
   },
-  "revisionFingerprint": "860f50326bd6ee06e08f5bf18e5e13c5"
+  "revisionFingerprint": "46a8ccdb1d9a532219ad6c58cb5edcd0"
 }
