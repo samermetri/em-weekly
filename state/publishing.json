@@ -1000,15 +1000,6 @@
       "discoveredDate": "2026-11-19"
     },
     {
-      "doi": "10.1542/peds.2026-079371",
-      "pmid": "43051248",
-      "reason": "Joint pediatric traumatic out-of-hospital circulatory-arrest statement NAEMSP/ACS-COT/ACEP/AAP: November 19 cache hint; indexed official AAP homepage confirms title/latest-policy listing. PubMed/DOI opens inaccessible; AAP direct homepage 500 SSO redirect, not bypassed. Distinct exact DOI/PMID indexed searches successfully empty/unrelated, not request failures. Co-publications PMID43055685 DOI10.1080/10903127.2026.2660751 and PMID43055713 DOI10.1016/j.annemergmed.2026.09.022 are ONE candidate. Verify earliest co-release, authors, complete reversible-cause priorities, CPR/epinephrine/airway/hemorrhage, transport/termination exceptions, certainty and corrections. Important unverified guidance holds date-eligible issue.\n\nNovember21: Indexed primary PubMed abstract and officialAAPcollection verifyNovember19release, authors and DOI. Abstract emphasizes reversiblecauses/hemorrhage, leastinvasive effectiveairway, indicateddecompression without empiricalbilateraldecompression when no suspectedthoracictrauma, relatively greater pediatricCPR/ventilationrole and lowerpriorityepinephrine. These highlights are not complete termination/transport criteria. Retrieve complete resource document, age/mechanismexceptions, certainty, earliestco-release and correctioncheck before publication; co-publications still ONEcandidate.\n\nNovember22: Primary indexed PubMed abstract re-retrieved; withholding criteria include injury incompatible with life, prolonged-arrest physical signs, or applicable advance orders. Full resource and complete discontinuation/transport/POCUS criteria remain unavailable; DOI/direct PubMed failed Internal Error/inaccessible or Cache miss. No unverified termination threshold published; important guidance hold retained.\n\nNovember23: Actual resource-document DOI open returned Internal Error/URLnotaccessible; direct PubMed returned one-line HHS shell. Distinct indexed primary PubMed abstract and officialAAPpolicy collection retrieved, confirming November19/authors/DOI. Complete transport/discontinuation/POCUS exceptions not recovered; retain important guidance hold and retrieve legal full resource document before publication. ExactDOIcorrection search retrieved original/collections only, not proof of no correction.\n\nNovember24: Resource DOI10.1080/10903127.2026.2660751 and directPubMed43055685 opens returnedInternalError/URLnotaccessible. Distinct indexedofficialAAPEmergencyMedicine/endorsement collections again verifyNovember19/title/authors/DOI; no complete resourcecriteria retrieved. Fulltransport/termination/POCUSexceptions remainpending; importantguidancehold preserved. Correctionquery returnedoriginal/collectionsonly, notproof ofabsence.\n\nNovember25: PRIMARY indexedPubMed43055685 abstract now retrieved complete15minuteCPR+reversiblecause-interventions andpossibleup-to30minute favorable-predictor language. These are not independently validated universalterminationcutoffs. ResourceDOI/directPubMedinaccessible; fullage/mechanism/POCUS/systemexceptions andcertainty still requirelegalresource appraisal. Keepimportantguidancehold; co-publicationsONEcandidate.",
-      "status": "needs-primary-review",
-      "sourceId": "pubmed-guidance",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43051248/",
-      "discoveredDate": "2026-11-20"
-    },
-    {
       "doi": "10.1093/bjsopen/zrag184",
       "pmid": "43050347",
       "reason": "Initial oesophageal-perforation management: indexed legal OUP full text https://academic.oup.com/bjsopen/article/10/6/zrag184/9090028?searchresult=1 retrieved and methods/tables/discussion inspected; direct OUP/PubMed inaccessible. Publisher history first-online November 18, cache non-electronic pubDate November 3. Verify earliest electronic/co-release before article. Adult atraumatic/iatrogenic cases, major trauma excluded; low GRADE, 49 studies, 83/39 survey participants. Repeat CT 64% below 75% consensus; empiric antifungal US applicability and blind-NG harm context need careful wording. Exact-DOI correction search retrieved original but did not establish complete correction/supersession history; no outcome-benefit claim.",
@@ -1218,7 +1209,7 @@
     {
       "doi": "10.1016/j.resuscitation.2026.111412",
       "pmid": "43098504",
-      "reason": "Reversed airflow during asynchronous volume-controlled ventilation in OHCA: cache metadata only. Potential direct ventilation safety relevance; independent exact-title primary PubMed indexed search succeeded empty. Retrieve legal primary abstract/full paper, earliest electronic date, design/sample, delivered ventilation/airflow effects and uncertainty, clinical harms, device/circuit context, corrections and whether findings change ED ventilation monitoring. Do not infer outcome benefit or change ventilator settings from title.",
+      "reason": "Reversed airflow during asynchronous volume-controlled ventilation in OHCA: cache metadata only. Potential direct ventilation safety relevance; independent exact-title primary PubMed indexed search succeeded empty. Retrieve legal primary abstract/full paper, earliest electronic date, design/sample, delivered ventilation/airflow effects and uncertainty, clinical harms, device/circuit context, corrections and whether findings change ED ventilation monitoring. Do not infer outcome benefit or change ventilator settings from title.\n\nNovember29: Current matching cache instead labels this exact PMID/DOI as MRI-Derived Spatial Patterns of Post-Cardiac Arrest Brain Injury, not reversed airflow. Preserve identifiers pending primary reconciliation. Airflow title now maps to PMID43098503/DOI10.1016/j.resuscitation.2026.111415 in discovery metadata; do not publish either from cache.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43098504/",
@@ -1250,34 +1241,79 @@
       "sourceId": "acog",
       "canonicalUrl": "https://www.rcog.org.uk/guidance/browse-all-guidance/scientific-impact-papers/diagnostic-biomarkers-for-predicting-adverse-early-pregnancy-outcomes-scientific-impact-paper-no-58/",
       "discoveredDate": "2026-11-28"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.11.031",
+      "pmid": "43103198",
+      "reason": "Sepsis response-team architecture systematic review: cache November21 hint only. Actual PubMed open InternalError/URLnotaccessible; distinct exact-title indexed primary search returned no matching target. Retrieve original earliest electronic date, included designs/patients, process and mortality effects with uncertainty, bias, harms and corrections. Assess clinical consequence; no team architecture benefit inferred from metadata.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43103198/",
+      "discoveredDate": "2026-11-29"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.11.009",
+      "pmid": "43103199",
+      "reason": "Modified versus standard Cunningham shoulder-reduction prospective randomized study: cache November20 hint only. Actual PubMed open InternalError/URLnotaccessible; distinct exact-title indexed search returned unrelated results. Retrieve primary randomization, population/sample, success rates/CIs, pain/analgesia/sedation, adverse events, earliest electronic date and corrections before selection.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43103199/",
+      "discoveredDate": "2026-11-29"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.11.018",
+      "pmid": "43103895",
+      "reason": "Emergency-physician regional-anesthesia complication cohort: cache November20 hint only. Actual primary PubMed open InternalError/URLnotaccessible. Retrieve legal original, earliest electronic release, cohort size/case mix, complication definitions/rates/CIs, follow-up/ascertainment, technique setting and corrections. Evaluate whether consequential safety evidence merits selection; metadata is not an appraisal. Distinct exact-DOI primary-domain indexed search returned no matching target.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43103895/",
+      "discoveredDate": "2026-11-29"
+    },
+    {
+      "doi": "10.1016/j.resuscitation.2026.111415",
+      "pmid": "43098503",
+      "reason": "Reversed airflow during asynchronous volume-controlled ventilation in OHCA: matching cache title/identifier pair conflicts with earlier queue label assigned to MRI-study PMID43098504. Actual target PubMed open inaccessible; distinct indexed primary title query retrieved older 2018/2024 physiological work, not target. Verify all identifiers, earliest electronic date, design/sample, measured airflow/ventilation, uncertainty, clinical harms and corrections. Do not import old-study effects or change ventilator settings from metadata.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43098503/",
+      "discoveredDate": "2026-11-29"
+    },
+    {
+      "doi": null,
+      "pmid": null,
+      "reason": "SMFM Checklist for initial management of amniotic fluid embolism, Updated2026: official directory and indexed primary summary inspected; original page request failed UnexpectedStatusCode. Summary explicitly lists a Correction Statement and says terminology revisions align with ACLS, replacing2021 checklist. Exact earliest electronic release and actual correction not retrieved; search engine age label is not a verified date. Retrieve original and correction legally, check maternal resuscitation/delivery/hemorrhage details and substantive changes. Retrospective-only if before October19; no backfill-state change or treatment instructions from unavailable correction.",
+      "status": "held",
+      "sourceId": "acog",
+      "canonicalUrl": "https://publications.smfm.org/publications/636-society-for-maternal-fetal-medicine-special-statement-checklist/",
+      "discoveredDate": "2026-11-29"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "November28 partial: 371 unique cache candidates screened in pages<=100; snapshot 2026-11-27T18:08:08.932444+00:00, EDAT2026-10-17\u20132026-11-27. Required recovery2026-09-27\u20132026-11-28 not covered. search_service.open E-utilities and identical-query official PubMed HTML each Internal Error/URL not accessible. successfulThrough unchanged; see daily-2026-11-28.",
+      "lastError": "November29 partial: 380 unique matching-cache candidates screened in pages<=100; snapshot 2026-11-28T16:49:11.583480+00:00, EDAT2026-10-17\u20132026-11-28. Required recovery2026-09-27\u20132026-11-29 not covered. search_service.open E-utilities and identical-query official HTML each Internal Error/URL not accessible. successfulThrough unchanged; see daily-2026-11-29.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-11-28T10:10:32Z",
+      "lastAttemptAt": "2026-11-29T10:05:08Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "November28 partial: 205 unique cache candidates screened in pages<=100; snapshot 2026-11-27T18:08:09.465680+00:00, EDAT2026-10-17\u20132026-11-27. Required recovery2026-09-27\u20132026-11-28 not covered. search_service.open E-utilities and identical-query official PubMed HTML each Internal Error/URL not accessible. successfulThrough unchanged; see daily-2026-11-28.",
+      "lastError": "November29 partial: 206 unique matching-cache candidates screened in pages<=100; snapshot 2026-11-28T16:49:12.129059+00:00, EDAT2026-10-17\u20132026-11-28. Required recovery2026-09-27\u20132026-11-29 not covered. search_service.open E-utilities and identical-query official HTML each Internal Error/URL not accessible. successfulThrough unchanged; see daily-2026-11-29.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-11-28T10:10:32Z",
+      "lastAttemptAt": "2026-11-29T10:05:08Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "November28 partial: 184 unique cache candidates screened in pages<=100; snapshot 2026-11-27T18:08:10.591278+00:00, EDAT2026-10-17\u20132026-11-27. Required recovery2026-09-27\u20132026-11-28 not covered. search_service.open E-utilities and identical-query official PubMed HTML each Internal Error/URL not accessible. successfulThrough unchanged; see daily-2026-11-28.",
+      "lastError": "November29 partial: 187 unique matching-cache candidates screened in pages<=100; snapshot 2026-11-28T16:49:13.241440+00:00, EDAT2026-10-17\u20132026-11-28. Required recovery2026-09-27\u20132026-11-29 not covered. search_service.open E-utilities and identical-query official HTML each Internal Error/URL not accessible. successfulThrough unchanged; see daily-2026-11-29.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-11-28T10:10:32Z",
+      "lastAttemptAt": "2026-11-29T10:05:08Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "November28 partial: 298 unique cache candidates screened in pages<=100; snapshot 2026-11-27T18:08:10.087186+00:00, EDAT2026-10-17\u20132026-11-27. Required recovery2026-09-27\u20132026-11-28 not covered. search_service.open E-utilities and identical-query official PubMed HTML each Internal Error/URL not accessible. successfulThrough unchanged; see daily-2026-11-28.",
+      "lastError": "November29 partial: 298 unique matching-cache candidates screened in pages<=100; snapshot 2026-11-28T16:49:12.685600+00:00, EDAT2026-10-17\u20132026-11-28. Required recovery2026-09-27\u20132026-11-29 not covered. search_service.open E-utilities and identical-query official HTML each Internal Error/URL not accessible. successfulThrough unchanged; see daily-2026-11-29.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-11-28T10:10:32Z",
+      "lastAttemptAt": "2026-11-29T10:05:08Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1292,9 +1328,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-11-28T19:56:44.180155+00:00",
-    "commit": "fe7b996dc021bdcea759239d846df3c13b37155e",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/46183672289",
+    "at": "2026-11-29T20:26:39.887618+00:00",
+    "commit": "54845667cd075e709352444c5f66accbb574450f",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/46306433450",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null

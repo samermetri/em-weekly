@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "ebb6bb5b52a62e93d318f02d2017e11059a9edde283ceca0077226b5ea6f5b08",
+  "snapshotHash": "464ea45d88f9a4a0ba714d15bda48d7b74f975be83ed19f3e068e0c377485cd3",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -59,6 +59,7 @@
     "article:pediatric-hereditary-angioedema-guideline-2026": 1,
     "article:pediatric-intubation-cardiac-arrest": 1,
     "article:pediatric-sedation-oxygen-2025": 1,
+    "article:pediatric-traumatic-circulatory-arrest-2026": 1,
     "article:peerless-thrombectomy-vs-thrombolysis-2024": 1,
     "article:pitstop-antibiotics-prehospital-sepsis-2026": 1,
     "article:pitstop-fluids-prehospital-sepsis-2026": 1,
@@ -130,6 +131,7 @@
     "audit:daily-2026-11-26": 2,
     "audit:daily-2026-11-27": 2,
     "audit:daily-2026-11-28": 2,
+    "audit:daily-2026-11-29": 1,
     "audit:weekly-2026-11-02": 2,
     "audit:weekly-2026-11-09": 1,
     "issue:2024-06-17": 1,
@@ -139,7 +141,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 41
+    "state:publishing": 42
   },
-  "revisionFingerprint": "46a8ccdb1d9a532219ad6c58cb5edcd0"
+  "revisionFingerprint": "b951f4592080a3403ff0c5ad71e3eebd"
 }
