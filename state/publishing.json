@@ -831,8 +831,8 @@
     {
       "doi": null,
       "pmid": null,
-      "reason": "November15 actual official public policy page retrieved and labels linkedPDF August2026, before normal coverageStart. Exact earliest primary release and substantive amendments/corrections need verification; retrieve legal complete policy, methods and recommendation grades for retrospective review only. Separate draft comment form is not a new final policy. No historical write here.",
-      "status": "needs-primary-review",
+      "reason": "November15 actual official public policy page retrieved and labels linkedPDF August2026, before normal coverageStart. Exact earliest primary release and substantive amendments/corrections need verification; retrieve legal complete policy, methods and recommendation grades for retrospective review only. Separate draft comment form is not a new final policy. No historical write here.\n\nActual official indexed final DOAC policy retrieved with August2026PDFlabel, differs from April15,2026 draft comment form. LevelC idarucizumab/4FPCC and international andexanet caveats present in current page; no exact earliest release/version history established. Retrieve original legal policy/history/corrections and compare current recommendations against earlier final publication; retrospective-only if unchanged beforeOctober19. Never classify final as draft or new from crawl date.",
+      "status": "held",
       "sourceId": "acep",
       "canonicalUrl": "https://www.acep.org/patient-care/clinical-policies/direct-oral-anticoagulants",
       "discoveredDate": "2026-11-15"
@@ -1200,7 +1200,7 @@
     {
       "doi": "10.1001/jamanetworkopen.2026.44508",
       "pmid": "43084303",
-      "reason": "Identification, Monitoring, and Management of Elevated Ketones in Ambulatory Settings: A Consensus Statement. Newly indexed matching cache metadata (also general-source member) gives November2 electronic hint, not independently verified earliest release. Official NCBI MedGen listing confirms title and author list only. Actual PubMed open failed URL not accessible; distinct exact-title JAMA publisher search did not retrieve target (successful search, no matching primary returned). Retrieve legal primary JAMA paper/abstract, exact first-online day/DOI, issuing organization, ketone-testing and escalation/ED referral thresholds, SGLT2/euglycemic DKA and pregnancy/pediatric exceptions, evidence strength/harms, funding/conflicts, corrections and superseding guidance. Potential direct ED consequence; keep date-eligible issue held pending primary appraisal. No numerical thresholds or treatment recommendations inferred from metadata.\n\nNovember 28: Actual PubMed original open again failed InternalError/URLnotaccessible. Distinct exact-DOI JAMA search succeeded with no target result; primary abstract/recommendations still unavailable. Preserve important primary-review hold; do not infer ketone thresholds from title or cache.\n\nNovember30: Actual primary PubMed open InternalError/URLnotaccessible. Distinct exact-title JAMA publisher search completed successfully empty; NCBI MedGen listing confirms bibliography only, not primary recommendations. Hold and original primary-review action unchanged; no ketone thresholds inferred.\n\nDecember1: Original open-access JAMA full main text actually retrieved, not merely metadata. Publisher header and ArticleInformation independently say November25,2026; PubMed43084303 says November2. Important earliest-date discrepancy unresolved. ADA EvidenceSynthesisTeam/expert consensus, not an RCT; review found ambulatory BHB/referral/insulin-stacking safeguards, pediatric and pregnancy-specific limits, sparse evidence and device-industry conflicts. Do not publish a falsely comprehensive guideline or choose a date from cache. Next: reconcile earliest electronic date/co-release, inspect actual algorithm figures/supplement and correction history, then complete original ED-focused appraisal and strength/US implications. Keep date-eligible issue held.",
+      "reason": "Identification, Monitoring, and Management of Elevated Ketones in Ambulatory Settings: A Consensus Statement. Newly indexed matching cache metadata (also general-source member) gives November2 electronic hint, not independently verified earliest release. Official NCBI MedGen listing confirms title and author list only. Actual PubMed open failed URL not accessible; distinct exact-title JAMA publisher search did not retrieve target (successful search, no matching primary returned). Retrieve legal primary JAMA paper/abstract, exact first-online day/DOI, issuing organization, ketone-testing and escalation/ED referral thresholds, SGLT2/euglycemic DKA and pregnancy/pediatric exceptions, evidence strength/harms, funding/conflicts, corrections and superseding guidance. Potential direct ED consequence; keep date-eligible issue held pending primary appraisal. No numerical thresholds or treatment recommendations inferred from metadata.\n\nNovember 28: Actual PubMed original open again failed InternalError/URLnotaccessible. Distinct exact-DOI JAMA search succeeded with no target result; primary abstract/recommendations still unavailable. Preserve important primary-review hold; do not infer ketone thresholds from title or cache.\n\nNovember30: Actual primary PubMed open InternalError/URLnotaccessible. Distinct exact-title JAMA publisher search completed successfully empty; NCBI MedGen listing confirms bibliography only, not primary recommendations. Hold and original primary-review action unchanged; no ketone thresholds inferred.\n\nDecember1: Original open-access JAMA full main text actually retrieved, not merely metadata. Publisher header and ArticleInformation independently say November25,2026; PubMed43084303 says November2. Important earliest-date discrepancy unresolved. ADA EvidenceSynthesisTeam/expert consensus, not an RCT; review found ambulatory BHB/referral/insulin-stacking safeguards, pediatric and pregnancy-specific limits, sparse evidence and device-industry conflicts. Do not publish a falsely comprehensive guideline or choose a date from cache. Next: reconcile earliest electronic date/co-release, inspect actual algorithm figures/supplement and correction history, then complete original ED-focused appraisal and strength/US implications. Keep date-eligible issue held.\n\nDecember2: Indexed primaryPubMed again explicitly November2article/electronic date; indexed originalpublisher header/history explicitly November25. Direct originalopen inaccessible today. Discrepancy unresolved; preserve important earliest-date/fullalgorithm/correction hold.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-guidance",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43084303/",
@@ -1254,7 +1254,7 @@
     {
       "doi": "10.1016/j.ajem.2026.11.009",
       "pmid": "43103199",
-      "reason": "Modified versus standard Cunningham shoulder-reduction prospective randomized study: cache November20 hint only. Actual PubMed open InternalError/URLnotaccessible; distinct exact-title indexed search returned unrelated results. Retrieve primary randomization, population/sample, success rates/CIs, pain/analgesia/sedation, adverse events, earliest electronic date and corrections before selection.\n\nNovember30: Actual PubMed and original DOI open each InternalError/URLnotaccessible. Distinct indexed ScienceDirect ModifiedCunningham2026 query completed successfully empty. Keep pending original methods/effects/harms/earliest-date review; no clinical summary from cache.\n\nDecember1: Actual indexed PRIMARY PubMed abstract retrieved and opened. Duyan et al., two-ED randomized64adults, electronicNovember20,2026. ModifiedCunningham success28/32 versus20/32; OR4.20(95%CI1.18\u201314.94), pain not significantly different, no observed complications. PublisherScienceDirect403 and DOIopen inaccessible; full maneuver/protocol and full-text availability not verified (403 is not proof of paywall). Keep primary-review queue: verify technique, exclusions/allocation, rescue strategy, earliest publisher history and corrections before procedural summary. ExactDOI correction/retraction search retrieved original but no target notice; absence not proven.",
+      "reason": "Modified versus standard Cunningham shoulder-reduction prospective randomized study: cache November20 hint only. Actual PubMed open InternalError/URLnotaccessible; distinct exact-title indexed search returned unrelated results. Retrieve primary randomization, population/sample, success rates/CIs, pain/analgesia/sedation, adverse events, earliest electronic date and corrections before selection.\n\nNovember30: Actual PubMed and original DOI open each InternalError/URLnotaccessible. Distinct indexed ScienceDirect ModifiedCunningham2026 query completed successfully empty. Keep pending original methods/effects/harms/earliest-date review; no clinical summary from cache.\n\nDecember1: Actual indexed PRIMARY PubMed abstract retrieved and opened. Duyan et al., two-ED randomized64adults, electronicNovember20,2026. ModifiedCunningham success28/32 versus20/32; OR4.20(95%CI1.18\u201314.94), pain not significantly different, no observed complications. PublisherScienceDirect403 and DOIopen inaccessible; full maneuver/protocol and full-text availability not verified (403 is not proof of paywall). Keep primary-review queue: verify technique, exclusions/allocation, rescue strategy, earliest publisher history and corrections before procedural summary. ExactDOI correction/retraction search retrieved original but no target notice; absence not proven.\n\nDecember2: Indexed primaryabstract again retrieved and identifierPII S0735-6757(26)00589-9 verified. Full maneuver/exclusion/rescue/history review still incomplete; no procedural instruction from abstract.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43103199/",
@@ -1304,34 +1304,106 @@
       "sourceId": "pubmed-specialty",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43110255/",
       "discoveredDate": "2026-12-01"
+    },
+    {
+      "doi": "10.1001/jama.2026.19750",
+      "pmid": "43117132",
+      "reason": "IAS-USA Biomedical Prevention of HIV and STIs 2026: publisher and official society indexed material independently verify December1,2026 despite November25 society URL path. Buchbinder et al.; expert recommendations with A\u2013C/Ia\u2013III scheme, not a trial. Primary main-text passages and official summary inspected; direct JAMA and society original opens failed InternalError/URLnotaccessible. Important immediate ED PEP/PrEP/doxyPEP implications: retrieve complete legal primary algorithm/tables/supplement, eligibility and dosing/timing/route, acute-HIV testing and follow-up, exposure/pregnancy/renal/hepatitisB/drug-interaction exceptions, harms, recommendation-specific grades and differences from current US guidance. Exact-DOI correction/retraction search retrieved original without target notice, not proof of absence. Society overview alone is not comprehensive review. Hold date-eligible issue until important primary appraisal complete.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://jamanetwork.com/journals/jama/fullarticle/2857481",
+      "discoveredDate": "2026-12-02"
+    },
+    {
+      "doi": "10.1001/jama.2026.19722",
+      "pmid": "43117133",
+      "reason": "IAS-USA Antiretroviral Drugs for Treatment of HIV Infection in Adults 2026: indexed primary JAMA material and official society announcement verify December1,2026; Gandhi/Hoy/Thompson et al. Abstract and initial primary main-text sections inspected, not comprehensive guideline review. Retrieve full legal original and supplement/corrections; assess immediateART timing and opportunistic-infection exceptions, medication continuation/interaction/renal/pregnancy safeguards, evidence grades and direct ED treatment/disposition consequence. Do not substitute abstract broad recommendation for regimen-specific bedside guidance. Coordinate companion prevention paper; important review pending.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://jamanetwork.com/journals/jama/fullarticle/2857482",
+      "discoveredDate": "2026-12-02"
+    },
+    {
+      "doi": "10.1001/jama.2026.22301",
+      "pmid": "43111799",
+      "reason": "ENHANCE1 cefepime-zidebactam versus meropenem: primary JAMA abstract and official November new-online listing actually retrieved; earliest publisher online November30,2026. Genov et al.; phase3 double-blind noninferiority,530randomized/529treated/417primary-efficacy,44centers/9countries. Exact-DOI correction/retraction search retrieved original/research summary, no target notice; no universal absence claim. Direct abstract/fulltext/PubMed opens each InternalError/URLnotaccessible; that is not proof of paywall. Next: retrieve legal full methods/exclusion/resistance/bacteremia/renal subgroup and harms/protocol, verify current US approval/indication and availability from official regulatory material, reconcile endpoint attrition and microbiological-vs-clinical effect before original clinically limited record. Study doses are not blanket EDempiric advice.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://jamanetwork.com/journals/jama/article-abstract/2857267",
+      "discoveredDate": "2026-12-02"
+    },
+    {
+      "doi": "10.1001/jamanetworkopen.2026.46620",
+      "pmid": "43117733",
+      "reason": "BETTER educational video/telecare acute musculoskeletal pain RCT: legal original open-access main text/methods/results/limitations/AEs actually retrieved; publisher history December1,2026, Meyer et al.330adults>=50years, mainlyUC rather thanED; three-arm prespecified pain comparison not significant; modest posthoc pooled signal not practice-changing proof. No normal article selected pending final clinical-consequence/correction appraisal. Current issue contains funding correction DOI10.1001/jamanetworkopen.2026.51781, parent not established: actual correction click inaccessible; distinct indexed exact-page query returned issue only. Retrieve correction to determine parent/relevance and check originalprotocol/supplement and applicability before any publication; do not imply trial-specific correction or protective safety effect from unrelatedSAEcounts.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857181",
+      "discoveredDate": "2026-12-02"
+    },
+    {
+      "doi": "10.1542/peds.2026-079236NC",
+      "pmid": "43113113",
+      "reason": "Valved holding chambers in young children with acute wheezing: newly indexed Pediatrics title is not proof of newly conducted/releasedRCT. Matching AAP commentary and actual JAMA original publisher history identify underlying trial DOI10.1001/jamapediatrics.2025.6479, first onlineFebruary23,2026. Do not duplicate original trial or redate with commentary/indexing; excluded from normal new research. Original remains a separate retrospective candidate; no statebackfill write.",
+      "status": "rejected",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43113113/",
+      "discoveredDate": "2026-12-02"
+    },
+    {
+      "doi": "10.1001/jamapediatrics.2025.6479",
+      "pmid": null,
+      "reason": "Valved-holding-chamber wheezeRCT: actual primary publisher indexed original verifies February23,2026 first online, preceding October19normalstart. Newly indexed Pediatrics commentary is not new primary trial. Retrospective-only legal primary appraisal should compare devices/delivered dose,80children population, severity/outcomes, harms and corrections; apparent original table CIs/ratios require checking before quoting. No normal article or backfill-state modification.",
+      "status": "held",
+      "sourceId": "aap",
+      "canonicalUrl": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2845349",
+      "discoveredDate": "2026-12-02"
+    },
+    {
+      "doi": "10.1002/lary.71044",
+      "pmid": null,
+      "reason": "Topical tranexamic acid in acute spontaneous epistaxis randomized trial: original Wiley indexed primary result identifies first publishedNovember3,2026, not independently complete history. Retrieve full legal primary/abstract, authors/design/sample, TXAdose/formulation/route/contactduration, comparator/cointerventions, hemostasis and rebleeding effects with uncertainty, adverse events, anticoagulant/high-risk exclusions and correction history; compare contradictory later/prior trials. Do not infer treatment benefit from Pvalue alone or apply an unspecified regimen.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lary.71044",
+      "discoveredDate": "2026-12-02"
+    },
+    {
+      "doi": "10.1111/acem.70449",
+      "pmid": "43113596",
+      "reason": "Single-dose amikacin for uncomplicated cystitis in ED: matching public cache metadata only; earliest electronic day absent. Retrieve legal primary methods/population/sample,dose/route, microbiology, clinical cure/failure uncertainty, renal/ototoxic harms and follow-up, exclusions/pregnancy and US resistance/applicability. Select only if consequential evidence; no efficacy/empiric recommendation inferred from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43113596/",
+      "discoveredDate": "2026-12-02"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December1 partial: matching cache metadata fully screened, snapshot2026-11-30T21:19Z; EDAT2026-10-17\u20132026-11-30 does not cover retained recovery2026-09-27\u20132026-12-01. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-01.",
+      "lastError": "December2 partial: matching freshcache fully screened (393 candidates), actual snapshot2026-12-02T05:43Z covers EDAT2026-10-17\u20132026-12-01 only. Retained recovery2026-09-27\u20132026-12-02 incomplete. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-02.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-01T10:06:41Z",
+      "lastAttemptAt": "2026-12-02T10:03:50Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December1 partial: matching cache metadata fully screened, snapshot2026-11-30T21:19Z; EDAT2026-10-17\u20132026-11-30 does not cover retained recovery2026-09-27\u20132026-12-01. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-01.",
+      "lastError": "December2 partial: matching freshcache fully screened (220 candidates), actual snapshot2026-12-02T05:43Z covers EDAT2026-10-17\u20132026-12-01 only. Retained recovery2026-09-27\u20132026-12-02 incomplete. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-02.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-01T10:06:41Z",
+      "lastAttemptAt": "2026-12-02T10:03:50Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December1 partial: matching cache metadata fully screened, snapshot2026-11-30T21:19Z; EDAT2026-10-17\u20132026-11-30 does not cover retained recovery2026-09-27\u20132026-12-01. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-01.",
+      "lastError": "December2 partial: matching freshcache fully screened (200 candidates), actual snapshot2026-12-02T05:43Z covers EDAT2026-10-17\u20132026-12-01 only. Retained recovery2026-09-27\u20132026-12-02 incomplete. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-02.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-01T10:06:41Z",
+      "lastAttemptAt": "2026-12-02T10:03:50Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December1 partial: matching cache metadata fully screened, snapshot2026-11-30T21:19Z; EDAT2026-10-17\u20132026-11-30 does not cover retained recovery2026-09-27\u20132026-12-01. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-01.",
+      "lastError": "December2 partial: matching freshcache fully screened (317 candidates), actual snapshot2026-12-02T05:43Z covers EDAT2026-10-17\u20132026-12-01 only. Retained recovery2026-09-27\u20132026-12-02 incomplete. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-02.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-01T10:06:41Z",
+      "lastAttemptAt": "2026-12-02T10:03:50Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1346,9 +1418,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-02T02:07:38.970104+00:00",
-    "commit": "6d9e11845d64cf2a2ef0d03977dc2cef222590fc",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/46792485262",
+    "at": "2026-12-03T07:01:43.182642+00:00",
+    "commit": "b3a06bb1d2bcbbf93ec6325a69e3e1d5a56d33ff",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/47054424050",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
