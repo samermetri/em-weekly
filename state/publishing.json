@@ -1254,7 +1254,7 @@
     {
       "doi": "10.1016/j.ajem.2026.11.009",
       "pmid": "43103199",
-      "reason": "Modified versus standard Cunningham shoulder-reduction prospective randomized study: cache November20 hint only. Actual PubMed open InternalError/URLnotaccessible; distinct exact-title indexed search returned unrelated results. Retrieve primary randomization, population/sample, success rates/CIs, pain/analgesia/sedation, adverse events, earliest electronic date and corrections before selection.\n\nNovember30: Actual PubMed and original DOI open each InternalError/URLnotaccessible. Distinct indexed ScienceDirect ModifiedCunningham2026 query completed successfully empty. Keep pending original methods/effects/harms/earliest-date review; no clinical summary from cache.\n\nDecember1: Actual indexed PRIMARY PubMed abstract retrieved and opened. Duyan et al., two-ED randomized64adults, electronicNovember20,2026. ModifiedCunningham success28/32 versus20/32; OR4.20(95%CI1.18\u201314.94), pain not significantly different, no observed complications. PublisherScienceDirect403 and DOIopen inaccessible; full maneuver/protocol and full-text availability not verified (403 is not proof of paywall). Keep primary-review queue: verify technique, exclusions/allocation, rescue strategy, earliest publisher history and corrections before procedural summary. ExactDOI correction/retraction search retrieved original but no target notice; absence not proven.\n\nDecember2: Indexed primaryabstract again retrieved and identifierPII S0735-6757(26)00589-9 verified. Full maneuver/exclusion/rescue/history review still incomplete; no procedural instruction from abstract.",
+      "reason": "Modified versus standard Cunningham shoulder-reduction prospective randomized study: cache November20 hint only. Actual PubMed open InternalError/URLnotaccessible; distinct exact-title indexed search returned unrelated results. Retrieve primary randomization, population/sample, success rates/CIs, pain/analgesia/sedation, adverse events, earliest electronic date and corrections before selection.\n\nNovember30: Actual PubMed and original DOI open each InternalError/URLnotaccessible. Distinct indexed ScienceDirect ModifiedCunningham2026 query completed successfully empty. Keep pending original methods/effects/harms/earliest-date review; no clinical summary from cache.\n\nDecember1: Actual indexed PRIMARY PubMed abstract retrieved and opened. Duyan et al., two-ED randomized64adults, electronicNovember20,2026. ModifiedCunningham success28/32 versus20/32; OR4.20(95%CI1.18\u201314.94), pain not significantly different, no observed complications. PublisherScienceDirect403 and DOIopen inaccessible; full maneuver/protocol and full-text availability not verified (403 is not proof of paywall). Keep primary-review queue: verify technique, exclusions/allocation, rescue strategy, earliest publisher history and corrections before procedural summary. ExactDOI correction/retraction search retrieved original but no target notice; absence not proven.\n\nDecember2: Indexed primaryabstract again retrieved and identifierPII S0735-6757(26)00589-9 verified. Full maneuver/exclusion/rescue/history review still incomplete; no procedural instruction from abstract.\n\nDecember4: Indexed primary PubMed abstract retrieved again, including10minute attempt cutoff and no preattempt IV/sedative/analgesic. Full modified maneuver, exclusion/allocation, rescue and original history appraisal remain incomplete; hold preserved.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43103199/",
@@ -1380,8 +1380,8 @@
     {
       "doi": "10.1093/cid/ciag632",
       "pmid": null,
-      "reason": "2026 IDSA severe-histoplasmosis initial-antifungal consensus: actual indexed PRIMARY OUP accepted-manuscript history/author list verifies journalNovember30,2026; directDOI/originalopens InternalError, no recommendation review. Indexed societyhub says September16update but exact directpath returned archived2007page; do not substitute historicalguidance or assume journaldate is earliest publicrelease. Retrieve legalacceptedmanuscript/supplement and earliest society/co-release history, adult/pediatric/pregnancy severity definitions, EDempiric/induction regimen/dose/timing, pulmonary/disseminated/CNSexceptions, renal/electrolyte/infusionharms, disposition/consult/transfer, evidencecertainty/changes/corrections. Important potentially date-eligible guidance; hold relevant weeklyissue until verified. No grades/doses invented.",
-      "status": "needs-primary-review",
+      "reason": "2026 IDSA severe-histoplasmosis initial-antifungal consensus: actual indexed PRIMARY OUP accepted-manuscript history/author list verifies journalNovember30,2026; directDOI/originalopens InternalError, no recommendation review. Indexed societyhub says September16update but exact directpath returned archived2007page; do not substitute historicalguidance or assume journaldate is earliest publicrelease. Retrieve legalacceptedmanuscript/supplement and earliest society/co-release history, adult/pediatric/pregnancy severity definitions, EDempiric/induction regimen/dose/timing, pulmonary/disseminated/CNSexceptions, renal/electrolyte/infusionharms, disposition/consult/transfer, evidencecertainty/changes/corrections. Important potentially date-eligible guidance; hold relevant weeklyissue until verified. No grades/doses invented.\n\nDecember 4: Actual OUP original accepted-manuscript page retrieved, November30 journal history; main text PDF-only/subscriber access, not reviewed. Working official IDSA page https://www.idsociety.org/practice-guideline/histoplasmosis/?s=09 actually retrieved consensus/methods/remarks and explicitly dates this severe-disease statement September16,2026 (not just a general hub date). This precedes normal October19start; retrospective-only unless a later substantive revision is verified. Do not hold a November-only issue solely for journal co-publication. Still retrieve legal main manuscript/supplement, severity/pregnancy tables, harms and changes/corrections before a comprehensive historical summary; no state backfill write.",
+      "status": "held",
       "sourceId": "idsa",
       "canonicalUrl": "https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciag632/9138010",
       "discoveredDate": "2026-12-03"
@@ -1415,49 +1415,58 @@
     },
     {
       "doi": "10.1038/s41467-026-79062-y",
-      "pmid": null,
-      "reason": "RESCUE-TNK intra-arterial tenecteplase rescue for medium-vessel occlusionRCT: actualindexedPRIMARYNaturepage lists November6,2026 and phase2multicenterdesign, not completeappraisal. Retrieve legalfulloriginal/protocol, earliestonline/co-release, population/imaging/timewindow, dose/route/timing, comparator, sample/functionalmRS/effects/CIs, sICH/death/harms, rescueexceptions and corrections; compare neutralDMVOtrials. Important EDstroke-transfer/treatment consequence requires verification; hold date-eligibleissue.",
+      "pmid": "42995180",
+      "reason": "RESCUE-TNK intra-arterial tenecteplase rescue for medium-vessel occlusionRCT: actualindexedPRIMARYNaturepage lists November6,2026 and phase2multicenterdesign, not completeappraisal. Retrieve legalfulloriginal/protocol, earliestonline/co-release, population/imaging/timewindow, dose/route/timing, comparator, sample/functionalmRS/effects/CIs, sICH/death/harms, rescueexceptions and corrections; compare neutralDMVOtrials. Important EDstroke-transfer/treatment consequence requires verification; hold date-eligibleissue.\n\nDecember4: Legal PMC13743741 main text, tables and methods actually retrieved; publisher/PubMed verify November6,2026. Phase2 n80; angiographic reperfusion25/41 vs11/39, OR3.98(1.56\u201310.16); no established functional or safety advantage. Studied localized infusion differed by IVT/angioplasty/stenting and is not an ED IV regimen. Retain hold for complete protocol/supplement/exclusions and90day safety/denominator consistency, correction/version appraisal and neutralMeVO-trial comparison. Maintext reviewed, supplement not; no WatchList from surrogate alone.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-general",
       "canonicalUrl": "https://www.nature.com/articles/s41467-026-79062-y",
       "discoveredDate": "2026-12-03"
     },
     {
-      "doi": "10.1038/s41467-026-79178-1",
-      "pmid": null,
-      "reason": "BRETIS-TNK2 intra-arterial tenecteplase during thrombectomyRCT: actualindexedPRIMARYNaturepage lists November6,2026 and phase3multicenterdesign; not completeclinicalreview. Retrieve legaloriginal/protocol, earliestonline/co-release, sample/eligibility/imaging/timewindows, regimen/comparator, primaryoutcome/effect/CI, sICH/death/harms, generalizability/corrections and competingEVTthrombolytictrials before clinicalselection. Important potentiallydate-eligiblestrokeevidence; preserve issuehold.",
+      "doi": "10.1038/s41467-026-79177-2",
+      "pmid": "42995196",
+      "reason": "INSIST-IT important basilar-occlusion adjunct intra-arterial tenecteplaseRCT. Actual legal primaryPMC13743758 main methods/results excerpts and publisher history verify November6,2026. Early termination for possible harm; no functional benefit established. Abstract144randomized differs from mainflow145randomized (75/70) with one immediate consent withdrawal and one later control loss. Verify full Table2 safety denominators/analysis populations, protocol/supplement, regimen/exclusions, mortality uncertainty and corrections before clinically limited record; do not declare mortality harm proven. Compare ATTENTION-IA/ANGEL-TNK/BRETIS timing and populations; hold date-eligible issue until important verification resolved.\n\nDecember4 follow-up after first milestone: Actual primary Table1/Table2 and footnotes retrieved. Flow resolves145randomized to144full-analysis/14390day outcomes, but Table1 labels IVthrombolysis65/75 and58/69(~85%) while discussion states14.6% received IVT. Table2 sICH4/65 vs3/63 uses the same reduced denominators as24h neurological assessment; missing early deaths/neurological data are described without a clear complete safety-population reconciliation. Preserve publication hold: compare actual protocol/supplement/current corrected publisher tables and clarify IVT label plus missing safety ascertainment before recommendations.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-general",
-      "canonicalUrl": "https://www.nature.com/articles/s41467-026-79178-1",
-      "discoveredDate": "2026-12-03"
+      "canonicalUrl": "https://www.nature.com/articles/s41467-026-79177-2",
+      "discoveredDate": "2026-12-04"
+    },
+    {
+      "doi": null,
+      "pmid": null,
+      "reason": "Safety of Age-Adjusted and Clinical Probability-Adjusted D-dimer Cut-offs in Suspected Pulmonary Embolism: A Systematic Review and Meta-Analysis. Actual indexed primary CHEST result discovered during independent PE final check; title/PII only, not completed primary appraisal. Retrieve earliest electronic release, authors/DOI/PMID, cohorts and reference standards, adjusted thresholds/management context, false-negative and failure rates/CIs/heterogeneity, exclusions and corrections; compare existing queued PE meta-analysis to avoid duplicate evidence/filler.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://journal.chestnet.org/article/S0012-3692(26)06720-6/fulltext",
+      "discoveredDate": "2026-12-04"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December3 partial: fresh matching current_discovery snapshot2026-12-03T10:10:23.758736+00:00 fully screened (396uniquePMIDs) for EDAT2026-10-17\u20132026-12-03. Retained recovery2026-09-27\u20132026-10-16 gap unresolved; actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-03.",
+      "lastError": "December4 partial: unchanged matching cache 2026-12-03T10:10:23.758736+00:00, 396 unique PMIDs, EDAT2026-10-17\u20132026-12-03; documented full ordinal screening reused from daily-2026-12-03. Retained recovery2026-09-27\u20132026-10-16 plus December4/later-indexing gaps unresolved. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URL not accessible. successfulThrough unchanged; see daily-2026-12-04.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-03T10:15:58Z",
+      "lastAttemptAt": "2026-12-04T10:14:06Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December3 partial: fresh matching current_discovery snapshot2026-12-03T10:10:24.288230+00:00 fully screened (224uniquePMIDs) for EDAT2026-10-17\u20132026-12-03. Retained recovery2026-09-27\u20132026-10-16 gap unresolved; actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-03.",
+      "lastError": "December4 partial: unchanged matching cache 2026-12-03T10:10:24.288230+00:00, 224 unique PMIDs, EDAT2026-10-17\u20132026-12-03; documented full ordinal screening reused from daily-2026-12-03. Retained recovery2026-09-27\u20132026-10-16 plus December4/later-indexing gaps unresolved. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URL not accessible. successfulThrough unchanged; see daily-2026-12-04.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-03T10:15:58Z",
+      "lastAttemptAt": "2026-12-04T10:14:06Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December3 partial: fresh matching current_discovery snapshot2026-12-03T10:10:25.359102+00:00 fully screened (205uniquePMIDs) for EDAT2026-10-17\u20132026-12-03. Retained recovery2026-09-27\u20132026-10-16 gap unresolved; actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-03.",
+      "lastError": "December4 partial: unchanged matching cache 2026-12-03T10:10:25.359102+00:00, 205 unique PMIDs, EDAT2026-10-17\u20132026-12-03; documented full ordinal screening reused from daily-2026-12-03. Retained recovery2026-09-27\u20132026-10-16 plus December4/later-indexing gaps unresolved. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URL not accessible. successfulThrough unchanged; see daily-2026-12-04.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-03T10:15:58Z",
+      "lastAttemptAt": "2026-12-04T10:14:06Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December3 partial: fresh matching current_discovery snapshot2026-12-03T10:10:24.915493+00:00 fully screened (331uniquePMIDs) for EDAT2026-10-17\u20132026-12-03. Retained recovery2026-09-27\u20132026-10-16 gap unresolved; actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-03.",
+      "lastError": "December4 partial: unchanged matching cache 2026-12-03T10:10:24.915493+00:00, 331 unique PMIDs, EDAT2026-10-17\u20132026-12-03; documented full ordinal screening reused from daily-2026-12-03. Retained recovery2026-09-27\u20132026-10-16 plus December4/later-indexing gaps unresolved. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URL not accessible. successfulThrough unchanged; see daily-2026-12-04.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-03T10:15:58Z",
+      "lastAttemptAt": "2026-12-04T10:14:06Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1472,9 +1481,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-04T07:51:13.489637+00:00",
-    "commit": "7135d489d6b2e3a9f32aa897a077c6ac0dae68eb",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/47292374022",
+    "at": "2026-12-04T20:44:01.519145+00:00",
+    "commit": "3552f78ea82adc9e3de20fb2fbf4bddd773def36",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/47421334645",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
