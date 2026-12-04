@@ -21,7 +21,7 @@
     {
       "doi": "10.1136/emermed-2026-216120",
       "pmid": "42901741",
-      "reason": "Date/identifiers verified for Oct 20, but accessible primary metadata did not expose enough study results for an evidence-grade summary in this run. Rechecked 2026-10-31: primary PubMed metadata retrieved without abstract/results. HighWire click403 Forbidden; DOI open inaccessible. Primary results remain required.",
+      "reason": "Date/identifiers verified for Oct 20, but accessible primary metadata did not expose enough study results for an evidence-grade summary in this run. Rechecked 2026-10-31: primary PubMed metadata retrieved without abstract/results. HighWire click403 Forbidden; DOI open inaccessible. Primary results remain required.\n\nDecember3: Indexed primaryPubMed bibliography actually retrieved again; no resultabstract. Distinct publisher DOI/title searches returned no targetprimary numericalresults. Keep pending legaloriginalresults/uncertainty/eligibility appraisal.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/42901741/",
@@ -30,7 +30,7 @@
     {
       "doi": "10.1136/emermed-2026-216276",
       "pmid": "42901744",
-      "reason": "Date/identifiers verified for Oct 20; detailed numerical results were available only through secondary indexing in this run, so primary appraisal remains required. Rechecked 2026-10-31: primary PubMed explicitly no abstract; HighWire403 Forbidden and DOI open inaccessible. Keep unpublished pending primary results.",
+      "reason": "Date/identifiers verified for Oct 20; detailed numerical results were available only through secondary indexing in this run, so primary appraisal remains required. Rechecked 2026-10-31: primary PubMed explicitly no abstract; HighWire403 Forbidden and DOI open inaccessible. Keep unpublished pending primary results.\n\nDecember3: Indexed primaryPubMed bibliography actually retrieved again; no resultabstract. Distinct publisher DOI/title searches returned no targetprimary numericalresults. Keep pending legaloriginaldiagnostic2x2/thresholds/reference-standard and uncertainty appraisal.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/42901744/",
@@ -1308,7 +1308,7 @@
     {
       "doi": "10.1001/jama.2026.19750",
       "pmid": "43117132",
-      "reason": "IAS-USA Biomedical Prevention of HIV and STIs 2026: publisher and official society indexed material independently verify December1,2026 despite November25 society URL path. Buchbinder et al.; expert recommendations with A\u2013C/Ia\u2013III scheme, not a trial. Primary main-text passages and official summary inspected; direct JAMA and society original opens failed InternalError/URLnotaccessible. Important immediate ED PEP/PrEP/doxyPEP implications: retrieve complete legal primary algorithm/tables/supplement, eligibility and dosing/timing/route, acute-HIV testing and follow-up, exposure/pregnancy/renal/hepatitisB/drug-interaction exceptions, harms, recommendation-specific grades and differences from current US guidance. Exact-DOI correction/retraction search retrieved original without target notice, not proof of absence. Society overview alone is not comprehensive review. Hold date-eligible issue until important primary appraisal complete.",
+      "reason": "IAS-USA Biomedical Prevention of HIV and STIs 2026: publisher and official society indexed material independently verify December1,2026 despite November25 society URL path. Buchbinder et al.; expert recommendations with A\u2013C/Ia\u2013III scheme, not a trial. Primary main-text passages and official summary inspected; direct JAMA and society original opens failed InternalError/URLnotaccessible. Important immediate ED PEP/PrEP/doxyPEP implications: retrieve complete legal primary algorithm/tables/supplement, eligibility and dosing/timing/route, acute-HIV testing and follow-up, exposure/pregnancy/renal/hepatitisB/drug-interaction exceptions, harms, recommendation-specific grades and differences from current US guidance. Exact-DOI correction/retraction search retrieved original without target notice, not proof of absence. Society overview alone is not comprehensive review. Hold date-eligible issue until important primary appraisal complete.\n\nDecember3: Indexed originalprimaryJAMA passages and officialIAS-USA December1announcement/dedicated guideline page re-retrieved; directJAMAopen InternalError. Scope is partialprimarytext plus officialsummary, not fullguideline/supplement appraisal. Preserve EDPEP/PrEP/doxyPEP algorithms/exceptions/strength/correction action and date-eligible issue hold.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-general",
       "canonicalUrl": "https://jamanetwork.com/journals/jama/fullarticle/2857481",
@@ -1326,7 +1326,7 @@
     {
       "doi": "10.1001/jama.2026.22301",
       "pmid": "43111799",
-      "reason": "ENHANCE1 cefepime-zidebactam versus meropenem: primary JAMA abstract and official November new-online listing actually retrieved; earliest publisher online November30,2026. Genov et al.; phase3 double-blind noninferiority,530randomized/529treated/417primary-efficacy,44centers/9countries. Exact-DOI correction/retraction search retrieved original/research summary, no target notice; no universal absence claim. Direct abstract/fulltext/PubMed opens each InternalError/URLnotaccessible; that is not proof of paywall. Next: retrieve legal full methods/exclusion/resistance/bacteremia/renal subgroup and harms/protocol, verify current US approval/indication and availability from official regulatory material, reconcile endpoint attrition and microbiological-vs-clinical effect before original clinically limited record. Study doses are not blanket EDempiric advice.",
+      "reason": "ENHANCE1 cefepime-zidebactam versus meropenem: primary JAMA abstract and official November new-online listing actually retrieved; earliest publisher online November30,2026. Genov et al.; phase3 double-blind noninferiority,530randomized/529treated/417primary-efficacy,44centers/9countries. Exact-DOI correction/retraction search retrieved original/research summary, no target notice; no universal absence claim. Direct abstract/fulltext/PubMed opens each InternalError/URLnotaccessible; that is not proof of paywall. Next: retrieve legal full methods/exclusion/resistance/bacteremia/renal subgroup and harms/protocol, verify current US approval/indication and availability from official regulatory material, reconcile endpoint attrition and microbiological-vs-clinical effect before original clinically limited record. Study doses are not blanket EDempiric advice.\n\nDecember3: Original publisher/listing November30release reverified. Actual officialFDA approval list identifies Zaynich(cefepime/zidebactam) approvalMay29,2026 for adultcUTI/pyelonephritis; actual legal officiallabel excerpts retrieved, including renal-adjustment/neurotoxicity warnings and primaryculture-defined efficacy population excluding meropenem-resistant pathogens. This resolves USapproval uncertainty, not localavailability. FDAprimaryURL https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220787Orig1s000lbl.pdf and https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026 . JAMAoriginalopen failedInternalError; fulljournalmethods/harms/protocol/corrections still required; no comprehensivefulltextreview claimed.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-general",
       "canonicalUrl": "https://jamanetwork.com/journals/jama/article-abstract/2857267",
@@ -1361,8 +1361,8 @@
     },
     {
       "doi": "10.1002/lary.71044",
-      "pmid": null,
-      "reason": "Topical tranexamic acid in acute spontaneous epistaxis randomized trial: original Wiley indexed primary result identifies first publishedNovember3,2026, not independently complete history. Retrieve full legal primary/abstract, authors/design/sample, TXAdose/formulation/route/contactduration, comparator/cointerventions, hemostasis and rebleeding effects with uncertainty, adverse events, anticoagulant/high-risk exclusions and correction history; compare contradictory later/prior trials. Do not infer treatment benefit from Pvalue alone or apply an unspecified regimen.",
+      "pmid": "42978064",
+      "reason": "Topical tranexamic acid in acute spontaneous epistaxis randomized trial: original Wiley indexed primary result identifies first publishedNovember3,2026, not independently complete history. Retrieve full legal primary/abstract, authors/design/sample, TXAdose/formulation/route/contactduration, comparator/cointerventions, hemostasis and rebleeding effects with uncertainty, adverse events, anticoagulant/high-risk exclusions and correction history; compare contradictory later/prior trials. Do not infer treatment benefit from Pvalue alone or apply an unspecified regimen.\n\nDecember3: Actual primary PubMed42978064 abstract plus original Wiley publisher history verify November3,2026. Majidi/Roshanzamir/Mohammadi randomized double-blind placebo trial,162patients(76TXA/86control). Initialhemostasis P=.047 lacks absoluteeffect;24h rebleeding RR0.45(95%CI0.17\u20131.24), significantrebleeding1.50(0.26\u20138.70). No dose/contactduration/exclusion/completeharms verified; originalHTML/PDFopens InternalError. ExactDOI correction/retraction search retrieved original/NoPACreference, not a correction; absence not proven. Next: legal primary regimen, absolutehemostasis/harms, correction history and NoPACcomparability before any clinical article. Abstract reviewed only; no higherdose safety benefit inferred.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lary.71044",
@@ -1376,34 +1376,88 @@
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43113596/",
       "discoveredDate": "2026-12-02"
+    },
+    {
+      "doi": "10.1093/cid/ciag632",
+      "pmid": null,
+      "reason": "2026 IDSA severe-histoplasmosis initial-antifungal consensus: actual indexed PRIMARY OUP accepted-manuscript history/author list verifies journalNovember30,2026; directDOI/originalopens InternalError, no recommendation review. Indexed societyhub says September16update but exact directpath returned archived2007page; do not substitute historicalguidance or assume journaldate is earliest publicrelease. Retrieve legalacceptedmanuscript/supplement and earliest society/co-release history, adult/pediatric/pregnancy severity definitions, EDempiric/induction regimen/dose/timing, pulmonary/disseminated/CNSexceptions, renal/electrolyte/infusionharms, disposition/consult/transfer, evidencecertainty/changes/corrections. Important potentially date-eligible guidance; hold relevant weeklyissue until verified. No grades/doses invented.",
+      "status": "needs-primary-review",
+      "sourceId": "idsa",
+      "canonicalUrl": "https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciag632/9138010",
+      "discoveredDate": "2026-12-03"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.11.033",
+      "pmid": "43125917",
+      "reason": "2026 guideline updates for acute pulmonary embolism. Currentmatchingcache publicmetadata gives 2026 Nov 25 datehint only; not primaryverified. Actual primaryPubMedopen InternalError/URLnotaccessible; independent exactPMID/title search did not retrieve targetprimary results. Retrieve original to classify as narrativeupdate/commentary versus genuinelynew recommendations, verify firstonline/issuingbody and compare existing2026USPEguidance; exclude filler or duplicate guidance. No newguideline inferred from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43125917/",
+      "discoveredDate": "2026-12-03"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.11.037",
+      "pmid": "43125918",
+      "reason": "Unplanned care escalation or death during emergency department-initiated hospital-at-home for acute infections. Currentmatchingcache publicmetadata gives 2026 Nov 30 datehint only; not primaryverified. Actual primaryPubMedopen InternalError/URLnotaccessible; independent exactPMID/title search did not retrieve targetprimary results. OriginalDOIopen alsoInternalError. Retrieve legalprimary methods/sample/selection, escalation/death definitions/absoluteevents/uncertainty, comparatorandconfounding, harms, follow-up and earliestpublisher/correction history; assess US EDhospital-at-home dispositionconsequence.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43125918/",
+      "discoveredDate": "2026-12-03"
+    },
+    {
+      "doi": "10.1080/15563650.2026.2756374",
+      "pmid": "43117769",
+      "reason": "Emergency department visits for alleged spiking: a prospective analytical study. Currentmatchingcache publicmetadata gives 2026 Dec 1 datehint only; not primaryverified. Actual primaryPubMedopen InternalError/URLnotaccessible; independent exactPMID/title search did not retrieve targetprimary results. Retrieve legalprimary analyticalmethods/detectionwindows, selection/sample, detectedsubstances vs discloseduse, actionabletox/observation/disposition outcomes and uncertainty, firstonline/corrections. Do not infer exposure or causality from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43117769/",
+      "discoveredDate": "2026-12-03"
+    },
+    {
+      "doi": "10.1038/s41467-026-79062-y",
+      "pmid": null,
+      "reason": "RESCUE-TNK intra-arterial tenecteplase rescue for medium-vessel occlusionRCT: actualindexedPRIMARYNaturepage lists November6,2026 and phase2multicenterdesign, not completeappraisal. Retrieve legalfulloriginal/protocol, earliestonline/co-release, population/imaging/timewindow, dose/route/timing, comparator, sample/functionalmRS/effects/CIs, sICH/death/harms, rescueexceptions and corrections; compare neutralDMVOtrials. Important EDstroke-transfer/treatment consequence requires verification; hold date-eligibleissue.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://www.nature.com/articles/s41467-026-79062-y",
+      "discoveredDate": "2026-12-03"
+    },
+    {
+      "doi": "10.1038/s41467-026-79178-1",
+      "pmid": null,
+      "reason": "BRETIS-TNK2 intra-arterial tenecteplase during thrombectomyRCT: actualindexedPRIMARYNaturepage lists November6,2026 and phase3multicenterdesign; not completeclinicalreview. Retrieve legaloriginal/protocol, earliestonline/co-release, sample/eligibility/imaging/timewindows, regimen/comparator, primaryoutcome/effect/CI, sICH/death/harms, generalizability/corrections and competingEVTthrombolytictrials before clinicalselection. Important potentiallydate-eligiblestrokeevidence; preserve issuehold.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://www.nature.com/articles/s41467-026-79178-1",
+      "discoveredDate": "2026-12-03"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December2 partial: matching freshcache fully screened (393 candidates), actual snapshot2026-12-02T05:43Z covers EDAT2026-10-17\u20132026-12-01 only. Retained recovery2026-09-27\u20132026-12-02 incomplete. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-02.",
+      "lastError": "December3 partial: fresh matching current_discovery snapshot2026-12-03T10:10:23.758736+00:00 fully screened (396uniquePMIDs) for EDAT2026-10-17\u20132026-12-03. Retained recovery2026-09-27\u20132026-10-16 gap unresolved; actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-03.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-02T10:03:50Z",
+      "lastAttemptAt": "2026-12-03T10:15:58Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December2 partial: matching freshcache fully screened (220 candidates), actual snapshot2026-12-02T05:43Z covers EDAT2026-10-17\u20132026-12-01 only. Retained recovery2026-09-27\u20132026-12-02 incomplete. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-02.",
+      "lastError": "December3 partial: fresh matching current_discovery snapshot2026-12-03T10:10:24.288230+00:00 fully screened (224uniquePMIDs) for EDAT2026-10-17\u20132026-12-03. Retained recovery2026-09-27\u20132026-10-16 gap unresolved; actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-03.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-02T10:03:50Z",
+      "lastAttemptAt": "2026-12-03T10:15:58Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December2 partial: matching freshcache fully screened (200 candidates), actual snapshot2026-12-02T05:43Z covers EDAT2026-10-17\u20132026-12-01 only. Retained recovery2026-09-27\u20132026-12-02 incomplete. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-02.",
+      "lastError": "December3 partial: fresh matching current_discovery snapshot2026-12-03T10:10:25.359102+00:00 fully screened (205uniquePMIDs) for EDAT2026-10-17\u20132026-12-03. Retained recovery2026-09-27\u20132026-10-16 gap unresolved; actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-03.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-02T10:03:50Z",
+      "lastAttemptAt": "2026-12-03T10:15:58Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December2 partial: matching freshcache fully screened (317 candidates), actual snapshot2026-12-02T05:43Z covers EDAT2026-10-17\u20132026-12-01 only. Retained recovery2026-09-27\u20132026-12-02 incomplete. Actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-02.",
+      "lastError": "December3 partial: fresh matching current_discovery snapshot2026-12-03T10:10:24.915493+00:00 fully screened (331uniquePMIDs) for EDAT2026-10-17\u20132026-12-03. Retained recovery2026-09-27\u20132026-10-16 gap unresolved; actual search_service.open E-utilities and identical-query officialHTML each InternalError/URLnotaccessible. successfulThrough unchanged; see daily-2026-12-03.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-02T10:03:50Z",
+      "lastAttemptAt": "2026-12-03T10:15:58Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1418,9 +1472,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-03T07:01:43.182642+00:00",
-    "commit": "b3a06bb1d2bcbbf93ec6325a69e3e1d5a56d33ff",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/47054424050",
+    "at": "2026-12-04T07:51:13.489637+00:00",
+    "commit": "7135d489d6b2e3a9f32aa897a077c6ac0dae68eb",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/47292374022",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
