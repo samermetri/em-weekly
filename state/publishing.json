@@ -390,7 +390,7 @@
     {
       "doi": "10.1111/acem.70436",
       "pmid": "42983225",
-      "reason": "CHS haloperidol/droperidol/ondansetron comparative study, November issue without earliest electronic day. Direct PubMed inaccessible; distinct publisher DOI-domain search did not retrieve target. Verify earliest date, design/sample, symptom/return outcomes, QT/dystonia harms and adjusted estimates/CIs.\n\nNovember 7: Direct PubMed open inaccessible; no completed new primary appraisal.\n\nNovember14: complete indexed primary PubMed abstract retrieved: retrospective TriNetX suspected-CHS phenotype, propensity matching; haloperidol/ondansetron72h returns8.2%/15.1%,OR0.50(95%CI0.41\u20130.62),droperidol/ondansetron7.4%/14.0%,OR0.49(0.32\u20130.76). Sample size and earliest electronic date absent; coded harms rare does not establish medication safety. Exact Wiley DOI search did not retrieve original target. Retrieve full methods/sample, doses/routes/sequencing, outcome ascertainment, history and corrections; avoid causal or equivalence claim.",
+      "reason": "CHS haloperidol/droperidol/ondansetron comparative study, November issue without earliest electronic day. Direct PubMed inaccessible; distinct publisher DOI-domain search did not retrieve target. Verify earliest date, design/sample, symptom/return outcomes, QT/dystonia harms and adjusted estimates/CIs.\n\nNovember 7: Direct PubMed open inaccessible; no completed new primary appraisal.\n\nNovember14: complete indexed primary PubMed abstract retrieved: retrospective TriNetX suspected-CHS phenotype, propensity matching; haloperidol/ondansetron72h returns8.2%/15.1%,OR0.50(95%CI0.41\u20130.62),droperidol/ondansetron7.4%/14.0%,OR0.49(0.32\u20130.76). Sample size and earliest electronic date absent; coded harms rare does not establish medication safety. Exact Wiley DOI search did not retrieve original target. Retrieve full methods/sample, doses/routes/sequencing, outcome ascertainment, history and corrections; avoid causal or equivalence claim.\n\nDecember8: Actual indexed PRIMARYPubMed fullabstract retrieved. Publisheroriginal Novemberissue/currentjournal index verifies firstpublishedNovember4,2026, OpenAccess; directoriginal and epdf opens InternalError, not fulltextreview. TriNetX2014\u20132024 propensitymatched retrospective adults with suspectedCHS:72h returns haloperidol8.2%vs15.1%ondansetron OR0.50(0.41\u20130.62), droperidol7.4%vs14.0%OR0.49(0.32\u20130.76); headtoheadOR0.75(0.47\u20131.20). Coded adverseeventsrare; no safety equivalence. Total/matched denominators not in retrievedabstract. PrimaryGRACE4 andHaVOC context retrieved; bounded correction/retraction/latertrialsearch didnotidentify an applicable notice or supersedingtrial, notproof ofabsence. Next: legal original sampledenominators, selection/sequencing, dose/route, QT/EPS/safety and correctionreview before original limitedarticle. Date/availability barriers improved; clinicalfulltextgap remains.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/42983225/",
@@ -1398,7 +1398,7 @@
     {
       "doi": "10.1016/j.ajem.2026.11.037",
       "pmid": "43125918",
-      "reason": "Unplanned care escalation or death during emergency department-initiated hospital-at-home for acute infections. Currentmatchingcache publicmetadata gives 2026 Nov 30 datehint only; not primaryverified. Actual primaryPubMedopen InternalError/URLnotaccessible; independent exactPMID/title search did not retrieve targetprimary results. OriginalDOIopen alsoInternalError. Retrieve legalprimary methods/sample/selection, escalation/death definitions/absoluteevents/uncertainty, comparatorandconfounding, harms, follow-up and earliestpublisher/correction history; assess US EDhospital-at-home dispositionconsequence.",
+      "reason": "Unplanned care escalation or death during emergency department-initiated hospital-at-home for acute infections. Currentmatchingcache publicmetadata gives 2026 Nov 30 datehint only; not primaryverified. Actual primaryPubMedopen InternalError/URLnotaccessible; independent exactPMID/title search did not retrieve targetprimary results. OriginalDOIopen alsoInternalError. Retrieve legalprimary methods/sample/selection, escalation/death definitions/absoluteevents/uncertainty, comparatorandconfounding, harms, follow-up and earliestpublisher/correction history; assess US EDhospital-at-home dispositionconsequence.\n\nDecember8 follow-up: Actual indexed PRIMARYPubMed abstract retrieved, Lee et al.; article dateNovember30,2026. RetrospectiveTaiwan3centerEDhospital-at-home cohort447episodes/404adults with infection, meanage80.3y:32episodes(7.2%) escalatedordied,29wardadmissions/3deaths, medianeventday6(IQR4\u20138). No concurrentusualcarecomparator; UTIassociation attenuated in sensitivityanalyses. OriginalScienceDirectPII S073567572600625XopenInternalError. ExactDOI correctionquery returned original, no applicable notice, notproof ofabsence. Next: legalpublisherfirstonline, selection/monitoring/transferprotocol, episodeclustering/uncertainty and sourceavailability; do not claim comparative safety or extend toUSdisposition without appraisal.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43125918/",
@@ -1443,7 +1443,7 @@
     {
       "doi": "10.1016/j.ajem.2026.11.039",
       "pmid": "43131736",
-      "reason": "Identifying vital sign thresholds in pediatric emergency triage: derivation and evaluation in a large multicenter registry. Fresh public cache metadata only; datehint 2026 Dec 1. ExactPMID indexed primary search did not retrieve target evidence. Retrieve legal original earliest electronic day, design/sample and external validation, numerical discrimination/calibration or threshold sensitivities/specificities/CIs, reference standard/missingness, clinical utility and harms/corrections before selection. Prognosis scores must not become a basis for premature withdrawal of resuscitation.",
+      "reason": "Identifying vital sign thresholds in pediatric emergency triage: derivation and evaluation in a large multicenter registry. Fresh public cache metadata only; datehint 2026 Dec 1. ExactPMID indexed primary search did not retrieve target evidence. Retrieve legal original earliest electronic day, design/sample and external validation, numerical discrimination/calibration or threshold sensitivities/specificities/CIs, reference standard/missingness, clinical utility and harms/corrections before selection. Prognosis scores must not become a basis for premature withdrawal of resuscitation.\n\nDecember8 follow-up: Actual indexed PRIMARYPubMed abstract retrieved, Kottapalli et al.; article dateDecember1,2026. RetrospectivePECARN2012\u20132021,5233463encounters aged30days\u2013<18y,70/30randomtrain/test split. Mortality sensitivity83.3\u201387.2%vs53.4\u201362.9%PALS, specificity26.0\u201326.7%vs57.8\u201377.3%; poor specificity is a major tradeoff, not demonstrated clinical benefit. Not independent externalvalidation. OriginalScienceDirectPII S0735675726006297 openInternalError. ExactDOI correctionquery returned original, no applicable notice, notproof ofabsence. Next: verify earliestpublisherhistory, age-specific thresholds, CIs/missingness/referenceoutcomes and externalutility/harms; no stand-alone discharge threshold or replacementPALS recommendation. Abstractreviewed; fulltextavailability notverified.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43131736/",
@@ -1452,7 +1452,7 @@
     {
       "doi": "10.1016/j.ajem.2026.11.035",
       "pmid": "43131735",
-      "reason": "Prediction model for neurological outcome in pediatric out-of-hospital cardiac arrest before ICU admission. Fresh public cache metadata only; datehint 2026 Nov 27. ExactPMID indexed primary search did not retrieve target evidence. Retrieve legal original earliest electronic day, design/sample and external validation, numerical discrimination/calibration or threshold sensitivities/specificities/CIs, reference standard/missingness, clinical utility and harms/corrections before selection. Prognosis scores must not become a basis for premature withdrawal of resuscitation.",
+      "reason": "Prediction model for neurological outcome in pediatric out-of-hospital cardiac arrest before ICU admission. Fresh public cache metadata only; datehint 2026 Nov 27. ExactPMID indexed primary search did not retrieve target evidence. Retrieve legal original earliest electronic day, design/sample and external validation, numerical discrimination/calibration or threshold sensitivities/specificities/CIs, reference standard/missingness, clinical utility and harms/corrections before selection. Prognosis scores must not become a basis for premature withdrawal of resuscitation.\n\nDecember8 follow-up: Actual indexed PRIMARYPubMed abstract retrieved, Yasuda et al.; article dateNovember27,2026. RetrospectiveJapaneseJAAMOHCA2014\u20132022,344children afterROSC(55good1monthPCPC<=2), excludingtrauma/ECPR. Fourpredictors: initialrhythm, prehospitalROSC, motorGCS,pH; bootstrapcorrectedAUC0.944, geographiccrossvalidation0.892\u20130.966. This is not independentexternalvalidation or a withdrawal/termination tool. OriginalScienceDirectPII S0735675726006236openInternalError. ExactDOI correctionquery returned original, no applicable notice, notproof ofabsence. Next: verify publisherhistory, measurementtiming/sedation/missingness, calibration/uncertainty and externalclinicalutility/fulltextavailability before selection.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43131735/",
@@ -1461,7 +1461,7 @@
     {
       "doi": "10.1016/j.resuscitation.2026.111410",
       "pmid": "43139155",
-      "reason": "Duration of Resuscitation and Outcomes in In-Hospital Cardiac Arrest in the United States. Fresh matching cache title/identifier/datehint December4 only. Actual search_service.open primary PubMed and originalDOI both InternalError/URLnotaccessible; exactPMID/title and officialjournalDOI indexed searches did not retrieve targetprimary. Secondary summaries are discovery only and numerical results not imported. Retrieve legal primary design/registry population, hospital-level exposure definition, adjusted survival/neurological estimates with CIs and rhythminteraction, selection/confounding, firstonline/corrections. Do not infer an individual termination threshold or causality.",
+      "reason": "Duration of Resuscitation and Outcomes in In-Hospital Cardiac Arrest in the United States. Fresh matching cache title/identifier/datehint December4 only. Actual search_service.open primary PubMed and originalDOI both InternalError/URLnotaccessible; exactPMID/title and officialjournalDOI indexed searches did not retrieve targetprimary. Secondary summaries are discovery only and numerical results not imported. Retrieve legal primary design/registry population, hospital-level exposure definition, adjusted survival/neurological estimates with CIs and rhythminteraction, selection/confounding, firstonline/corrections. Do not infer an individual termination threshold or causality.\n\nDecember8: Actual indexed PRIMARYPubMedabstract now retrieved with identifiers/authors and electronicDecember4. USGWTG-R observational308517adults(2009\u20132024),23% survival; each5min hospital-level duration among nonsustainedROSC adjustedRR1.02(95%CI0.99\u20131.05), RD0.4percentagepoints(-0.2to1.1). Rhythm interaction reported, not individualized stopping rule or causal benefit. Publisherfulltextopen InternalError; exactDOI correctionquery found original/secondary leads, no applicable correctionnotice. Next: verify earliestpublisherhistory/legalavailability, complete exposure/selection/neurologicoutcomes/uncertainty and correctionstatus; no fulltextreview or terminationrecommendation.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43139155/",
@@ -1484,34 +1484,61 @@
       "sourceId": "acog",
       "canonicalUrl": "https://www.acog.org/clinical/guidance/practice-advisory/2026/10/use-of-glucagon-like-peptide-1-receptor-agonists-in-pregnancy-and-lactation/",
       "discoveredDate": "2026-12-07"
+    },
+    {
+      "doi": "10.1161/CIR.0000000000001487",
+      "pmid": "43146459",
+      "reason": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management. Actual official AHA directory/hub/summary/TopThingsToKnow and indexed primary PubMed43146459 abstract retrieved; AHA citation explicitly firstonlineDecember7,2026. Mukherjee et al., AHA scientific statement synthesizing evidence/expertconsensus, not randomized evidence. OriginalCirculation and epdf opens failed InternalError/URLnotaccessible; officialsummary reviewed only, no comprehensive fulltext claim. Retrieve legal complete original recommendations, ED diagnostic/risk/disposition and treatment applicability, urgent imaging/biopsy exceptions, harms, recommendation-specific strength/certainty if assigned, prior-guidance changes and corrections before selection. ExactDOI correction/erratum/retraction query returned primaryoriginal without applicable correctingnotice, not proof ofabsence. Important date-eligible guidance appraisal remains unresolved; preserve issue hold.",
+      "status": "needs-primary-review",
+      "sourceId": "aha-asa",
+      "canonicalUrl": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001487",
+      "discoveredDate": "2026-12-08"
+    },
+    {
+      "doi": "10.3760/cma.j.cn112147-20260930-00594",
+      "pmid": "43144860",
+      "reason": "Chinese Thoracic Society2026 adult community-acquired-pneumonia clinical practice guideline. Fresh matchingcache and actual indexed primaryPubMed Englishabstract/recommendation passages retrieved; exacttitle/issuingbody/DOI verified. PubMedDecember12,2026 is print, later than today, and no earliest electronic day is exposed; do not invent eligibility. DirectPubMedopen InternalError. Retrieve legal original release/version/corrections, full41question recommendations and gradingmethod, EDseverity/admission/ICU criteria, diagnostic/antimicrobial regimens, timing/steroid exceptions/harms and differences in resistance/availability from US practice. Important possible in-windowguidance held pending date and complete appraisal; no newarticle or futuredatedrecord.\n\nDecember8 postmilestone: Original DOI open also failed InternalError/URLnotaccessible; no publisher electronic day recovered. Preserve date/full-guideline hold.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43144860/",
+      "discoveredDate": "2026-12-08"
+    },
+    {
+      "doi": "10.1186/s13017-026-00728-5",
+      "pmid": "43145426",
+      "reason": "Executive summary of EANS/WSES consensus on pregnant women with severe isolatedTBI. Actual indexed PRIMARYPubMedabstract gives electronicSeptember11,2026; beforeOctober19normalstart. ModifiedDelphi115physicians/36statements; vote-based suggestion labels are not GRADE evidence certainty. Retrospective-only candidate; retrieve legal fulloriginal/earliesthistory, maternal-fetal imaging/resuscitation/ICP/neurosurgical/delivery pathways, exceptions/harms, full strength and corrections. No backfillwrite here and no November/Decemberissuehold solely from lateindexing.",
+      "status": "held",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43145426/",
+      "discoveredDate": "2026-12-08"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December7 partial: current_discovery fresh matching snapshot EDAT2026-10-17\u20132026-12-06 completely title-screened in ordinal pages<=100 (EM405/general233/specialty343/guidance216). Required recovery2026-09-27\u20132026-12-07 incomplete: September27\u2013October16 and December7/later indexing. Actual search_service.open E-utilities and identical-query officialPubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-07.",
+      "lastError": "December8 partial: fresh exact-query current_discovery EDAT2026-10-17\u20132026-12-07 completely title-screened in ordinal pages<=100 (405 uniquePMIDs; retrieved 2026-12-07T21:48:20.449479+00:00). Recovery2026-09-27\u20132026-12-08 incomplete: September27\u2013October16 and December8/later indexing absent. Actual search_service.open E-utilities and identical-query PubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-08.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-07T10:08:04Z",
+      "lastAttemptAt": "2026-12-08T10:07:33Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December7 partial: current_discovery fresh matching snapshot EDAT2026-10-17\u20132026-12-06 completely title-screened in ordinal pages<=100 (EM405/general233/specialty343/guidance216). Required recovery2026-09-27\u20132026-12-07 incomplete: September27\u2013October16 and December7/later indexing. Actual search_service.open E-utilities and identical-query officialPubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-07.",
+      "lastError": "December8 partial: fresh exact-query current_discovery EDAT2026-10-17\u20132026-12-07 completely title-screened in ordinal pages<=100 (234 uniquePMIDs; retrieved 2026-12-07T21:48:20.922682+00:00). Recovery2026-09-27\u20132026-12-08 incomplete: September27\u2013October16 and December8/later indexing absent. Actual search_service.open E-utilities and identical-query PubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-08.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-07T10:08:04Z",
+      "lastAttemptAt": "2026-12-08T10:07:33Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December7 partial: current_discovery fresh matching snapshot EDAT2026-10-17\u20132026-12-06 completely title-screened in ordinal pages<=100 (EM405/general233/specialty343/guidance216). Required recovery2026-09-27\u20132026-12-07 incomplete: September27\u2013October16 and December7/later indexing. Actual search_service.open E-utilities and identical-query officialPubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-07.",
+      "lastError": "December8 partial: fresh exact-query current_discovery EDAT2026-10-17\u20132026-12-07 completely title-screened in ordinal pages<=100 (220 uniquePMIDs; retrieved 2026-12-07T21:48:21.913223+00:00). Recovery2026-09-27\u20132026-12-08 incomplete: September27\u2013October16 and December8/later indexing absent. Actual search_service.open E-utilities and identical-query PubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-08.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-07T10:08:04Z",
+      "lastAttemptAt": "2026-12-08T10:07:33Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December7 partial: current_discovery fresh matching snapshot EDAT2026-10-17\u20132026-12-06 completely title-screened in ordinal pages<=100 (EM405/general233/specialty343/guidance216). Required recovery2026-09-27\u20132026-12-07 incomplete: September27\u2013October16 and December7/later indexing. Actual search_service.open E-utilities and identical-query officialPubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-07.",
+      "lastError": "December8 partial: fresh exact-query current_discovery EDAT2026-10-17\u20132026-12-07 completely title-screened in ordinal pages<=100 (343 uniquePMIDs; retrieved 2026-12-07T21:48:21.378167+00:00). Recovery2026-09-27\u20132026-12-08 incomplete: September27\u2013October16 and December8/later indexing absent. Actual search_service.open E-utilities and identical-query PubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-08.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-07T10:08:04Z",
+      "lastAttemptAt": "2026-12-08T10:07:33Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1526,9 +1553,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-08T01:52:34.610994+00:00",
-    "commit": "0c3b1e6dbeb3970cb50ed9ca1dcb2328aab78706",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/47966061562",
+    "at": "2026-12-08T18:09:36.768312+00:00",
+    "commit": "83b025b4288993af0a6b4c49003a8bb42b2d3098",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/48126579435",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
