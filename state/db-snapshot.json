@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "15601a297d3f2bb33901124690cd1b7bc3427cf137796d6170818e3bca30b774",
+  "snapshotHash": "0d8d1f1de65c3fc0983e1e8cac66f9cb5f44c06db9756915aa0cc4fb2491f935",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -27,6 +27,7 @@
     "article:clear-colchicine-ami-2024": 1,
     "article:clear-spironolactone-ami-2024": 1,
     "article:clovers": 1,
+    "article:cordmilk-neonatal-resuscitation-2026": 1,
     "article:crp-esr-spinal-infection-2025": 1,
     "article:danger-shock-renal-outcomes-2024": 3,
     "article:device": 1,
@@ -143,6 +144,7 @@
     "audit:daily-2026-12-07": 1,
     "audit:daily-2026-12-08": 2,
     "audit:daily-2026-12-09": 2,
+    "audit:daily-2026-12-10": 1,
     "audit:weekly-2026-11-02": 4,
     "audit:weekly-2026-11-09": 3,
     "issue:2024-06-17": 1,
@@ -152,7 +154,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 59
+    "state:publishing": 60
   },
-  "revisionFingerprint": "3cde172737b1b62c9fd20548fbc6ec46"
+  "revisionFingerprint": "298651216615093e516817d6f0d9eb84"
 }

@@ -1515,7 +1515,7 @@
     {
       "doi": "10.1080/10903127.2026.2770139",
       "pmid": "43148036",
-      "reason": "Prehospital Trauma Compendium: Medically Directed Rescue: A position statement of NAEMSP. Fresh exact-query current_discovery public metadata only; electronicdate hintDecember7,2026. Actual search_service.open targetPubMed and DOI returned InternalError/URLnotaccessible; separate officialprimarydomain searches yielded a different2024entrappedpatientstatement, not target. Secondary leads are discoveryonly; recommendations not primaryverified. Retrieve legaloriginal earliestpublicday/co-release, exactauthors/organization, review/consensusmethod, rescue-scene indications/exclusions, assessment/airway/hemorrhage/analgesia/hypothermia/crush and extrication/transport pathways, physicianoversight/team-safety exceptions, strength/uncertainty, harms and corrections/supersedingguidance. Do not substitute olderstatement or infer doses. Important possible date-eligible guidance unresolved; preserve issuehold pending verification.",
+      "reason": "Prehospital Trauma Compendium: Medically Directed Rescue: A position statement of NAEMSP. Fresh exact-query current_discovery public metadata only; electronicdate hintDecember7,2026. Actual search_service.open targetPubMed and DOI returned InternalError/URLnotaccessible; separate officialprimarydomain searches yielded a different2024entrappedpatientstatement, not target. Secondary leads are discoveryonly; recommendations not primaryverified. Retrieve legaloriginal earliestpublicday/co-release, exactauthors/organization, review/consensusmethod, rescue-scene indications/exclusions, assessment/airway/hemorrhage/analgesia/hypothermia/crush and extrication/transport pathways, physicianoversight/team-safety exceptions, strength/uncertainty, harms and corrections/supersedingguidance. Do not substitute olderstatement or infer doses. Important possible date-eligible guidance unresolved; preserve issuehold pending verification.\n\nDecember 10: Actual primary open failed Internal Error/URL not accessible; distinct exact-title/identifier official-domain search did not retrieve target original. No secondary clinical claims imported. Preserve legal primary/date/complete recommendation and correction-review action and date-eligible issue hold.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43148036/",
@@ -1524,7 +1524,7 @@
     {
       "doi": "10.1007/s00405-026-10762-3",
       "pmid": "43149817",
-      "reason": "The BLADE protocol for emergency management of TORS haemorrhage: an international Delphi consensus. Fresh exact-querycache title/DOI/PMIDmetadata only; electronicdate hintDecember7,2026. Actual primarySpringer and PubMed opens InternalError/URLnotaccessible; distinct exacttitleofficialdomain searches didnot retrieve targetprimary. Secondaryabstract is discoveryonly; clinicalrecommendations/numbers not imported. Retrieve legaloriginal earliest electronicday/authors/version, completealgorithm/Delphimethods, ED bleeding-severity/airway/resuscitation/TXA/coagulopathy pathways, sentinelbleed/disposition/ENT/IRtransfer thresholds, surgical/imagingexceptions, contraindications/harms, strength/certainty/disagreements and corrections. Rare life-threatening postoperativehemorrhage may be consequential; hold date-eligibleissue until importantcandidate verified.",
+      "reason": "The BLADE protocol for emergency management of TORS haemorrhage: an international Delphi consensus. Fresh exact-querycache title/DOI/PMIDmetadata only; electronicdate hintDecember7,2026. Actual primarySpringer and PubMed opens InternalError/URLnotaccessible; distinct exacttitleofficialdomain searches didnot retrieve targetprimary. Secondaryabstract is discoveryonly; clinicalrecommendations/numbers not imported. Retrieve legaloriginal earliest electronicday/authors/version, completealgorithm/Delphimethods, ED bleeding-severity/airway/resuscitation/TXA/coagulopathy pathways, sentinelbleed/disposition/ENT/IRtransfer thresholds, surgical/imagingexceptions, contraindications/harms, strength/certainty/disagreements and corrections. Rare life-threatening postoperativehemorrhage may be consequential; hold date-eligibleissue until importantcandidate verified.\n\nDecember 10: Actual primary open failed Internal Error/URL not accessible; distinct exact-title/identifier official-domain search did not retrieve target original. No secondary clinical claims imported. Preserve legal primary/date/complete recommendation and correction-review action and date-eligible issue hold.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-guidance",
       "canonicalUrl": "https://link.springer.com/article/10.1007/s00405-026-10762-3",
@@ -1538,34 +1538,79 @@
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43152682/",
       "discoveredDate": "2026-12-09"
+    },
+    {
+      "doi": "10.1080/10903127.2026.2775520",
+      "pmid": "43153570",
+      "reason": "Early warning scores in the prehospital setting to predict pediatric patient admission to hospital, ICU or mortality: A systematic review. Fresh exact-query public metadata only; electronic-date hint 2026 Dec 8, not completed clinical research. Target PubMed open failed Internal Error/URL not accessible; distinct indexed primary exact-PMID search did not retrieve target. Verify original history, cohorts/reference standards, thresholds, accuracy/CIs, external validation and clinical misses/harms; no disposition rule inferred.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43153570/",
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "doi": "10.1097/TA.0000000000005259",
+      "pmid": "43159597",
+      "reason": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion. Fresh exact-query public metadata only; electronic-date hint 2026 Dec 9, not completed clinical research. Potentially consequential empiric PCC trauma evidence: target PubMed open failed Internal Error/URL not accessible; distinct exact-title and DOI/primary-domain searches did not retrieve target original. Verify design/randomization, transfusion-prediction criteria, studied dose/timing/comparator, numerical benefit/CIs and thrombotic harms, first-online/corrections before selecting; no empiric PCC recommendation inferred.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43159597/",
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "doi": "10.1097/AOG.0000000000006496",
+      "pmid": "43157966",
+      "reason": "Vacuum-Induced Compared With Balloon Tamponade Devices for Postpartum Hemorrhage: A Systematic Review and Meta-analysis. Fresh exact-query public metadata only; electronic-date hint 2026 Dec 8, not completed clinical research. Target PubMed open failed Internal Error/URL not accessible; distinct primary-domain title and exact-DOI searches retrieved different or secondary papers, not target primary. Verify original history, included designs/cohort overlap, severity, confounding, pooled effects/CIs/heterogeneity, device failure and harms; no superiority/equivalence inferred.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43157966/",
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "doi": "10.1007/s00270-026-04718-7",
+      "pmid": "43155209",
+      "reason": "Redefining Procedural Endpoints in Catheter-directed Therapy for Acute Pulmonary Embolism: A Multinational Delphi Consensus Study. Fresh exact-query public metadata only; electronic-date hint 2026 Dec 8, not completed clinical research. Retrieve legal original consensus methods/panel, exact release and complete endpoint statements, ED transfer/reperfusion consequence, strength/uncertainty, conflicts/harms and corrections; procedural endpoint agreement is not demonstrated patient benefit.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43155209/",
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "doi": "10.1056/NEJMoa2600885",
+      "pmid": "43159668",
+      "reason": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera. Fresh exact-query public metadata only; electronic-date hint 2026 Dec 9, not completed clinical research. Exact-DOI official NEJM/PubMed search did not retrieve target primary. Retrieve legal original release, design/population/sample, prophylaxis regimen/comparator, infection effect/CIs, adverse events/resistance, setting applicability and corrections. Secondary summaries are discovery only.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43159668/",
+      "discoveredDate": "2026-12-10"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December9 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-08 completely title-screened in ordinal pages<=100 (411 uniquePMIDs; retrieved2026-12-08T20:19:19.961673+00:00). Recovery2026-09-27\u20132026-12-09 incomplete: September27\u2013October16 and December9/later indexing absent. Actual search_service.open E-utilities and identical-query PubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-09.",
+      "lastError": "December 10 partial: exact-query current_discovery EDAT 2026-10-17\u20132026-12-09 completely metadata-screened in ordinal pages <=100; recovery EDAT 2026-09-27\u20132026-12-10 incomplete (September 27\u2013October 16 and December 10/later indexing absent). Actual search_service_web_run.open E-utilities and identical-query PubMed HTML failed Internal Error/URL not accessible. Preserve successfulThrough; see daily-2026-12-10.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-09T10:09:49Z",
+      "lastAttemptAt": "2026-12-10T10:11:03Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December9 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-08 completely title-screened in ordinal pages<=100 (236 uniquePMIDs; retrieved2026-12-08T20:19:20.487595+00:00). Recovery2026-09-27\u20132026-12-09 incomplete: September27\u2013October16 and December9/later indexing absent. Actual search_service.open E-utilities and identical-query PubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-09.",
+      "lastError": "December 10 partial: exact-query current_discovery EDAT 2026-10-17\u20132026-12-09 completely metadata-screened in ordinal pages <=100; recovery EDAT 2026-09-27\u20132026-12-10 incomplete (September 27\u2013October 16 and December 10/later indexing absent). Actual search_service_web_run.open E-utilities and identical-query PubMed HTML failed Internal Error/URL not accessible. Preserve successfulThrough; see daily-2026-12-10.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-09T10:09:49Z",
+      "lastAttemptAt": "2026-12-10T10:11:03Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December9 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-08 completely title-screened in ordinal pages<=100 (231 uniquePMIDs; retrieved2026-12-08T20:19:21.583798+00:00). Recovery2026-09-27\u20132026-12-09 incomplete: September27\u2013October16 and December9/later indexing absent. Actual search_service.open E-utilities and identical-query PubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-09.",
+      "lastError": "December 10 partial: exact-query current_discovery EDAT 2026-10-17\u20132026-12-09 completely metadata-screened in ordinal pages <=100; recovery EDAT 2026-09-27\u20132026-12-10 incomplete (September 27\u2013October 16 and December 10/later indexing absent). Actual search_service_web_run.open E-utilities and identical-query PubMed HTML failed Internal Error/URL not accessible. Preserve successfulThrough; see daily-2026-12-10.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-09T10:09:49Z",
+      "lastAttemptAt": "2026-12-10T10:11:03Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December9 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-08 completely title-screened in ordinal pages<=100 (351 uniquePMIDs; retrieved2026-12-08T20:19:21.053021+00:00). Recovery2026-09-27\u20132026-12-09 incomplete: September27\u2013October16 and December9/later indexing absent. Actual search_service.open E-utilities and identical-query PubMedHTML failed InternalError/URLnotaccessible. Preserve successfulThrough; see daily-2026-12-09.",
+      "lastError": "December 10 partial: exact-query current_discovery EDAT 2026-10-17\u20132026-12-09 completely metadata-screened in ordinal pages <=100; recovery EDAT 2026-09-27\u20132026-12-10 incomplete (September 27\u2013October 16 and December 10/later indexing absent). Actual search_service_web_run.open E-utilities and identical-query PubMed HTML failed Internal Error/URL not accessible. Preserve successfulThrough; see daily-2026-12-10.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-09T10:09:49Z",
+      "lastAttemptAt": "2026-12-10T10:11:03Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1580,9 +1625,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-09T20:42:59.485989+00:00",
-    "commit": "470dd12454baaf333265238f510a9dc53d06cb45",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/48400612988",
+    "at": "2026-12-10T14:20:17.534720+00:00",
+    "commit": "0d1e2d2ebbb8e8ade239f5b71ceb4fd62fcfcb60",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/48566220889",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
