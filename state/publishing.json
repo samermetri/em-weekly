@@ -1488,7 +1488,7 @@
     {
       "doi": "10.1161/CIR.0000000000001487",
       "pmid": "43146459",
-      "reason": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management. Actual official AHA directory/hub/summary/TopThingsToKnow and indexed primary PubMed43146459 abstract retrieved; AHA citation explicitly firstonlineDecember7,2026. Mukherjee et al., AHA scientific statement synthesizing evidence/expertconsensus, not randomized evidence. OriginalCirculation and epdf opens failed InternalError/URLnotaccessible; officialsummary reviewed only, no comprehensive fulltext claim. Retrieve legal complete original recommendations, ED diagnostic/risk/disposition and treatment applicability, urgent imaging/biopsy exceptions, harms, recommendation-specific strength/certainty if assigned, prior-guidance changes and corrections before selection. ExactDOI correction/erratum/retraction query returned primaryoriginal without applicable correctingnotice, not proof ofabsence. Important date-eligible guidance appraisal remains unresolved; preserve issue hold.",
+      "reason": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management. Actual official AHA directory/hub/summary/TopThingsToKnow and indexed primary PubMed43146459 abstract retrieved; AHA citation explicitly firstonlineDecember7,2026. Mukherjee et al., AHA scientific statement synthesizing evidence/expertconsensus, not randomized evidence. OriginalCirculation and epdf opens failed InternalError/URLnotaccessible; officialsummary reviewed only, no comprehensive fulltext claim. Retrieve legal complete original recommendations, ED diagnostic/risk/disposition and treatment applicability, urgent imaging/biopsy exceptions, harms, recommendation-specific strength/certainty if assigned, prior-guidance changes and corrections before selection. ExactDOI correction/erratum/retraction query returned primaryoriginal without applicable correctingnotice, not proof ofabsence. Important date-eligible guidance appraisal remains unresolved; preserve issue hold.\n\nDecember12: Official AHA indexed hub and Top Things retrieved again; December7 citation retained. Original Circulation open failed Internal Error/URL not accessible. Complete original recommendation/exception/strength/correction appraisal remains required; no full-text review claimed.",
       "status": "needs-primary-review",
       "sourceId": "aha-asa",
       "canonicalUrl": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001487",
@@ -1551,7 +1551,7 @@
     {
       "doi": "10.1097/TA.0000000000005259",
       "pmid": "43159597",
-      "reason": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion. Fresh exact-query public metadata only; electronic-date hint 2026 Dec 9, not completed clinical research. Potentially consequential empiric PCC trauma evidence: target PubMed open failed Internal Error/URL not accessible; distinct exact-title and DOI/primary-domain searches did not retrieve target original. Verify design/randomization, transfusion-prediction criteria, studied dose/timing/comparator, numerical benefit/CIs and thrombotic harms, first-online/corrections before selecting; no empiric PCC recommendation inferred.\n\nDecember11: PRIMARY AAST 2026 oral-abstract PDF page1 retrieved: https://www.aast.org/static/dba43525-90df-4dbf-a6688048f81f9cb1/2026-Orals-Blinded.pdf . TAP international double-blind RCT:1366 enrolled,868 modified-ITT; 6h deaths PCC31/432 vs placebo18/436; modeled placebo-minus-PCC difference -2.8 percentage points (95%credible interval -5.8 to0.1); dialysis AKI RR1.82(95%CI1.17\u20132.83). Conference abstract only; final journal report, dose/eligibility, analysis exclusions, complete harms and earliest journal history unverified. Target PubMed open Internal Error; distinct official-domain/DOI searches did not retrieve final paper. ExactDOI correction search returned secondary/unrelated leads, no verified notice. Obtain legal final paper/protocol, compare prior trials, verify earliest dates/corrections; keep important primary-review hold.",
+      "reason": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion. Fresh exact-query public metadata only; electronic-date hint 2026 Dec 9, not completed clinical research. Potentially consequential empiric PCC trauma evidence: target PubMed open failed Internal Error/URL not accessible; distinct exact-title and DOI/primary-domain searches did not retrieve target original. Verify design/randomization, transfusion-prediction criteria, studied dose/timing/comparator, numerical benefit/CIs and thrombotic harms, first-online/corrections before selecting; no empiric PCC recommendation inferred.\n\nDecember11: PRIMARY AAST 2026 oral-abstract PDF page1 retrieved: https://www.aast.org/static/dba43525-90df-4dbf-a6688048f81f9cb1/2026-Orals-Blinded.pdf . TAP international double-blind RCT:1366 enrolled,868 modified-ITT; 6h deaths PCC31/432 vs placebo18/436; modeled placebo-minus-PCC difference -2.8 percentage points (95%credible interval -5.8 to0.1); dialysis AKI RR1.82(95%CI1.17\u20132.83). Conference abstract only; final journal report, dose/eligibility, analysis exclusions, complete harms and earliest journal history unverified. Target PubMed open Internal Error; distinct official-domain/DOI searches did not retrieve final paper. ExactDOI correction search returned secondary/unrelated leads, no verified notice. Obtain legal final paper/protocol, compare prior trials, verify earliest dates/corrections; keep important primary-review hold.\n\nDecember12: Target original PubMed open failed Internal Error/URL not accessible; distinct indexed exact-PMID/DOI official-primary searches again did not retrieve final journal report. Preserve previous conference-only evidence and full-paper/dose/analysis/harms/correction review hold.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-specialty",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43159597/",
@@ -1610,34 +1610,88 @@
       "sourceId": "pubmed-specialty",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43165256/",
       "discoveredDate": "2026-12-11"
+    },
+    {
+      "doi": "10.1001/jama.2026.23967",
+      "pmid": "43170719",
+      "reason": "FOCUS selective intra-arterial cooling/thrombectomy RCT. Fresh exact-query metadata and official JAMA listing verify December11,2026; original PubMed, DOI and documented publisher-DOI opens failed Internal Error/URL not accessible. Indexed official publisher research summary and editorial retrieved for discovery only; no original trial numerical effect imported as primary evidence. Companion CHILL-ART original main text appraised separately. Retrieve legal original complete methods/results, cooling phases and comparator, mRS ordinal effect/CIs, bleeding/infection/procedural harms, exclusions/imaging selection, protocol/corrections and reconcile discordant findings before unified recommendation. Important date-eligible issue hold remains.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43170719/",
+      "discoveredDate": "2026-12-12"
+    },
+    {
+      "doi": "10.1111/acem.70453",
+      "pmid": "43170458",
+      "reason": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial. Fresh exact-query public metadata only; December2026 print hint has no exact electronic day. PubMed and DOI opens failed Internal Error/URL not accessible; distinct exact-title/DOI publisher-domain queries did not retrieve target original. Do not substitute different nebulized-fentanyl trials. Retrieve legal original earliest history/authors, eligibility/sample, three studied doses/delivery and comparator, pain/rescue effects/CIs, respiratory/sedation harms, protocol/corrections before selecting.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43170458/",
+      "discoveredDate": "2026-12-12"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.12.002",
+      "pmid": "43166008",
+      "reason": "Evaluation of the test characteristics of fecal occult blood testing for gastrointestinal bleeding in the emergency department. Exact-query metadata title/identifier/datehint December4,2026 only, not primary appraisal. Retrieve legal original earliest history, population/sample/indication, reference standard and verification bias, sensitivity/specificity/CIs and consequential misses/harms; assess incremental management value and corrections. No occult-blood-based disposition rule inferred.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43166008/",
+      "discoveredDate": "2026-12-12"
+    },
+    {
+      "doi": "10.1111/acem.70452",
+      "pmid": "43167556",
+      "reason": "Impact of Pulmonary Embolism Response Team Model on Advanced Interventions and All-Cause Mortality. Exact-query public metadata only; multicenter label and December2026 print hint are not primary design/date verification. Retrieve original first-online history, cohort/sample, selection and implementation timing, adjusted outcomes/CIs, bleeding/procedural harms and confounding; determine clinically consequential ED benefit before selecting. No causal mortality claim from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43167556/",
+      "discoveredDate": "2026-12-12"
+    },
+    {
+      "doi": "10.1182/bloodadvances.2025018818",
+      "pmid": "41637560",
+      "reason": "Guideline on the emergency management of critical bleeding in patients with immune thrombocytopenia. Actual indexed primary Blood Advances/PubMed/PMC material retrieved; publisher August13,2026 versus PMC epubAugust15,2026 (secondary hints suggest still earlier release) requires earliest-version reconciliation. All are before October19 normal coverageStart: retrospective-only, no new normal article/backfill write. Distinct from rejected initial/second-line ASH ITP guidance; preserve that entry. Retrieve complete legal guideline/version/corrections, critically bleeding adult/child pathways, interventions/dose/timing, harms, recommendation-specific strength/certainty and exceptions before comprehensive summary.",
+      "status": "needs-primary-review",
+      "sourceId": "ash",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/41637560/",
+      "discoveredDate": "2026-12-12"
+    },
+    {
+      "doi": null,
+      "pmid": null,
+      "reason": "Early effects of bolus versus continuous infusion furosemide in acute decompensated heart failure: a randomized double-blind study. Independent dated EM-publisher search retrieved original publisher header only (single-center prospective randomized double-blind parallel-group ED trial); crawl/publication-relative labels do not verify earliest day. Retrieve original exact date/DOI/PMID/authors/sample, doses/timing, early symptoms/diuresis and patient-centered outcomes/CIs, renal/electrolyte/hemodynamic harms, eligibility/protocol/corrections before clinical appraisal or inclusion.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://www.sciencedirect.com/science/article/pii/S0735675726004055",
+      "discoveredDate": "2026-12-12"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December11 partial: fresh exact-query current_discovery EDAT2026-10-17\u20132026-12-10 fully metadata-screened in ordinal pages<=100; recovery EDAT2026-09-27\u20132026-12-11 incomplete (September27\u2013October16 and December11/later indexing absent). Actual search_service_web_run.open E-utilities and identical-query PubMed HTML failed Internal Error/URL not accessible. Preserve successfulThrough; important candidate holds remain; see daily-2026-12-11.",
+      "lastError": "December12 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-11 fully title-screened in ordinal pages<=100 (428 unique candidates); requested retained recovery EDAT2026-09-27\u20132026-12-12 remains incomplete. E-utilities and identical-query official PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough; important primary-review holds remain. See daily-2026-12-12.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-11T10:09:55Z",
+      "lastAttemptAt": "2026-12-12T10:06:21Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December11 partial: fresh exact-query current_discovery EDAT2026-10-17\u20132026-12-10 fully metadata-screened in ordinal pages<=100; recovery EDAT2026-09-27\u20132026-12-11 incomplete (September27\u2013October16 and December11/later indexing absent). Actual search_service_web_run.open E-utilities and identical-query PubMed HTML failed Internal Error/URL not accessible. Preserve successfulThrough; important candidate holds remain; see daily-2026-12-11.",
+      "lastError": "December12 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-11 fully title-screened in ordinal pages<=100 (261 unique candidates); requested retained recovery EDAT2026-09-27\u20132026-12-12 remains incomplete. E-utilities and identical-query official PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough; important primary-review holds remain. See daily-2026-12-12.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-11T10:09:55Z",
+      "lastAttemptAt": "2026-12-12T10:06:21Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December11 partial: fresh exact-query current_discovery EDAT2026-10-17\u20132026-12-10 fully metadata-screened in ordinal pages<=100; recovery EDAT2026-09-27\u20132026-12-11 incomplete (September27\u2013October16 and December11/later indexing absent). Actual search_service_web_run.open E-utilities and identical-query PubMed HTML failed Internal Error/URL not accessible. Preserve successfulThrough; important candidate holds remain; see daily-2026-12-11.",
+      "lastError": "December12 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-11 fully title-screened in ordinal pages<=100 (249 unique candidates); requested retained recovery EDAT2026-09-27\u20132026-12-12 remains incomplete. E-utilities and identical-query official PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough; important primary-review holds remain. See daily-2026-12-12.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-11T10:09:55Z",
+      "lastAttemptAt": "2026-12-12T10:06:21Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December11 partial: fresh exact-query current_discovery EDAT2026-10-17\u20132026-12-10 fully metadata-screened in ordinal pages<=100; recovery EDAT2026-09-27\u20132026-12-11 incomplete (September27\u2013October16 and December11/later indexing absent). Actual search_service_web_run.open E-utilities and identical-query PubMed HTML failed Internal Error/URL not accessible. Preserve successfulThrough; important candidate holds remain; see daily-2026-12-11.",
+      "lastError": "December12 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-11 fully title-screened in ordinal pages<=100 (395 unique candidates); requested retained recovery EDAT2026-09-27\u20132026-12-12 remains incomplete. E-utilities and identical-query official PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough; important primary-review holds remain. See daily-2026-12-12.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-11T10:09:55Z",
+      "lastAttemptAt": "2026-12-12T10:06:21Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1652,9 +1706,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-12T05:47:36.548549+00:00",
-    "commit": "bf2017e23820679409bcaf0cdfe40efadc01022b",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/48937984690",
+    "at": "2026-12-12T22:00:05.926710+00:00",
+    "commit": "2d1270c4a8831aad025422ea8ae9305f47828351",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/49031514678",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null

@@ -1,0 +1,54 @@
+{
+  "id": "chill-art-intraarterial-cooling-stroke-2026",
+  "doi": "10.1001/jama.2026.23982",
+  "pmid": "43170720",
+  "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial",
+  "pinned": false,
+  "sample": false,
+  "source": "JAMA",
+  "status": "published",
+  "topics": [
+    "neurology"
+  ],
+  "authors": [
+    "Zhi-Xin Huang",
+    "Xuelin Zhang",
+    "Raul G. Nogueira",
+    "CHILL-ART Group"
+  ],
+  "ranking": {
+    "design": 4,
+    "novelty": 4,
+    "edImpact": 3,
+    "guidelineRelevance": 0
+  },
+  "section": "Worth Knowing",
+  "summary": "This assessor-blinded trial randomized 262 patients at 26 Chinese stroke centers. At 90 days, independence occurred in 70/128 versus 53/133 patients: difference 14.8 percentage points (95% CI 2.7–26.4); adjusted RR 1.36 (1.05–1.76).",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Symptomatic hemorrhage: 7.0% versus 9.0%; pneumonia: 42.6% versus 37.6%; mortality: 13.3% versus 18.0%."
+  ],
+  "studyType": "Randomized trial",
+  "comparator": "EVT plus identically administered 22–25°C saline.",
+  "population": "Adults 18–85; ICA/M1 occlusion within 24 hours; NIHSS ≥6; prestroke mRS ≤1.",
+  "sampleSize": 262,
+  "shortTitle": "CHILL-ART: focal cooling during thrombectomy",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Open-label treatment, one missing outcome, Chinese-center selection and an active saline comparator limit inference. Intracerebral temperature was unmeasured; safety comparisons were imprecise.",
+  "retrievedAt": "2026-12-12",
+  "canonicalUrl": "https://jamanetwork.com/journals/jama/fullarticle/2858158",
+  "intervention": "EVT plus 350 mL intra-arterial 4°C saline: 50 mL before, 300 mL after.",
+  "whyItMatters": "Promising adjunctive evidence warrants replication before routine use; maintain established reperfusion pathways.",
+  "evidenceNotes": "Indexed publisher main text reviewed; supplements unreviewed. Concurrent FOCUS primary appraisal remains queued. DOI-specific searches found no applicable correction; absence unproven.",
+  "discoveredDate": "2026-12-12",
+  "fullTextStatus": "Open-access full text available",
+  "officialPdfUrl": null,
+  "firstOnlineDate": "2026-12-11",
+  "primaryEndpoint": "90-day mRS 0–2.",
+  "reviewedMaterial": "full text",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-12"
+}

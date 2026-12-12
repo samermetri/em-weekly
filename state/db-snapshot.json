@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "19adeec601bb1016bc3bb660149f379104d92d6abdcbb3a751bafdc4ead9d6e8",
+  "snapshotHash": "8c9901c5b7a674f0dc462c2bc9ad2b86d678f4fd05c029a472b8f2bf122b0d61",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -24,6 +24,7 @@
     "article:balance-bloodstream-antibiotics-2024": 1,
     "article:bihca-bicarbonate": 1,
     "article:bretis-tnk2-stroke-2026": 1,
+    "article:chill-art-intraarterial-cooling-stroke-2026": 1,
     "article:clear-colchicine-ami-2024": 1,
     "article:clear-spironolactone-ami-2024": 1,
     "article:clovers": 1,
@@ -146,6 +147,7 @@
     "audit:daily-2026-12-09": 2,
     "audit:daily-2026-12-10": 1,
     "audit:daily-2026-12-11": 1,
+    "audit:daily-2026-12-12": 1,
     "audit:weekly-2026-11-02": 4,
     "audit:weekly-2026-11-09": 3,
     "issue:2024-06-17": 1,
@@ -155,7 +157,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 61
+    "state:publishing": 62
   },
-  "revisionFingerprint": "8b671d94468cbe8e5423fce153dde13c"
+  "revisionFingerprint": "0346eb24fdaee96d4f58b263af68db43"
 }
