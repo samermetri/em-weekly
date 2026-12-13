@@ -1,0 +1,54 @@
+{
+  "id": "focus-intraarterial-cooling-stroke-2026",
+  "doi": "10.1001/jama.2026.23967",
+  "pmid": "43170719",
+  "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial",
+  "pinned": false,
+  "sample": false,
+  "source": "JAMA",
+  "status": "published",
+  "topics": [
+    "neurology"
+  ],
+  "authors": [
+    "Ruiwen Che",
+    "Huaizhang Shi",
+    "Raul G. Nogueira",
+    "FOCUS Investigators"
+  ],
+  "ranking": {
+    "design": 4,
+    "novelty": 4,
+    "edImpact": 3,
+    "guidelineRelevance": 0
+  },
+  "section": "Worth Knowing",
+  "summary": "An assessor-blinded RCT at 12 Chinese centers randomized 258 patients. Cooling did not improve 90-day disability: adjusted common OR 1.16 (95% CI 0.75–1.79).",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Symptomatic hemorrhage: 3.1% versus 6.2%; any intracranial hemorrhage: 26.9% versus 45.3%; procedural complications: 8.5% versus 4.7%."
+  ],
+  "studyType": "Randomized trial",
+  "comparator": "Thrombectomy alone.",
+  "population": "Adults 18–80; ICA/M1 occlusion; NIHSS 6–25; thrombectomy within 24 hours.",
+  "sampleSize": 258,
+  "shortTitle": "FOCUS: cooling added no clear functional benefit",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Open-label treatment, selected centers and imprecision limit generalizability. Brain temperature was measured indirectly.",
+  "retrievedAt": "2026-12-13",
+  "canonicalUrl": "https://jamanetwork.com/journals/jama/fullarticle/2858159",
+  "intervention": "Intra-arterial 4°C saline, 490 mL: 50 mL before reperfusion, then two 220-mL infusions.",
+  "whyItMatters": "Maintain established reperfusion pathways; these findings do not support routine adjunctive cooling.",
+  "evidenceNotes": "Indexed original main text reviewed; supplements unreviewed. DOI-specific search identified no applicable correction; absence unproven. CHILL-ART used an active saline comparator.",
+  "discoveredDate": "2026-12-13",
+  "fullTextStatus": "Open-access full text available",
+  "officialPdfUrl": null,
+  "firstOnlineDate": "2026-12-11",
+  "primaryEndpoint": "90-day mRS distribution.",
+  "reviewedMaterial": "full text",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-13"
+}

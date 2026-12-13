@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "8c9901c5b7a674f0dc462c2bc9ad2b86d678f4fd05c029a472b8f2bf122b0d61",
+  "snapshotHash": "79aebdddf1d58273d2774f13e3da7bb062e6c354d53d94a092af7cb4d36ac7ab",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -24,7 +24,7 @@
     "article:balance-bloodstream-antibiotics-2024": 1,
     "article:bihca-bicarbonate": 1,
     "article:bretis-tnk2-stroke-2026": 1,
-    "article:chill-art-intraarterial-cooling-stroke-2026": 1,
+    "article:chill-art-intraarterial-cooling-stroke-2026": 2,
     "article:clear-colchicine-ami-2024": 1,
     "article:clear-spironolactone-ami-2024": 1,
     "article:clovers": 1,
@@ -39,6 +39,7 @@
     "article:escape-mevo-thrombectomy-2025": 1,
     "article:eso-eans-ich-guideline-2025": 1,
     "article:estes-polytrauma-consensus-2025": 1,
+    "article:focus-intraarterial-cooling-stroke-2026": 1,
     "article:iap-acute-pancreatitis-guideline-2025": 1,
     "article:icare-faster": 2,
     "article:idsa-complicated-uti-2025": 1,
@@ -148,6 +149,7 @@
     "audit:daily-2026-12-10": 1,
     "audit:daily-2026-12-11": 1,
     "audit:daily-2026-12-12": 1,
+    "audit:daily-2026-12-13": 1,
     "audit:weekly-2026-11-02": 4,
     "audit:weekly-2026-11-09": 3,
     "issue:2024-06-17": 1,
@@ -157,7 +159,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 62
+    "state:publishing": 63
   },
-  "revisionFingerprint": "0346eb24fdaee96d4f58b263af68db43"
+  "revisionFingerprint": "042dd64e6225b33894fa7bd0abe894f4"
 }

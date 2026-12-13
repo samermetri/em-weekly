@@ -35,14 +35,19 @@
   "sampleSize": 262,
   "shortTitle": "CHILL-ART: focal cooling during thrombectomy",
   "aiGenerated": true,
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-13",
+      "description": "Added the completed FOCUS original-paper appraisal and comparator distinction. The trials do not establish a consistent functional benefit from adjunctive cooling."
+    }
+  ],
   "humanReview": "Not yet human-reviewed",
   "limitations": "Open-label treatment, one missing outcome, Chinese-center selection and an active saline comparator limit inference. Intracerebral temperature was unmeasured; safety comparisons were imprecise.",
-  "retrievedAt": "2026-12-12",
+  "retrievedAt": "2026-12-13",
   "canonicalUrl": "https://jamanetwork.com/journals/jama/fullarticle/2858158",
   "intervention": "EVT plus 350 mL intra-arterial 4°C saline: 50 mL before, 300 mL after.",
   "whyItMatters": "Promising adjunctive evidence warrants replication before routine use; maintain established reperfusion pathways.",
-  "evidenceNotes": "Indexed publisher main text reviewed; supplements unreviewed. Concurrent FOCUS primary appraisal remains queued. DOI-specific searches found no applicable correction; absence unproven.",
+  "evidenceNotes": "Indexed publisher main text reviewed; supplements unreviewed. Concurrent FOCUS original trial now appraised: neutral ordinal disability result with thrombectomy-alone control, unlike this active-saline comparison. No applicable correction identified; absence unproven.",
   "discoveredDate": "2026-12-12",
   "fullTextStatus": "Open-access full text available",
   "officialPdfUrl": null,

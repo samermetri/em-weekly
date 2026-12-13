@@ -1612,15 +1612,6 @@
       "discoveredDate": "2026-12-11"
     },
     {
-      "doi": "10.1001/jama.2026.23967",
-      "pmid": "43170719",
-      "reason": "FOCUS selective intra-arterial cooling/thrombectomy RCT. Fresh exact-query metadata and official JAMA listing verify December11,2026; original PubMed, DOI and documented publisher-DOI opens failed Internal Error/URL not accessible. Indexed official publisher research summary and editorial retrieved for discovery only; no original trial numerical effect imported as primary evidence. Companion CHILL-ART original main text appraised separately. Retrieve legal original complete methods/results, cooling phases and comparator, mRS ordinal effect/CIs, bleeding/infection/procedural harms, exclusions/imaging selection, protocol/corrections and reconcile discordant findings before unified recommendation. Important date-eligible issue hold remains.",
-      "status": "needs-primary-review",
-      "sourceId": "pubmed-general",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43170719/",
-      "discoveredDate": "2026-12-12"
-    },
-    {
       "doi": "10.1111/acem.70453",
       "pmid": "43170458",
       "reason": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial. Fresh exact-query public metadata only; December2026 print hint has no exact electronic day. PubMed and DOI opens failed Internal Error/URL not accessible; distinct exact-title/DOI publisher-domain queries did not retrieve target original. Do not substitute different nebulized-fentanyl trials. Retrieve legal original earliest history/authors, eligibility/sample, three studied doses/delivery and comparator, pain/rescue effects/CIs, respiratory/sedation harms, protocol/corrections before selecting.",
@@ -1664,34 +1655,70 @@
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://www.sciencedirect.com/science/article/pii/S0735675726004055",
       "discoveredDate": "2026-12-12"
+    },
+    {
+      "doi": "10.1111/acem.70455",
+      "pmid": "43177775",
+      "reason": "Peripheral Perfusion-Guided Resuscitation Compared to Standard Care or Lactate-Guided Resuscitation in Sepsis With Vasodilatory Shock. Fresh exact-query current_discovery public metadata only, not completed primary appraisal. No exact electronic day in metadata. Distinct indexed exact-title search did not retrieve original; do not treat review as a new randomized trial. Retrieve legal original earliest date/authors, methods/population/sample, quantitative findings/CIs, harms, limitations and corrections; verify applicability before publication.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43177775/",
+      "discoveredDate": "2026-12-13"
+    },
+    {
+      "doi": "10.1001/jamanetworkopen.2026.48093",
+      "pmid": "43171096",
+      "reason": "Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants: A Cluster-Randomized Clinical Trial. Fresh exact-query current_discovery public metadata only, not completed primary appraisal. Cache December1 electronic hint conflicts with official JAMA collection December11 listing; reconcile original publication history. Neonatal ICU intervention; assess ED consequence before selection. Retrieve legal original earliest date/authors, methods/population/sample, quantitative findings/CIs, harms, limitations and corrections; verify applicability before publication.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43171096/",
+      "discoveredDate": "2026-12-13"
+    },
+    {
+      "doi": "10.3390/jcm15239432",
+      "pmid": "43175383",
+      "reason": "Diagnosis and Treatment of Acute Appendicitis in African Low- and Middle-Income Countries: A Delphi Consensus on 2025 Edition of the World Society of Emergency Surgery Jerusalem Guidelines. Fresh exact-query current_discovery public metadata only, not completed primary appraisal. Indexed original MDPI/dated version notes retrieved (December1,2026); resource-adapted consensus is distinct from original WSES guidance and needs full recommendation-specific appraisal. Retrieve legal original earliest date/authors, methods/population/sample, quantitative findings/CIs, harms, limitations and corrections; verify applicability before publication.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43175383/",
+      "discoveredDate": "2026-12-13"
+    },
+    {
+      "doi": "10.1080/15563650.2026.2767214",
+      "pmid": "43158614",
+      "reason": "Concentration-response relationships in analytically confirmed gamma-hydroxybutyrate poisoning: a multicentre emergency department cohort. Fresh exact-query current_discovery public metadata only, not completed primary appraisal. December9 electronic hint only; distinct exact-title search did not retrieve original. Do not infer safe observation or discharge thresholds from concentrations. Retrieve legal original earliest date/authors, methods/population/sample, quantitative findings/CIs, harms, limitations and corrections; verify applicability before publication.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43158614/",
+      "discoveredDate": "2026-12-13"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December12 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-11 fully title-screened in ordinal pages<=100 (428 unique candidates); requested retained recovery EDAT2026-09-27\u20132026-12-12 remains incomplete. E-utilities and identical-query official PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough; important primary-review holds remain. See daily-2026-12-12.",
+      "lastError": "December13 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-12 fully title-screened in pages<=100 (435 unique candidates); retained recovery EDAT2026-09-27\u20132026-12-13 incomplete. E-utilities and identical-query PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough. FOCUS original appraisal completed; other important holds remain. See daily-2026-12-13.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-12T10:06:21Z",
+      "lastAttemptAt": "2026-12-13T10:05:14Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December12 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-11 fully title-screened in ordinal pages<=100 (261 unique candidates); requested retained recovery EDAT2026-09-27\u20132026-12-12 remains incomplete. E-utilities and identical-query official PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough; important primary-review holds remain. See daily-2026-12-12.",
+      "lastError": "December13 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-12 fully title-screened in pages<=100 (262 unique candidates); retained recovery EDAT2026-09-27\u20132026-12-13 incomplete. E-utilities and identical-query PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough. FOCUS original appraisal completed; other important holds remain. See daily-2026-12-13.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-12T10:06:21Z",
+      "lastAttemptAt": "2026-12-13T10:05:14Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December12 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-11 fully title-screened in ordinal pages<=100 (249 unique candidates); requested retained recovery EDAT2026-09-27\u20132026-12-12 remains incomplete. E-utilities and identical-query official PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough; important primary-review holds remain. See daily-2026-12-12.",
+      "lastError": "December13 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-12 fully title-screened in pages<=100 (253 unique candidates); retained recovery EDAT2026-09-27\u20132026-12-13 incomplete. E-utilities and identical-query PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough. FOCUS original appraisal completed; other important holds remain. See daily-2026-12-13.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-12T10:06:21Z",
+      "lastAttemptAt": "2026-12-13T10:05:14Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December12 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-11 fully title-screened in ordinal pages<=100 (395 unique candidates); requested retained recovery EDAT2026-09-27\u20132026-12-12 remains incomplete. E-utilities and identical-query official PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough; important primary-review holds remain. See daily-2026-12-12.",
+      "lastError": "December13 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-12 fully title-screened in pages<=100 (395 unique candidates); retained recovery EDAT2026-09-27\u20132026-12-13 incomplete. E-utilities and identical-query PubMed HTML via search_service_web_run.open failed Internal Error/URL not accessible. Preserve successfulThrough. FOCUS original appraisal completed; other important holds remain. See daily-2026-12-13.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-12T10:06:21Z",
+      "lastAttemptAt": "2026-12-13T10:05:14Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1706,9 +1733,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-12T22:00:05.926710+00:00",
-    "commit": "2d1270c4a8831aad025422ea8ae9305f47828351",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/49031514678",
+    "at": "2026-12-13T13:15:30.022198+00:00",
+    "commit": "2cfc863276d76362737a97963ac356129e450210",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/49114039542",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
