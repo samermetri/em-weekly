@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "79aebdddf1d58273d2774f13e3da7bb062e6c354d53d94a092af7cb4d36ac7ab",
+  "snapshotHash": "dbef31efbb3e38265f7bb5c41ae1c47f2b3bd2e54fe70b4e0fa45d5314e673da",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -21,6 +21,7 @@
     "article:aha-systemic-stroke-complications-2024": 1,
     "article:andromeda-shock-2": 1,
     "article:arise-fluids": 1,
+    "article:azithromycin-child-cholera-contacts-2026": 1,
     "article:balance-bloodstream-antibiotics-2024": 1,
     "article:bihca-bicarbonate": 1,
     "article:bretis-tnk2-stroke-2026": 1,
@@ -150,8 +151,9 @@
     "audit:daily-2026-12-11": 1,
     "audit:daily-2026-12-12": 1,
     "audit:daily-2026-12-13": 1,
-    "audit:weekly-2026-11-02": 4,
-    "audit:weekly-2026-11-09": 3,
+    "audit:daily-2026-12-14": 2,
+    "audit:weekly-2026-11-02": 5,
+    "audit:weekly-2026-11-09": 4,
     "issue:2024-06-17": 1,
     "issue:2026-10-26": 5,
     "probe:daily-connection-2026-10-26": 3,
@@ -159,7 +161,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 63
+    "state:publishing": 66
   },
-  "revisionFingerprint": "042dd64e6225b33894fa7bd0abe894f4"
+  "revisionFingerprint": "0a7ce1420465df28d00dff9a750afd47"
 }
