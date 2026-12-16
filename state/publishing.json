@@ -1488,7 +1488,7 @@
     {
       "doi": "10.1161/CIR.0000000000001487",
       "pmid": "43146459",
-      "reason": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management. Actual official AHA directory/hub/summary/TopThingsToKnow and indexed primary PubMed43146459 abstract retrieved; AHA citation explicitly firstonlineDecember7,2026. Mukherjee et al., AHA scientific statement synthesizing evidence/expertconsensus, not randomized evidence. OriginalCirculation and epdf opens failed InternalError/URLnotaccessible; officialsummary reviewed only, no comprehensive fulltext claim. Retrieve legal complete original recommendations, ED diagnostic/risk/disposition and treatment applicability, urgent imaging/biopsy exceptions, harms, recommendation-specific strength/certainty if assigned, prior-guidance changes and corrections before selection. ExactDOI correction/erratum/retraction query returned primaryoriginal without applicable correctingnotice, not proof ofabsence. Important date-eligible guidance appraisal remains unresolved; preserve issue hold.\n\nDecember12: Official AHA indexed hub and Top Things retrieved again; December7 citation retained. Original Circulation open failed Internal Error/URL not accessible. Complete original recommendation/exception/strength/correction appraisal remains required; no full-text review claimed.",
+      "reason": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management. Actual official AHA directory/hub/summary/TopThingsToKnow and indexed primary PubMed43146459 abstract retrieved; AHA citation explicitly firstonlineDecember7,2026. Mukherjee et al., AHA scientific statement synthesizing evidence/expertconsensus, not randomized evidence. OriginalCirculation and epdf opens failed InternalError/URLnotaccessible; officialsummary reviewed only, no comprehensive fulltext claim. Retrieve legal complete original recommendations, ED diagnostic/risk/disposition and treatment applicability, urgent imaging/biopsy exceptions, harms, recommendation-specific strength/certainty if assigned, prior-guidance changes and corrections before selection. ExactDOI correction/erratum/retraction query returned primaryoriginal without applicable correctingnotice, not proof ofabsence. Important date-eligible guidance appraisal remains unresolved; preserve issue hold.\n\nDecember12: Official AHA indexed hub and Top Things retrieved again; December7 citation retained. Original Circulation open failed Internal Error/URL not accessible. Complete original recommendation/exception/strength/correction appraisal remains required; no full-text review claimed.\n\nDecember16: official AHA hub/TopThingsToKnow citation and December7 date reverified; original journal open still failed Internal Error/URL not accessible. Preserve existing important hold for legal full recommendations/grades/exceptions/corrections; no comprehensive statement record published.",
       "status": "needs-primary-review",
       "sourceId": "aha-asa",
       "canonicalUrl": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001487",
@@ -1722,7 +1722,7 @@
     {
       "doi": "10.1001/jamainternmed.2026.6614",
       "pmid": "43185201",
-      "reason": "Acute Treatment of Hyperkalemia in the Emergency Department. Actual indexed official JAMA abstract/history retrieved: Montassier et al; first-onlineDecember14,2026, DOI10.1001/jamainternmed.2026.6614.13 French EDs;410 randomized/398 analyzed; potassium>=5.5mEq/L after eligibility amendment. Studied salbutamol10mg nebulized over30min, IV insulin10U+500mL10%dextrose over30min, or both. Combination lowered potassium at60min an adjusted0.22mEq/L more than insulin-dextrose (95%CI0.06\u20130.39); biochemical benefit does not establish improved clinical outcomes. Open label;24h follow-up; secondary endpoints exploratory without multiplicity adjustment. Abstract reports broadly similar adverse events except less hyperglycemia with salbutamol; detailed hypoglycemia/cardiac harms not established. Direct abstract/fullarticle opens failed; full-text availability/paywall not confirmed, so no inaccurate schema label. Exact-DOI correction search inspected; December14 sepsis-recovery correction explicitly concerns a different2025 paper. Next: legal original/supplement, exact safety rates, accurate availability label and correction links, then limited-summary selection.",
+      "reason": "Acute Treatment of Hyperkalemia in the Emergency Department. Actual indexed official JAMA abstract/history retrieved: Montassier et al; first-onlineDecember14,2026, DOI10.1001/jamainternmed.2026.6614.13 French EDs;410 randomized/398 analyzed; potassium>=5.5mEq/L after eligibility amendment. Studied salbutamol10mg nebulized over30min, IV insulin10U+500mL10%dextrose over30min, or both. Combination lowered potassium at60min an adjusted0.22mEq/L more than insulin-dextrose (95%CI0.06\u20130.39); biochemical benefit does not establish improved clinical outcomes. Open label;24h follow-up; secondary endpoints exploratory without multiplicity adjustment. Abstract reports broadly similar adverse events except less hyperglycemia with salbutamol; detailed hypoglycemia/cardiac harms not established. Direct abstract/fullarticle opens failed; full-text availability/paywall not confirmed, so no inaccurate schema label. Exact-DOI correction search inspected; December14 sepsis-recovery correction explicitly concerns a different2025 paper. Next: legal original/supplement, exact safety rates, accurate availability label and correction links, then limited-summary selection.\n\nDecember16: official publisher abstract/history and paywall verified; published a limited abstract-reviewed record hyperkalemia-combination-treatment-2026. Next retrieve legal full text/supplement and detailed methods/safety; retain uncertainty, inspect subsequent corrections. This queue entry is a remaining appraisal task, not a request to duplicate the article.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-general",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43185201/",
@@ -1749,7 +1749,7 @@
     {
       "doi": "10.1542/peds.2026-077784",
       "pmid": "43181376",
-      "reason": "Invasive Bacterial and Urinary Tract Infections in42-to90-Day-Old Infants Following Immunization. December14 electronic metadata hint; official AAP online-first list confirms title only. Direct PubMed failed; distinct exact-DOI AAP search succeeded empty. Secondary numerical reports not primary evidence. Retrieve legal original date/authors, cohort denominator, immunization-time strata, culture verification/ascertainment bias, IBI/UTI prevalences/CIs, follow-up/missed infections and corrections. Do not infer zero risk, omit urine testing or generalize to ill-appearing/<42day infants.",
+      "reason": "Invasive Bacterial and Urinary Tract Infections in42-to90-Day-Old Infants Following Immunization. December14 electronic metadata hint; official AAP online-first list confirms title only. Direct PubMed failed; distinct exact-DOI AAP search succeeded empty. Secondary numerical reports not primary evidence. Retrieve legal original date/authors, cohort denominator, immunization-time strata, culture verification/ascertainment bias, IBI/UTI prevalences/CIs, follow-up/missed infections and corrections. Do not infer zero risk, omit urine testing or generalize to ill-appearing/<42day infants.\n\nDecember16: actual indexed official abstract/history/paywall retrieved; Greenhow et al;8502 infants overall,1166 immunizedwithin48h. Healthy/well-appearing subgroup:471ED/502outpatient;UTI9(1.9%)/1(0.2%);no observedIBI;culture acquisition44%ED versus2%outpatient;67%outpatienttelehealth;one-weekfollowup. No equivalence/zero-risk inference. Synthesis selected today; retrieve full methods,CIs,verification bias,followup capture and corrections before any separate publication.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-specialty",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43181376/",
@@ -1758,7 +1758,7 @@
     {
       "doi": "10.1542/peds.2026-077844",
       "pmid": "43181383",
-      "reason": "Infections After Recent Immunization In42to90-Day-Old Infants: A Systematic Review and Meta-Analysis. December14 metadata hint only. Direct PubMed failed; distinct exact-DOI AAP search succeeded empty. Retrieve original date/authors, studies/sample, time strata, pooled IBI/UTI estimates/CIs, heterogeneity/verification bias, certainty and corrections. Do not use secondary numerical reports or create a no-testing discharge rule.",
+      "reason": "Infections After Recent Immunization In42to90-Day-Old Infants: A Systematic Review and Meta-Analysis. December14 metadata hint only. Direct PubMed failed; distinct exact-DOI AAP search succeeded empty. Retrieve original date/authors, studies/sample, time strata, pooled IBI/UTI estimates/CIs, heterogeneity/verification bias, certainty and corrections. Do not use secondary numerical reports or create a no-testing discharge rule.\n\nDecember16: official publisher abstract/history and paywall verified; published a limited abstract-reviewed record recent-immunization-febrile-infants-meta-analysis-2026. Next retrieve legal full text/supplement and detailed methods/safety/heterogeneity; retain uncertainty, inspect subsequent corrections. This queue entry is a remaining appraisal task, not a request to duplicate the article.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-specialty",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43181383/",
@@ -1781,34 +1781,61 @@
       "sourceId": "pubmed-guidance",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43186338/",
       "discoveredDate": "2026-12-15"
+    },
+    {
+      "doi": "10.1097/MAT.0000000000002936",
+      "pmid": "43191192",
+      "reason": "ELSO/AAST2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients, developed with ESTES. Fresh exact-query cache metadata: December15 electronic hint; ASAIO co-publication DOI10.1097/MAT.0000000000002936/PMID43191192 and JTrauma co-publication DOI10.1097/TA.0000000000005245/PMID43191224. Treat as one candidate family, not two clinical updates. Both PubMed and DOI opens failed Internal Error/URL not accessible; exact-title/DOI LWW search succeeded empty. Metadata only; no clinical recommendation appraisal. Retrieve legal original/version history, earliest co-publication day/authors/panel/methods, VV/VA/ECPR selection, trauma/TBI/bleeding contraindications, anticoagulation and transfer pathways, harms and exact GRADE certainty/strength/corrections. Important potentially in-window guidance held.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43191192/",
+      "discoveredDate": "2026-12-16"
+    },
+    {
+      "doi": "10.1080/15563650.2026.2767200",
+      "pmid": "43191095",
+      "reason": "A sixteen-year retrospective review of enquiries to the National Poisons Information Service involving high-dose insulin euglycaemic therapy. Fresh exact-query cache metadata only; electronic hintDecember15,2026. Retrieve legal primary earliest date/authors, cohort size/selection, high-dose-insulin indication/dose/timing, adverse hypoglycemia/hypokalemia and outcomes/CIs, confounding and corrections. No efficacy or dosing recommendation from metadata.\n\nDecember16 follow-up: exact-PMID indexed PubMed and exact-DOI publisher searches did not retrieve target primary. Successful indexed requests, not completed clinical review; preserve needs-primary-review.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43191095/",
+      "discoveredDate": "2026-12-16"
+    },
+    {
+      "doi": "10.1080/10903127.2026.2780824",
+      "pmid": "43191863",
+      "reason": "The Paramedic Evaluation for Acute COPD Exacerbation (PEACE) Intervention: A Pilot Clinical Trial. Fresh exact-query cache metadata only. Retrieve legal original earliest date/authors, sample, studied paramedic regimen/comparator, feasibility versus efficacy outcomes/CIs and harms, limitations and corrections. Pilot label alone is not practice-changing evidence; no Watch List until worthwhile immature findings verified.\n\nDecember16 follow-up: actual official PrehospitalEmergencyCare latest-articles directory retrieved https://www.tandfonline.com/toc/ipec20/0/0. O'Connor et al.; accepted author version postedDecember15,2026. This is bibliographic/version evidence only; abstract/results and complete earliest history not retrieved. Continue primary appraisal, no Watch List.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43191863/",
+      "discoveredDate": "2026-12-16"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December15 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-14 all titles screened in ordinal pages<=100; retained recovery EDAT2026-09-27\u20132026-12-15 incomplete. E-utilities and identical-query PubMedHTML via search_service_web_run.open failed Internal Error/URL not accessible. Prior successfulThrough retained.22 source/manual checks and12 independent final searches recorded; important PEITHO-3/SOGC/WTA/ACS/CoSTR/AMIB and primary/availability holds remain. See daily-2026-12-15.",
+      "lastError": "December16 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-15 fully title-screened in ordinal pages<=100. Retained recovery EDAT2026-09-27\u20132026-12-16 incomplete: E-utilities and identical-query PubMedHTML opens failed Internal Error/URL not accessible. Prior successfulThrough preserved.22 source/manual checks and12 independent final searches recorded; ACOG and important PEITHO-3/CoSTR/ACS/WTA/SOGC/AMIB/ECMO/myocardial-inflammation primary holds prevent complete success. See daily-2026-12-16.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-15T10:05:29Z",
+      "lastAttemptAt": "2026-12-16T10:12:07Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December15 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-14 all titles screened in ordinal pages<=100; retained recovery EDAT2026-09-27\u20132026-12-15 incomplete. E-utilities and identical-query PubMedHTML via search_service_web_run.open failed Internal Error/URL not accessible. Prior successfulThrough retained.22 source/manual checks and12 independent final searches recorded; important PEITHO-3/SOGC/WTA/ACS/CoSTR/AMIB and primary/availability holds remain. See daily-2026-12-15.",
+      "lastError": "December16 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-15 fully title-screened in ordinal pages<=100. Retained recovery EDAT2026-09-27\u20132026-12-16 incomplete: E-utilities and identical-query PubMedHTML opens failed Internal Error/URL not accessible. Prior successfulThrough preserved.22 source/manual checks and12 independent final searches recorded; ACOG and important PEITHO-3/CoSTR/ACS/WTA/SOGC/AMIB/ECMO/myocardial-inflammation primary holds prevent complete success. See daily-2026-12-16.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-15T10:05:29Z",
+      "lastAttemptAt": "2026-12-16T10:12:07Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December15 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-14 all titles screened in ordinal pages<=100; retained recovery EDAT2026-09-27\u20132026-12-15 incomplete. E-utilities and identical-query PubMedHTML via search_service_web_run.open failed Internal Error/URL not accessible. Prior successfulThrough retained.22 source/manual checks and12 independent final searches recorded; important PEITHO-3/SOGC/WTA/ACS/CoSTR/AMIB and primary/availability holds remain. See daily-2026-12-15.",
+      "lastError": "December16 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-15 fully title-screened in ordinal pages<=100. Retained recovery EDAT2026-09-27\u20132026-12-16 incomplete: E-utilities and identical-query PubMedHTML opens failed Internal Error/URL not accessible. Prior successfulThrough preserved.22 source/manual checks and12 independent final searches recorded; ACOG and important PEITHO-3/CoSTR/ACS/WTA/SOGC/AMIB/ECMO/myocardial-inflammation primary holds prevent complete success. See daily-2026-12-16.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-15T10:05:29Z",
+      "lastAttemptAt": "2026-12-16T10:12:07Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December15 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-14 all titles screened in ordinal pages<=100; retained recovery EDAT2026-09-27\u20132026-12-15 incomplete. E-utilities and identical-query PubMedHTML via search_service_web_run.open failed Internal Error/URL not accessible. Prior successfulThrough retained.22 source/manual checks and12 independent final searches recorded; important PEITHO-3/SOGC/WTA/ACS/CoSTR/AMIB and primary/availability holds remain. See daily-2026-12-15.",
+      "lastError": "December16 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-15 fully title-screened in ordinal pages<=100. Retained recovery EDAT2026-09-27\u20132026-12-16 incomplete: E-utilities and identical-query PubMedHTML opens failed Internal Error/URL not accessible. Prior successfulThrough preserved.22 source/manual checks and12 independent final searches recorded; ACOG and important PEITHO-3/CoSTR/ACS/WTA/SOGC/AMIB/ECMO/myocardial-inflammation primary holds prevent complete success. See daily-2026-12-16.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-15T10:05:29Z",
+      "lastAttemptAt": "2026-12-16T10:12:07Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1823,9 +1850,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-16T05:53:51.415117+00:00",
-    "commit": "314a39fcc964697d4c709e0ddee31a546eb97ee3",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/49730011396",
+    "at": "2026-12-16T17:04:17.223144+00:00",
+    "commit": "b8d954c0194f8e9a2ddfadbf1a0d18919981a68a",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/49853936702",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null

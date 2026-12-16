@@ -1,0 +1,54 @@
+{
+  "id": "hyperkalemia-combination-treatment-2026",
+  "doi": "10.1001/jamainternmed.2026.6614",
+  "pmid": "43185201",
+  "title": "Acute Treatment of Hyperkalemia in the Emergency Department: A Randomized Clinical Trial",
+  "pinned": false,
+  "sample": false,
+  "source": "JAMA Internal Medicine",
+  "status": "published",
+  "topics": [
+    "resuscitation"
+  ],
+  "authors": [
+    "Emmanuel Montassier",
+    "Pierre-Clément Thiebaud",
+    "Delphine Douillet",
+    "et al."
+  ],
+  "ranking": {
+    "design": 4,
+    "novelty": 3,
+    "edImpact": 4,
+    "guidelineRelevance": 1
+  },
+  "section": "Worth Knowing",
+  "summary": "Across 13 French EDs, 410 adults were randomized and 398 analyzed. Mean potassium reductions at 60 minutes were 0.8 mEq/L with salbutamol, 1.1 with insulin-dextrose, and 1.3 with both; combination exceeded insulin-dextrose by 0.22 mEq/L (95% CI, 0.06–0.39). Clinical benefit remains unestablished.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Combination versus salbutamol: adjusted difference 0.44 mEq/L (95% CI, 0.28–0.59).",
+    "Abstract reports broadly similar adverse events, except less hyperglycemia with salbutamol."
+  ],
+  "studyType": "Randomized trial",
+  "comparator": "Each component regimen alone.",
+  "population": "Adults with potassium ≥5.5 mEq/L; eligibility initially required ≥6.0.",
+  "sampleSize": 410,
+  "shortTitle": "Combination therapy lowers potassium modestly more",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Open label, 24-hour follow-up, amended eligibility threshold, and exploratory secondary outcomes without multiplicity adjustment. Detailed hypoglycemia and cardiac-event rates were unavailable.",
+  "retrievedAt": "2026-12-16",
+  "canonicalUrl": "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2857987",
+  "intervention": "Nebulized salbutamol 10 mg plus IV insulin 10 units and 500 mL 10% dextrose, each over 30 minutes.",
+  "whyItMatters": "Supports considering an adjunct β2-agonist when additional early potassium shifting is needed; this biochemical endpoint does not establish better outcomes.",
+  "evidenceNotes": "Official abstract reviewed; subscriber-only full text not retrieved. Regimens describe the trial. Exact-title/DOI safety searches found no applicable correction; December 14 publisher corrections concerned different papers. Queue full-text safety appraisal.",
+  "discoveredDate": "2026-12-16",
+  "fullTextStatus": "Abstract available; full text paywalled",
+  "firstOnlineDate": "2026-12-14",
+  "primaryEndpoint": "Change in potassium at 60 minutes.",
+  "reviewedMaterial": "abstract",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-16"
+}

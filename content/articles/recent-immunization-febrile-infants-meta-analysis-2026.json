@@ -1,0 +1,60 @@
+{
+  "id": "recent-immunization-febrile-infants-meta-analysis-2026",
+  "doi": "10.1542/peds.2026-077844",
+  "pmid": "43181383",
+  "title": "Infections After Recent Immunization In 42 to 90-Day-Old Infants: A Systematic Review and Meta-Analysis",
+  "pinned": false,
+  "sample": false,
+  "source": "Pediatrics",
+  "status": "published",
+  "topics": [
+    "pediatrics",
+    "infectious-disease"
+  ],
+  "authors": [
+    "Vikram Sabhaney",
+    "Zachary Dionisopoulos",
+    "Quynh Doan",
+    "Colleen Pawliuk",
+    "Jessie Cunningham",
+    "Jeffery N. Bone",
+    "Garth D. Meckler",
+    "Brett Burstein"
+  ],
+  "ranking": {
+    "design": 3,
+    "novelty": 3,
+    "edImpact": 4,
+    "guidelineRelevance": 2
+  },
+  "section": "Worth Knowing",
+  "summary": "Thirty studies included 6917 infants, 1067 recently immunized. Within 72 hours of immunization, pooled IBI prevalence was 0.07% (95% CI, 0.00%–6.81%) and UTI prevalence 3.18% (1.84%–5.45%). UTI prevalence rose from 2.41% within 24 hours to 10.09% at 24–72 hours.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Nonrecent group: IBI 1.43% (95% CI, 1.07%–1.95%); UTI 9.76% (7.12%–13.24%).",
+    "Recent group: one bacteremia at 24–72 hours; no meningitis observed.",
+    "UTI timing estimates: <24 hours 95% CI, 1.15%–4.97%; 24–72 hours 4.93%–19.52%."
+  ],
+  "studyType": "Meta-analysis",
+  "comparator": "Nonrecent immunization.",
+  "population": "Well-appearing febrile infants aged 42–90 days.",
+  "sampleSize": 6917,
+  "shortTitle": "Post-immunization fever: UTI risk persists",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Immunization data were often missing; ascertainment bias may inflate prevalence. Wide IBI uncertainty prevents concluding zero risk or extending findings to ill-appearing or younger infants.",
+  "retrievedAt": "2026-12-16",
+  "canonicalUrl": "https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2026-077844/211779/Infections-After-Recent-Immunization-In-42-to-90",
+  "intervention": "Recent immunization, defined as ≤72 hours; observational exposure.",
+  "whyItMatters": "Recent vaccination should inform individualized assessment while preserving attention to UTI, especially after 24 hours; these data do not validate a no-testing discharge rule.",
+  "evidenceNotes": "Publisher abstract/history reviewed; full text paywalled. Random-effects synthesis; searches through October 2025. No treatment safety comparison. Exact-DOI correction searches identified companion research/commentary, no applicable correction. Full methods/heterogeneity appraisal remains queued.",
+  "discoveredDate": "2026-12-16",
+  "fullTextStatus": "Abstract available; full text paywalled",
+  "firstOnlineDate": "2026-12-14",
+  "primaryEndpoint": "Pooled IBI and UTI prevalence.",
+  "reviewedMaterial": "abstract",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-16"
+}

@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "18352fbe9458782c02380b1c0452b41fc1b96fdccaa1dcaa32d91bcccc9aa4ab",
+  "snapshotHash": "c1309d36c3be08c5ada68c147845ab3421914895cb9cb0f937d759bced91ef99",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -41,6 +41,7 @@
     "article:eso-eans-ich-guideline-2025": 1,
     "article:estes-polytrauma-consensus-2025": 1,
     "article:focus-intraarterial-cooling-stroke-2026": 1,
+    "article:hyperkalemia-combination-treatment-2026": 1,
     "article:iap-acute-pancreatitis-guideline-2025": 1,
     "article:icare-faster": 2,
     "article:idsa-complicated-uti-2025": 1,
@@ -74,6 +75,7 @@
     "article:prevact-pcc-mild-tbi-2024": 1,
     "article:prompt-bolus": 1,
     "article:protect-mt-balloon-guide-stroke-2024": 1,
+    "article:recent-immunization-febrile-infants-meta-analysis-2026": 1,
     "article:remap-cap-hydrocortisone-2025": 1,
     "article:rsi-ketamine-etomidate-2025": 1,
     "article:sahara-transfusion-sah-2024": 1,
@@ -153,6 +155,7 @@
     "audit:daily-2026-12-13": 1,
     "audit:daily-2026-12-14": 2,
     "audit:daily-2026-12-15": 1,
+    "audit:daily-2026-12-16": 2,
     "audit:weekly-2026-11-02": 5,
     "audit:weekly-2026-11-09": 4,
     "issue:2024-06-17": 1,
@@ -162,7 +165,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 67
+    "state:publishing": 69
   },
-  "revisionFingerprint": "8121e95b2b1d94ab1ce7e1032f6bcfe3"
+  "revisionFingerprint": "e416bc21bf80a6e93e3f3132cca2c111"
 }
