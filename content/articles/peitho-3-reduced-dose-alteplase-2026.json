@@ -1,0 +1,55 @@
+{
+  "id": "peitho-3-reduced-dose-alteplase-2026",
+  "doi": "10.1016/S0140-6736(26)02412-8",
+  "pmid": "43186684",
+  "title": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial",
+  "pinned": false,
+  "sample": false,
+  "source": "The Lancet",
+  "status": "published",
+  "topics": [
+    "cardiology",
+    "resuscitation"
+  ],
+  "authors": [
+    "Olivier Sanchez",
+    "Helena Pereira",
+    "Nicolas Meneveau",
+    "et al."
+  ],
+  "ranking": {
+    "design": 5,
+    "novelty": 5,
+    "edImpact": 5,
+    "guidelineRelevance": 4
+  },
+  "section": "Practice-Changing / High Priority",
+  "summary": "In this blinded trial, 800 adults were randomized and 798 entered the intention-to-treat analysis. The 30-day composite occurred in 14/399 with alteplase versus 20/399 with placebo; superiority was not demonstrated. Severe bleeding occurred in 6/395 versus 0/400, including two intracranial hemorrhages.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Adjusted risk difference −1.5 percentage points (95.1% CI −4.3 to 1.3); OR 0.69 (95.1% CI 0.34–1.38), P=.29.",
+    "Severe-bleeding OR 13.39 (95% CI 0.82–217.59), with very wide uncertainty."
+  ],
+  "studyType": "Randomized trial",
+  "comparator": "Placebo plus therapeutic anticoagulation.",
+  "population": "Adults with RV:LV >1, elevated troponin and an additional severity criterion at 58 hospitals in ten countries.",
+  "sampleSize": 798,
+  "shortTitle": "PEITHO-3: reduced-dose alteplase did not establish benefit",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Fewer events than expected left substantial uncertainty; rescue reperfusion was allowed. Abstract reviewed; full text was not retrieved.",
+  "retrievedAt": "2026-12-18",
+  "canonicalUrl": "https://www.sciencedirect.com/science/article/pii/S0140673626024128",
+  "intervention": "Alteplase 0.6 mg/kg, maximum 50 mg over 15 minutes, plus therapeutic anticoagulation.",
+  "whyItMatters": "Routine reduced-dose systemic alteplase is not supported for this selected intermediate-risk population.",
+  "evidenceNotes": "Indexed publisher abstract/history verified. Correction search found no applicable notice; this does not exclude later updates. Full-methods/safety appraisal queued.",
+  "discoveredDate": "2026-12-18",
+  "fullTextStatus": "Open-access full text available",
+  "firstOnlineDate": "2026-12-14",
+  "primaryEndpoint": "30-day death, hemodynamic decompensation or symptomatic recurrent PE.",
+  "reviewedMaterial": "abstract",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-18"
+}

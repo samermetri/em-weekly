@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "c7413f62d7667a570b25f308beae3f413726032b7424cddfc00178bfcfe5aabd",
+  "snapshotHash": "38ff6445224f63435432d41d9e4db159549bc0c9e89f0b70de8eb8f1b76a5fe8",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -14,6 +14,7 @@
     "article:aha-acc-acute-pe-2026": 1,
     "article:aha-adult-als-2025": 1,
     "article:aha-asa-acute-ischemic-stroke-2026": 1,
+    "article:aha-asa-spontaneous-ich-guideline-2026": 1,
     "article:aha-kawasaki-update-2024": 1,
     "article:aha-maternal-stroke-2026": 1,
     "article:aha-red-cross-first-aid-2024": 1,
@@ -67,6 +68,7 @@
     "article:pediatric-sedation-oxygen-2025": 1,
     "article:pediatric-traumatic-circulatory-arrest-2026": 1,
     "article:peerless-thrombectomy-vs-thrombolysis-2024": 1,
+    "article:peitho-3-reduced-dose-alteplase-2026": 1,
     "article:pitstop-antibiotics-prehospital-sepsis-2026": 1,
     "article:pitstop-fluids-prehospital-sepsis-2026": 1,
     "article:preheart": 1,
@@ -157,6 +159,7 @@
     "audit:daily-2026-12-15": 1,
     "audit:daily-2026-12-16": 2,
     "audit:daily-2026-12-17": 1,
+    "audit:daily-2026-12-18": 1,
     "audit:weekly-2026-11-02": 5,
     "audit:weekly-2026-11-09": 4,
     "issue:2024-06-17": 1,
@@ -166,7 +169,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 70
+    "state:publishing": 71
   },
-  "revisionFingerprint": "7125019defc388b794e29d1635566083"
+  "revisionFingerprint": "093f6f338f02755ffc46fc2e679deb4a"
 }

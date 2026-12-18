@@ -1,0 +1,59 @@
+{
+  "id": "aha-asa-spontaneous-ich-guideline-2026",
+  "doi": "10.1161/STR.0000000000000541",
+  "pmid": null,
+  "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association",
+  "pinned": false,
+  "sample": false,
+  "source": "American Heart Association / American Stroke Association / Stroke",
+  "status": "published",
+  "topics": [
+    "neurology",
+    "resuscitation",
+    "guidelines"
+  ],
+  "authors": [
+    "Wendy C. Ziai",
+    "Kevin N. Sheth",
+    "W. Mack",
+    "et al."
+  ],
+  "ranking": {
+    "design": 4,
+    "novelty": 5,
+    "edImpact": 5,
+    "guidelineRelevance": 5
+  },
+  "section": "Guidelines & Statements",
+  "summary": "This update replaces the 2022 US guideline and organizes acute spontaneous ICH around a coordinated first-hour response. The official society materials specify imaging within 25 minutes and BP treatment, indicated anticoagulant reversal and neurosurgical consultation within 60 minutes of ED arrival.\n\nFor mild-to-moderate ICH presenting within 6 hours with SBP 140–220 mm Hg, target 130–140 mm Hg, achieving the target within 30 minutes after treatment starts. With SBP >220, the emergency-physician summary favors slower titration, for example an initial reduction under 30% toward 160–180. These thresholds should not be extrapolated to undifferentiated prehospital stroke.\n\nThe emergency summary identifies PCC for vitamin K antagonist or factor Xa inhibitor reversal and idarucizumab for direct thrombin inhibition; it states andexanet is no longer available in the US. Exact doses and eligibility details require the original guideline. Treat clinical seizures; routine prophylactic antiseizure treatment is discouraged without seizures or high-risk EEG patterns.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Transfer for neurosurgical capability is emphasized for clinical hydrocephalus, supratentorial ICH ≥20 mL or infratentorial ICH. For patients needing intensive care, the emergency summary favors ED-to-ICU transfer within 3 hours, ideally to a neurologic unit when deterioration risk is high.",
+    "Selected lobar ICH may benefit from image-guided evacuation within 24–48 hours; the society overview does not extend that functional benefit to deep ICH. Complete selection criteria and procedural tradeoffs were not retrieved.",
+    "An admission severity score alone should not limit treatment. Without documented prior limitations, at least 48 hours of initial aggressive care is described as reasonable; DNAR concerns resuscitation and does not automatically restrict other treatment.",
+    "The overview discusses MRI GRE/SWI for hemorrhagic abnormalities in patients using anti-amyloid monoclonal antibodies. It also retains uncertainty about restarting oral anticoagulation after ICH in nonvalvular AF."
+  ],
+  "studyType": "Guideline",
+  "comparator": "Prior 2022 AHA/ASA guidance; no single comparative cohort.",
+  "population": "Adults with spontaneous, nontraumatic intracerebral hemorrhage.",
+  "sampleSize": null,
+  "shortTitle": "AHA/ASA 2026 ICH: coordinated treatment in the first hour",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Official society summaries and the two-page emergency-physician PDF were reviewed; the full Stroke guideline was inaccessible. This is a limited appraisal: recommendation-specific classes, evidence levels, reversal doses and detailed surgical/airway exceptions remain unverified and queued.",
+  "retrievedAt": "2026-12-18",
+  "canonicalUrl": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know",
+  "intervention": "Updated acute care, transfer, surgical evaluation and recovery recommendations.",
+  "whyItMatters": "Build an ED pathway that starts imaging, BP control, reversal and specialist coordination in parallel. Early neurosurgical discussion matters for hydrocephalus, larger supratentorial bleeds and infratentorial hemorrhage.",
+  "evidenceNotes": "The official citation and dated AHA release confirm December 17 first online. Sources: linked society overview, emergency-physician PDF and https://newsroom.heart.org/news/new-stroke-guideline-calls-for-faster-diagnosis-coordinated-treatment-of-bleeding-strokes. Original Stroke retrieval failed. Indexed correction/retraction search did not identify a relevant notice; no exhaustive absence claim. This record does not represent comprehensive full-guideline review.",
+  "discoveredDate": "2026-12-18",
+  "fullTextStatus": "Official society summary available",
+  "officialPdfUrl": "https://professional.heart.org/en/-/media/PHD-Files-2/Science-News/2/2026/Top-Take-Home-Messages-ICH-Emergency-Physicans.pdf",
+  "firstOnlineDate": "2026-12-17",
+  "primaryEndpoint": "Clinical recommendations for functional recovery, survival and prevention of complications.",
+  "reviewedMaterial": "official society summary",
+  "guidelineStrength": "The society materials distinguish recommended bundled care from conditional surgical and prognostic decisions. Individual class-of-recommendation and level-of-evidence assignments were not retrieved and are not inferred.",
+  "sitePublishedDate": "2026-12-18"
+}

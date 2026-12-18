@@ -525,7 +525,7 @@
     {
       "doi": "10.1097/XCS.0000000000002254",
       "pmid": "43001744",
-      "reason": "ACS/SIR Rapid Endovascular Hemorrhage Control in Trauma: official ACS news datedNovember9,2026 retrieved; PubMed metadata DOI10.1097/XCS.0000000000002254 hints same electronic date. Primary journal/DOI inaccessible. Important guidance: retrieve complete position statement, operational timing/activation/transfer exceptions, indications, recommendation basis and earliest society release/corrections; official news is not comprehensive guideline appraisal. Hold date-eligible weekly issue.\n\nNovember 13: Primary co-publication PMID42492772 (DOI10.1016/j.jvir.2026.108978) shows July23,2026; indexed ScienceDirect https://www.sciencedirect.com/science/article/pii/S1051044326009899 explicitly says TEMPORARY REMOVAL, with replacement/reinstatement pending. Direct publisher403. Hold for current status, replacement explanation, version comparison and exact earliest date; do not assume November9 publicity/new journal date means new recommendations.\n\nNovember 28: Primary indexed PubMed co-publication PMID42492772, DOI10.1016/j.jvir.2026.108978, reports July24,2026 electronic date and same title/authors/abstract; secondary locator suggests July23. Therefore November9 JACS release/news is not the earliest publication and cannot qualify as normal new guidance. Actual ACS release retrieved; JACS linked Ovid402 PaymentRequired and JVIR403 not bypassed. Primary abstract distinguishes system readiness from a universal60-minute mandate and measures shared-decision-to-arterial-puncture. Next action: retrieve original JVIR publisher history to resolve July23/24 and compare complete versions/corrections; retrospective review only if unchanged. No backfill writes here.\n\nDecember17: Actual official ACS December15 summary retrieved: readiness standard concerns shared trauma-surgery/IR decision to arterial puncture within60minutes, with early parallel activation and audit/debrief. This is official-summary review only; original earliest release/version, complete recommendations/exceptions/strength and corrections remain pending. No comprehensive guideline record.",
+      "reason": "ACS/SIR Rapid Endovascular Hemorrhage Control in Trauma: official ACS news datedNovember9,2026 retrieved; PubMed metadata DOI10.1097/XCS.0000000000002254 hints same electronic date. Primary journal/DOI inaccessible. Important guidance: retrieve complete position statement, operational timing/activation/transfer exceptions, indications, recommendation basis and earliest society release/corrections; official news is not comprehensive guideline appraisal. Hold date-eligible weekly issue.\n\nNovember 13: Primary co-publication PMID42492772 (DOI10.1016/j.jvir.2026.108978) shows July23,2026; indexed ScienceDirect https://www.sciencedirect.com/science/article/pii/S1051044326009899 explicitly says TEMPORARY REMOVAL, with replacement/reinstatement pending. Direct publisher403. Hold for current status, replacement explanation, version comparison and exact earliest date; do not assume November9 publicity/new journal date means new recommendations.\n\nNovember 28: Primary indexed PubMed co-publication PMID42492772, DOI10.1016/j.jvir.2026.108978, reports July24,2026 electronic date and same title/authors/abstract; secondary locator suggests July23. Therefore November9 JACS release/news is not the earliest publication and cannot qualify as normal new guidance. Actual ACS release retrieved; JACS linked Ovid402 PaymentRequired and JVIR403 not bypassed. Primary abstract distinguishes system readiness from a universal60-minute mandate and measures shared-decision-to-arterial-puncture. Next action: retrieve original JVIR publisher history to resolve July23/24 and compare complete versions/corrections; retrospective review only if unchanged. No backfill writes here.\n\nDecember17: Actual official ACS December15 summary retrieved: readiness standard concerns shared trauma-surgery/IR decision to arterial puncture within60minutes, with early parallel activation and audit/debrief. This is official-summary review only; original earliest release/version, complete recommendations/exceptions/strength and corrections remain pending. No comprehensive guideline record.\n\nDecember18: Official ACS December15 clarification retrieved. Sixty-minute metric runs from shared trauma/IR decision to arterial puncture; not a new door-to-puncture threshold. Prior temporary-removal/co-publication/version and earliest-day questions remain unresolved; hold preserved.",
       "status": "held",
       "sourceId": "pubmed-guidance",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43001744/",
@@ -1731,7 +1731,7 @@
     {
       "doi": "10.1016/S0140-6736(26)02412-8",
       "pmid": "43186684",
-      "reason": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3). Important potential current trial; exact-query cache title/DOI/PMID and December14 electronic hint only. PubMed/DOI/Lancet target opens failed Internal Error/URL not accessible. Distinct indexed official PubMed/Lancet/ScienceDirect searches did not retrieve target primary; secondary effects not adopted as verified evidence. Retrieve legal original earliest date/authors, eligibility/sample, systemic alteplase regimen and anticoagulation, endpoints/ITT denominator, absolute effects/CIs, major/intracranial bleeding, protocol/corrections. Compare originalPEITHO/HI-PEITHO/current guidance without conflating systemic/catheter therapies. Important in-window candidate remains held; no issue sign-off.\n\nDecember17: PubMed/DOI/Lancet abstract opens failed Internal Error/URL not accessible. Distinct exact-identifier and indexed Lancet/PubMed searches did not retrieve primary target; secondary/institutional discovery reports not adopted as clinical evidence. Important trial remains held for original appraisal; preserve issue hold.",
+      "reason": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3). Important potential current trial; exact-query cache title/DOI/PMID and December14 electronic hint only. PubMed/DOI/Lancet target opens failed Internal Error/URL not accessible. Distinct indexed official PubMed/Lancet/ScienceDirect searches did not retrieve target primary; secondary effects not adopted as verified evidence. Retrieve legal original earliest date/authors, eligibility/sample, systemic alteplase regimen and anticoagulation, endpoints/ITT denominator, absolute effects/CIs, major/intracranial bleeding, protocol/corrections. Compare originalPEITHO/HI-PEITHO/current guidance without conflating systemic/catheter therapies. Important in-window candidate remains held; no issue sign-off.\n\nDecember17: PubMed/DOI/Lancet abstract opens failed Internal Error/URL not accessible. Distinct exact-identifier and indexed Lancet/PubMed searches did not retrieve primary target; secondary/institutional discovery reports not adopted as clinical evidence. Important trial remains held for original appraisal; preserve issue hold.\n\nDecember18: Actual indexed ScienceDirect publisher abstract/history retrieved; earliestDecember14,2026, Sanchez/Pereira/Meneveau et al,800randomized/798ITT. Limited abstract-reviewed peitho-3-reduced-dose-alteplase-2026 selected; do not duplicate. Direct ScienceDirect/Lancet fulltext opens failed. Remaining legal fulltext/supplement appraisal: complete severity/exclusion criteria, adaptive design/analysis and age subgroups, anticoagulation/rescue protocol, complete bleeding/death components/longterm results and current corrections. Exact-DOI correction search did not identify target notice; no absence guarantee.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-general",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43186684/",
@@ -1916,34 +1916,106 @@
       "sourceId": "idsa",
       "canonicalUrl": "https://www.idsociety.org/practice-guideline/amr-guidance/",
       "discoveredDate": "2026-12-17"
+    },
+    {
+      "doi": "10.1016/S0140-6736(26)02249-X",
+      "pmid": "43198583",
+      "reason": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): open-label randomized controlled adaptive platform trial. Exact-query current_discovery metadata only; electronic hintDecember16,2026 is not primary date verification. PubMed open failed Internal Error/URL not accessible; distinct indexed exact-title official-publisher search returned older unrelated2020 material and exact-DOI ScienceDirect query did not retrieve target. Important potential treatment evidence; retrieve legal original authors/earliest history, randomized arms/regimen/timing, denominators, primary endpoint/effects/credible intervals, stopping rules/harms, applicability and correction/currentness checks. Do not infer oseltamivir benefit/harm or change recommendations from metadata; retain issue hold.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43198583/",
+      "discoveredDate": "2026-12-18"
+    },
+    {
+      "doi": "10.1001/jamanetworkopen.2026.49518",
+      "pmid": "43197441",
+      "reason": "Four-Factor Prothrombin Complex Concentrates in Factor Xa Inhibitor\u2013Associated Coagulopathy. Actual indexed original publisher https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858140 verifies Liu/Savage/Leong et al, earliest postedDecember16,2026 (not cacheDecember1),398 patients across3US centers. Conclusion explicitly warns against equivalence: hospital largely determines formulation, imprecise estimates. Direct fullarticle open failed; targeted indexed-abstract search did not retrieve numerical target abstract. Retrieve complete methods, doses/regimens, hemostatic outcomes/CIs, thromboembolic events/mortality and confounding/corrections before deciding inclusion. AvailableOA is distinct from completed full-text review.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43197441/",
+      "discoveredDate": "2026-12-18"
+    },
+    {
+      "doi": "10.1001/jamanetworkopen.2026.48847",
+      "pmid": "43197445",
+      "reason": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial. Actual indexed original publisher https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858144 verifies Marshall/Li/Goldman et al, December16,2026 first online (not cacheDecember1),OA and limited original conclusion. Direct open failed; targeted indexed abstract query did not retrieve adequate numerical target results. Retrieve complete population/denominator, randomized intervention/comparator, overdose ascertainment/follow-up, effects/CIs, adherence/contamination, harms and correction/supersession checks. No general inference that all drug checking is ineffective; not a completed abstract/full-text clinical appraisal.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43197445/",
+      "discoveredDate": "2026-12-18"
+    },
+    {
+      "doi": "10.1161/CIR.0000000000001499",
+      "pmid": null,
+      "reason": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR HCM guideline. Actual official TopThingsToKnow/citation retrieved: Ommen/Ho/Asif et al, first onlineDecember14,2026. Official summary only; hub also links2024 resources, requiring careful version comparison. Retrieve complete current guideline, ED syncope/arrhythmia/AF anticoagulation, obstructive hemodynamics and medication/contraindication pathways, transfer/disposition, pediatric exceptions, drug safety and exact grades; establish changes from2024 and corrections. Do not present old recommendations as novel or infer thresholds from summary. Important date-eligible guidance remains queued.",
+      "status": "needs-primary-review",
+      "sourceId": "aha-asa",
+      "canonicalUrl": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-hypertrophic-cardiomyopathy/top-things-to-know",
+      "discoveredDate": "2026-12-18"
+    },
+    {
+      "doi": "10.1161/STR.0000000000000541",
+      "pmid": null,
+      "reason": "2026 spontaneous ICH guideline: December17 exact official citation verified; limited summary-reviewed article aha-asa-spontaneous-ich-guideline-2026 selectedDecember18. Remaining appraisal task, never duplicate: retrieve legal full Stroke guideline/appendix, recommendation-specific COR/LOE, complete reversal-agent dosing/eligibility/contraindications, severe/large-ICH BP exceptions, airway/inpatient ceftriaxone/transfusion/temperature and neurosurgical pathways/selection/harms, prior2022 changes and correction/currentness checks. Official ED PDF and society overview retrieved, original failed. No comprehensive full-guideline review claimed; unresolved details retain issue hold.",
+      "status": "needs-primary-review",
+      "sourceId": "aha-asa",
+      "canonicalUrl": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know",
+      "discoveredDate": "2026-12-18"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.11.041",
+      "pmid": "43199300",
+      "reason": "Out-of-hospital drug-assisted airway-management approach and peri-intubation hypoxemia/hypotension. Exact-query public metadata only; electronic hintDecember5 not verified. Retrieve primary design/denominator, airway regimens/comparators and adjusted effects/CIs, confounding and adverse outcomes, first-online history/corrections. No causal agent recommendation from metadata.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199300/",
+      "discoveredDate": "2026-12-18"
+    },
+    {
+      "doi": "10.1136/emermed-2026-215941",
+      "pmid": "43199150",
+      "reason": "UK ED escalation-area/corridor-care prospective observational study. Metadata only, electronic hintDecember16. Retrieve original denominator/design, comparative mortality and adjusted uncertainty, duration/case mix/selection, operational actionability, date/corrections. Do not infer corridor care causes death from the title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199150/",
+      "discoveredDate": "2026-12-18"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.12.010",
+      "pmid": "43198417",
+      "reason": "Host-response assay plus sepsis prediction prospective cohort. Metadata only; verify external validation, actual treatment/disposition utility, sensitivity/specificity/CIs, false-negative harms and conflicts, earliest history/corrections before considering publication.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43198417/",
+      "discoveredDate": "2026-12-18"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December17 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-16 title-screened fully (ordinal pages<=100); retained recovery EDAT2026-09-27\u20132026-12-17 incomplete. E-utilities and identical-query PubMedHTML opens failed Internal Error/URL not accessible.22 source/manual entries and12 independent final checks logged. ACOG coverage and important PEITHO-3/CoSTR/ACS/WTA/SOGC/AMIB/ECMO/myocardial-inflammation primary holds unresolved. Prior successes preserved; see daily-2026-12-17.",
+      "lastError": "December18 partial: fully screened matching public-metadata cache EDAT2026-10-17\u20132026-12-17; recovery EDAT2026-09-27\u20132026-12-18 remains incomplete. Official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 sources/manual entries and12 independent scoped final checks logged. ACOG gap and important REMAP-CAP influenza, HCM/fullICH, finalCoSTR, SOGC/WTA/ECMO/ACS/AMIB primary holds remain. Prior successes preserved; see daily-2026-12-18.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-17T10:13:50Z",
+      "lastAttemptAt": "2026-12-18T10:07:34Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December17 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-16 title-screened fully (ordinal pages<=100); retained recovery EDAT2026-09-27\u20132026-12-17 incomplete. E-utilities and identical-query PubMedHTML opens failed Internal Error/URL not accessible.22 source/manual entries and12 independent final checks logged. ACOG coverage and important PEITHO-3/CoSTR/ACS/WTA/SOGC/AMIB/ECMO/myocardial-inflammation primary holds unresolved. Prior successes preserved; see daily-2026-12-17.",
+      "lastError": "December18 partial: fully screened matching public-metadata cache EDAT2026-10-17\u20132026-12-17; recovery EDAT2026-09-27\u20132026-12-18 remains incomplete. Official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 sources/manual entries and12 independent scoped final checks logged. ACOG gap and important REMAP-CAP influenza, HCM/fullICH, finalCoSTR, SOGC/WTA/ECMO/ACS/AMIB primary holds remain. Prior successes preserved; see daily-2026-12-18.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-17T10:13:50Z",
+      "lastAttemptAt": "2026-12-18T10:07:34Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December17 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-16 title-screened fully (ordinal pages<=100); retained recovery EDAT2026-09-27\u20132026-12-17 incomplete. E-utilities and identical-query PubMedHTML opens failed Internal Error/URL not accessible.22 source/manual entries and12 independent final checks logged. ACOG coverage and important PEITHO-3/CoSTR/ACS/WTA/SOGC/AMIB/ECMO/myocardial-inflammation primary holds unresolved. Prior successes preserved; see daily-2026-12-17.",
+      "lastError": "December18 partial: fully screened matching public-metadata cache EDAT2026-10-17\u20132026-12-17; recovery EDAT2026-09-27\u20132026-12-18 remains incomplete. Official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 sources/manual entries and12 independent scoped final checks logged. ACOG gap and important REMAP-CAP influenza, HCM/fullICH, finalCoSTR, SOGC/WTA/ECMO/ACS/AMIB primary holds remain. Prior successes preserved; see daily-2026-12-18.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-17T10:13:50Z",
+      "lastAttemptAt": "2026-12-18T10:07:34Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December17 partial: exact-query current_discovery EDAT2026-10-17\u20132026-12-16 title-screened fully (ordinal pages<=100); retained recovery EDAT2026-09-27\u20132026-12-17 incomplete. E-utilities and identical-query PubMedHTML opens failed Internal Error/URL not accessible.22 source/manual entries and12 independent final checks logged. ACOG coverage and important PEITHO-3/CoSTR/ACS/WTA/SOGC/AMIB/ECMO/myocardial-inflammation primary holds unresolved. Prior successes preserved; see daily-2026-12-17.",
+      "lastError": "December18 partial: fully screened matching public-metadata cache EDAT2026-10-17\u20132026-12-17; recovery EDAT2026-09-27\u20132026-12-18 remains incomplete. Official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 sources/manual entries and12 independent scoped final checks logged. ACOG gap and important REMAP-CAP influenza, HCM/fullICH, finalCoSTR, SOGC/WTA/ECMO/ACS/AMIB primary holds remain. Prior successes preserved; see daily-2026-12-18.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-17T10:13:50Z",
+      "lastAttemptAt": "2026-12-18T10:07:34Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -1958,9 +2030,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-17T12:53:00.752311+00:00",
-    "commit": "98cadc28a1d6e5488cf7eaeb0bf237a5538459fd",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/50057137145",
+    "at": "2026-12-18T12:32:46.332443+00:00",
+    "commit": "97d817e18ba46be145c5b182a1d6dfea97405dd6",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/50295815215",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
