@@ -1,0 +1,53 @@
+{
+  "id": "pcc-formulations-fxa-reversal-2026",
+  "doi": "10.1001/jamanetworkopen.2026.49518",
+  "pmid": "43197441",
+  "title": "Four-Factor Prothrombin Complex Concentrates in Factor Xa Inhibitor–Associated Coagulopathy",
+  "pinned": false,
+  "sample": false,
+  "source": "JAMA Network Open",
+  "status": "published",
+  "topics": [
+    "trauma"
+  ],
+  "authors": [
+    "Ji T. Liu",
+    "Delaney Savage",
+    "Samantha Leong",
+    "et al."
+  ],
+  "ranking": {
+    "design": 2,
+    "novelty": 4,
+    "edImpact": 4,
+    "guidelineRelevance": 3
+  },
+  "section": "Worth Knowing",
+  "summary": "A retrospective three-center US cohort compared Kcentra with Balfaxar in 398 adults receiving factor Xa inhibitor reversal for bleeding or urgent procedures. Good/excellent hemostasis occurred in 120/175 versus 140/202 evaluable patients (69% each; adjusted OR 0.79, 95% CI 0.30–2.07). Thromboembolism occurred in 9/194 versus 4/204 patients (OR 2.43, 95% CI 0.74–8.03).",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Mortality: 24/194 versus 30/204; OR 0.82 (95% CI 0.46–1.46)."
+  ],
+  "studyType": "Observational study",
+  "comparator": "Balfaxar: median 26.2 U/kg; observed dosing, not a recommended regimen.",
+  "population": "Adults treated at three US academic centers, January 2024–August 2025.",
+  "sampleSize": 398,
+  "shortTitle": "Kcentra versus Balfaxar for factor Xa inhibitor reversal",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Hospital and calendar time largely determined formulation, leaving substantial confounding and wide uncertainty. Unequal missing hemostatic assessments and safety follow-up ending at discharge or 7 days limit inference.",
+  "retrievedAt": "2026-12-19",
+  "canonicalUrl": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858140",
+  "intervention": "Kcentra: median 29.0 U/kg.",
+  "whyItMatters": "These data inform formulary discussions but do not establish therapeutic equivalence or a preferred product.",
+  "evidenceNotes": "Indexed original publisher full text, including methods, tables and limitations, retrieved; direct open failed. Supplements not retrieved. Publisher first-online date December 16 supersedes cache date hint. Exact-DOI correction search and December issue correction checked: December 18 correction concerns an unrelated Alzheimer-care paper.",
+  "discoveredDate": "2026-12-19",
+  "fullTextStatus": "Open-access full text available",
+  "firstOnlineDate": "2026-12-16",
+  "primaryEndpoint": "Good/excellent hemostasis within 24 hours.",
+  "reviewedMaterial": "full text",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-19"
+}

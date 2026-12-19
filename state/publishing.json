@@ -1918,24 +1918,6 @@
       "discoveredDate": "2026-12-17"
     },
     {
-      "doi": "10.1016/S0140-6736(26)02249-X",
-      "pmid": "43198583",
-      "reason": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): open-label randomized controlled adaptive platform trial. Exact-query current_discovery metadata only; electronic hintDecember16,2026 is not primary date verification. PubMed open failed Internal Error/URL not accessible; distinct indexed exact-title official-publisher search returned older unrelated2020 material and exact-DOI ScienceDirect query did not retrieve target. Important potential treatment evidence; retrieve legal original authors/earliest history, randomized arms/regimen/timing, denominators, primary endpoint/effects/credible intervals, stopping rules/harms, applicability and correction/currentness checks. Do not infer oseltamivir benefit/harm or change recommendations from metadata; retain issue hold.",
-      "status": "needs-primary-review",
-      "sourceId": "pubmed-general",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43198583/",
-      "discoveredDate": "2026-12-18"
-    },
-    {
-      "doi": "10.1001/jamanetworkopen.2026.49518",
-      "pmid": "43197441",
-      "reason": "Four-Factor Prothrombin Complex Concentrates in Factor Xa Inhibitor\u2013Associated Coagulopathy. Actual indexed original publisher https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858140 verifies Liu/Savage/Leong et al, earliest postedDecember16,2026 (not cacheDecember1),398 patients across3US centers. Conclusion explicitly warns against equivalence: hospital largely determines formulation, imprecise estimates. Direct fullarticle open failed; targeted indexed-abstract search did not retrieve numerical target abstract. Retrieve complete methods, doses/regimens, hemostatic outcomes/CIs, thromboembolic events/mortality and confounding/corrections before deciding inclusion. AvailableOA is distinct from completed full-text review.",
-      "status": "needs-primary-review",
-      "sourceId": "pubmed-general",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43197441/",
-      "discoveredDate": "2026-12-18"
-    },
-    {
       "doi": "10.1001/jamanetworkopen.2026.48847",
       "pmid": "43197445",
       "reason": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial. Actual indexed original publisher https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858144 verifies Marshall/Li/Goldman et al, December16,2026 first online (not cacheDecember1),OA and limited original conclusion. Direct open failed; targeted indexed abstract query did not retrieve adequate numerical target results. Retrieve complete population/denominator, randomized intervention/comparator, overdose ascertainment/follow-up, effects/CIs, adherence/contamination, harms and correction/supersession checks. No general inference that all drug checking is ineffective; not a completed abstract/full-text clinical appraisal.",
@@ -1947,7 +1929,7 @@
     {
       "doi": "10.1161/CIR.0000000000001499",
       "pmid": null,
-      "reason": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR HCM guideline. Actual official TopThingsToKnow/citation retrieved: Ommen/Ho/Asif et al, first onlineDecember14,2026. Official summary only; hub also links2024 resources, requiring careful version comparison. Retrieve complete current guideline, ED syncope/arrhythmia/AF anticoagulation, obstructive hemodynamics and medication/contraindication pathways, transfer/disposition, pediatric exceptions, drug safety and exact grades; establish changes from2024 and corrections. Do not present old recommendations as novel or infer thresholds from summary. Important date-eligible guidance remains queued.",
+      "reason": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR HCM guideline. Actual official TopThingsToKnow/citation retrieved: Ommen/Ho/Asif et al, first onlineDecember14,2026. Official summary only; hub also links2024 resources, requiring careful version comparison. Retrieve complete current guideline, ED syncope/arrhythmia/AF anticoagulation, obstructive hemodynamics and medication/contraindication pathways, transfer/disposition, pediatric exceptions, drug safety and exact grades; establish changes from2024 and corrections. Do not present old recommendations as novel or infer thresholds from summary. Important date-eligible guidance remains queued.\n\nDecember19: actual ACC guideline directory explicitly labels2026 HCM [Reaffirmed]. AHA TopThings open returned navigation only. Verify reaffirmation/version history before treating recommendations as new; retain primary/version appraisal task.",
       "status": "needs-primary-review",
       "sourceId": "aha-asa",
       "canonicalUrl": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-hypertrophic-cardiomyopathy/top-things-to-know",
@@ -1988,34 +1970,106 @@
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43198417/",
       "discoveredDate": "2026-12-18"
+    },
+    {
+      "doi": "10.1016/j.jemermed.2026.10.003",
+      "pmid": "43205052",
+      "reason": "Clinical Outcomes From Injectable Nalmefene in the Emergency Department: An Observational Study in Patients Treated for Opioid Overdose. Public exact-query cache metadata only; earliest electronic hint 2026 Oct 15 is not verified primary publication history. Retrospective-only: hintOctober15 is before normal coverageStart. Retrieve original sample/selection, nalmefene dose/route, comparators, recurrent respiratory depression, precipitated withdrawal and other adverse events/CIs; compare current ACMT/AACT position, corrections and earliest release. No recommendation to replace naloxone; no normal/backfill write here.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205052/",
+      "discoveredDate": "2026-12-19"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.12.012",
+      "pmid": "43205105",
+      "reason": "Immediate endoscopy and outcomes in high-risk nonvariceal upper gastrointestinal bleeding presenting to the emergency department. Public exact-query cache metadata only; earliest electronic hint 2026 Dec 8 is not verified primary publication history. Retrieve primary design, high-risk population/denominator, timing definitions, resuscitation and confounding, mortality/rebleeding/harms/CIs, corrections and applicability; do not recommend unresuscitated immediate endoscopy from a title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205105/",
+      "discoveredDate": "2026-12-19"
+    },
+    {
+      "doi": "10.1016/j.annemergmed.2026.11.013",
+      "pmid": "43206019",
+      "reason": "Corrigendum to The PICHFORK (Pain In CHildren Fentanyl OR Ketamine) Trial: A Randomized Controlled Trial Comparing Intranasal Ketamine and Fentanyl for the Relief of Moderate to Severe Pain in Children With Limb Injuries: Annals of Emergency Medicine 65 (2015) 248-254.e1. Public exact-query cache metadata only; earliest electronic hint not supplied is not verified primary publication history. Safety correction: retrieve original corrigendum and corrected2015 PICHFORK paper; determine whether effect sizes, dosing or safety interpretations change. Do not adopt original findings until correction scope is known.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43206019/",
+      "discoveredDate": "2026-12-19"
+    },
+    {
+      "doi": "10.1016/j.jacc.2026.11.127",
+      "pmid": "43203162",
+      "reason": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology. Public exact-query cache metadata only; earliest electronic hint 2026 Dec 17 is not verified primary publication history. Official ACC December17 release retrieved: Kontos/Badimon/DeWald etal, first onlineDecember17 and DOI confirmed. JACC open failed Internal Error/URL not accessible; distinct exact-DOI ScienceDirect search returned no target. Important in-window statement: retrieve complete current original, prehospital/ED antiplatelet and anticoagulant doses/routes/timing, fibrinolysis criteria, contraindications/harms, shock/type2MI/pregnancy exceptions, grades and changes from2025 ACS; issue hold persists. Official summary alone not comprehensive appraisal.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43203162/",
+      "discoveredDate": "2026-12-19"
+    },
+    {
+      "doi": "10.1097/AOG.0000000000006464",
+      "pmid": "43204826",
+      "reason": "Maternal Outcomes Associated With a Statewide Obstetric Hemorrhage Quality-Improvement Initiative. Public exact-query cache metadata only; earliest electronic hint not supplied is not verified primary publication history. Retrieve original statewide obstetric hemorrhage QI design/implementation, denominator, maternal morbidity/transfusion outcomes and adjusted uncertainty, confounding, first-online history and corrections.2027 print date is not evidence of a future electronic date; do not infer effects from metadata.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43204826/",
+      "discoveredDate": "2026-12-19"
+    },
+    {
+      "doi": "10.1542/peds.2026-079585",
+      "pmid": "43205444",
+      "reason": "Erratum for \"Fast MRI Compared With Head CT in Evaluating Pediatric Neurologic Emergencies\". Public exact-query cache metadata only; earliest electronic hint 2026 Dec 18 is not verified primary publication history. Safety correction: retrieve AAP erratum and corrected FastMRI versus headCT diagnostic original; verify changed data, sensitivity/false-negative harms and conclusions before any recommendation.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205444/",
+      "discoveredDate": "2026-12-19"
+    },
+    {
+      "doi": "10.1016/j.chest.2026.12.014",
+      "pmid": "43205579",
+      "reason": "Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm. Public exact-query cache metadata only; earliest electronic hint 2026 Dec 17 is not verified primary publication history. Retrieve original TORADI-HIT prospective design, derivation versus external validation, ICU denominator, reference standard, rule thresholds/accuracy and CIs, missed-HIT harms, applicability and corrections.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205579/",
+      "discoveredDate": "2026-12-19"
+    },
+    {
+      "doi": null,
+      "pmid": null,
+      "reason": "Resuscitative decisions in the emergency care setting; J.A.Proehl,ENA2026. Actual official PDF indexed content/citation retrieved, path suggestsNovember but earliest exact release unverified. Retrieve complete legal original, approval/history and prior version; appraise advance directives, exceptions, termination decisions, consent/legal jurisdiction and evidence strength without turning a discussion example into a universal stopping rule. No comprehensive guideline review completed.",
+      "status": "needs-primary-review",
+      "sourceId": "ena",
+      "canonicalUrl": "https://www.ena.org/sites/default/files/2026-11/ResuscitativeDecisionsintheEmergencyCareSetting.pdf",
+      "discoveredDate": "2026-12-19"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December18 partial: fully screened matching public-metadata cache EDAT2026-10-17\u20132026-12-17; recovery EDAT2026-09-27\u20132026-12-18 remains incomplete. Official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 sources/manual entries and12 independent scoped final checks logged. ACOG gap and important REMAP-CAP influenza, HCM/fullICH, finalCoSTR, SOGC/WTA/ECMO/ACS/AMIB primary holds remain. Prior successes preserved; see daily-2026-12-18.",
+      "lastError": "December19 partial: all exact-query cache titles screened (EM496/general285/specialty444/guidance287), actual EDAT2026-10-17\u20132026-12-18 snapshots retrievedDecember18~14:57Z. Recovery EDAT2026-09-27\u20132026-12-19 incomplete; official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 source/manual entries and12 scoped final checks logged. ACOG coverage and important fullICH/finalCoSTR/ACC-MI/trauma/obstetric primary appraisals remain. Influenza RCT and PCC cohort primary holds resolved with limited currentness disclosures. Previous successfulThrough preserved; see daily-2026-12-19.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-18T10:07:34Z",
+      "lastAttemptAt": "2026-12-19T10:11:01Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December18 partial: fully screened matching public-metadata cache EDAT2026-10-17\u20132026-12-17; recovery EDAT2026-09-27\u20132026-12-18 remains incomplete. Official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 sources/manual entries and12 independent scoped final checks logged. ACOG gap and important REMAP-CAP influenza, HCM/fullICH, finalCoSTR, SOGC/WTA/ECMO/ACS/AMIB primary holds remain. Prior successes preserved; see daily-2026-12-18.",
+      "lastError": "December19 partial: all exact-query cache titles screened (EM496/general285/specialty444/guidance287), actual EDAT2026-10-17\u20132026-12-18 snapshots retrievedDecember18~14:57Z. Recovery EDAT2026-09-27\u20132026-12-19 incomplete; official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 source/manual entries and12 scoped final checks logged. ACOG coverage and important fullICH/finalCoSTR/ACC-MI/trauma/obstetric primary appraisals remain. Influenza RCT and PCC cohort primary holds resolved with limited currentness disclosures. Previous successfulThrough preserved; see daily-2026-12-19.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-18T10:07:34Z",
+      "lastAttemptAt": "2026-12-19T10:11:01Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December18 partial: fully screened matching public-metadata cache EDAT2026-10-17\u20132026-12-17; recovery EDAT2026-09-27\u20132026-12-18 remains incomplete. Official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 sources/manual entries and12 independent scoped final checks logged. ACOG gap and important REMAP-CAP influenza, HCM/fullICH, finalCoSTR, SOGC/WTA/ECMO/ACS/AMIB primary holds remain. Prior successes preserved; see daily-2026-12-18.",
+      "lastError": "December19 partial: all exact-query cache titles screened (EM496/general285/specialty444/guidance287), actual EDAT2026-10-17\u20132026-12-18 snapshots retrievedDecember18~14:57Z. Recovery EDAT2026-09-27\u20132026-12-19 incomplete; official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 source/manual entries and12 scoped final checks logged. ACOG coverage and important fullICH/finalCoSTR/ACC-MI/trauma/obstetric primary appraisals remain. Influenza RCT and PCC cohort primary holds resolved with limited currentness disclosures. Previous successfulThrough preserved; see daily-2026-12-19.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-18T10:07:34Z",
+      "lastAttemptAt": "2026-12-19T10:11:01Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December18 partial: fully screened matching public-metadata cache EDAT2026-10-17\u20132026-12-17; recovery EDAT2026-09-27\u20132026-12-18 remains incomplete. Official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 sources/manual entries and12 independent scoped final checks logged. ACOG gap and important REMAP-CAP influenza, HCM/fullICH, finalCoSTR, SOGC/WTA/ECMO/ACS/AMIB primary holds remain. Prior successes preserved; see daily-2026-12-18.",
+      "lastError": "December19 partial: all exact-query cache titles screened (EM496/general285/specialty444/guidance287), actual EDAT2026-10-17\u20132026-12-18 snapshots retrievedDecember18~14:57Z. Recovery EDAT2026-09-27\u20132026-12-19 incomplete; official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 source/manual entries and12 scoped final checks logged. ACOG coverage and important fullICH/finalCoSTR/ACC-MI/trauma/obstetric primary appraisals remain. Influenza RCT and PCC cohort primary holds resolved with limited currentness disclosures. Previous successfulThrough preserved; see daily-2026-12-19.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-18T10:07:34Z",
+      "lastAttemptAt": "2026-12-19T10:11:01Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -2030,9 +2084,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-18T12:32:46.332443+00:00",
-    "commit": "97d817e18ba46be145c5b182a1d6dfea97405dd6",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/50295815215",
+    "at": "2026-12-19T11:55:34.495887+00:00",
+    "commit": "d863b86ee1eed03f0572182c493d4cb84d293a9f",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/50484126047",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null

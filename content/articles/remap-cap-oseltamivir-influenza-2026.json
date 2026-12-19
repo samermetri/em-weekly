@@ -1,0 +1,57 @@
+{
+  "id": "remap-cap-oseltamivir-influenza-2026",
+  "doi": "10.1016/s0140-6736(26)02249-x",
+  "pmid": "43198583",
+  "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
+  "pinned": false,
+  "sample": false,
+  "source": "The Lancet",
+  "status": "published",
+  "topics": [
+    "infectious-disease",
+    "resuscitation"
+  ],
+  "authors": [
+    "REMAP-CAP Investigators",
+    "Srinivas Murthy",
+    "Cameron Green",
+    "Lindsay Berry",
+    "et al."
+  ],
+  "ranking": {
+    "design": 4,
+    "novelty": 4,
+    "edImpact": 5,
+    "guidelineRelevance": 5
+  },
+  "section": "Practice-Changing / High Priority",
+  "summary": "This open-label adaptive trial randomized 442 patients aged ≥12 years with confirmed influenza requiring organ support to 5-day oseltamivir, 10-day oseltamivir, or no antiviral. Ninety-day mortality was 32/162 (20%), 30/155 (19%), and 17/124 (14%), respectively; adjusted mortality ORs versus no antiviral were 2.13 (95% credible interval 1.03–4.52) and 2.17 (1.05–4.64). Both oseltamivir arms stopped after meeting the platform’s prespecified inferiority criterion; posterior harm probabilities were 98.0% and 98.2%.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Attributable serious adverse events were rare; Aspergillus isolation or treatment occurred in 12/318 oseltamivir recipients versus 1/124 controls, an exploratory safety observation.",
+    "Co-eligible-site mortality ORs: 2.27 (95% CrI 0.88–6.00) and 2.19 (0.82–5.69).",
+    "Stopping used <0.2% probability of being optimal across the antiviral domain; the reported probabilities of harm versus no antiviral are separate analyses."
+  ],
+  "studyType": "Randomized trial",
+  "comparator": "No antiviral treatment.",
+  "population": "Confirmed influenza, age ≥12, within 48 hours of sustained respiratory or cardiovascular organ support; 139 sites in 18 countries.",
+  "sampleSize": 442,
+  "shortTitle": "REMAP-CAP: oseltamivir in critical influenza",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Open-label treatment, site restrictions on no-antiviral randomization, baseline imbalances, and crossover complicate interpretation; co-eligible estimates were less precise and crossed the null. Median symptom duration was 5 days, only three participants were adolescents, and patients already given more than one oseltamivir dose were excluded.",
+  "retrievedAt": "2026-12-19",
+  "canonicalUrl": "https://doi.org/10.1016/S0140-6736(26)02249-X",
+  "intervention": "Enteral oseltamivir 75 mg twice daily, renal adjustment permitted, for 5 or 10 days or until discharge.",
+  "whyItMatters": "Discuss this substantial safety signal with ICU/infectious-disease teams when treating established critical influenza. CDC is evaluating the findings and explicitly says they do not change recommendations for outpatients, noncritically ill hospitalized adults, or hospitalized children; this trial does not test early treatment before critical illness.",
+  "evidenceNotes": "Publisher HTML methods/results/discussion retrieved via ScienceDirect /abs/pii/S014067362602249X, redirecting to the open-access main article; appendix not retrieved. Publisher verifies first online December 16, 2026; trial-group results were publicly announced June 10, so the signal itself was previously disclosed. CDC notice retrieved December 19: https://www.cdc.gov/flu/hcp/clinical-guidance/testing-guidance-for-clinicians-hospitalized.html . Exact DOI/title correction searches found no specific correction or superseding trial in returned results; this is a limited indexed check. Lancet direct page and CDC-linked commentary failed retrieval. No mechanism of harm or universal antiviral prohibition inferred.",
+  "discoveredDate": "2026-12-19",
+  "fullTextStatus": "Open-access full text available",
+  "firstOnlineDate": "2026-12-16",
+  "primaryEndpoint": "All-cause mortality at 90 days; 441 participants with outcome data.",
+  "reviewedMaterial": "full text",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-19"
+}

@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "38ff6445224f63435432d41d9e4db159549bc0c9e89f0b70de8eb8f1b76a5fe8",
+  "snapshotHash": "ac65546320145fa36ed3d47629ce2d470260a2ed3c85b2b85aceb9fc4702dd44",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -61,6 +61,7 @@
     "article:ocafe-af-anticoagulation-2024": 1,
     "article:opportunistic-af-screening-ed-2025": 1,
     "article:paramedic-3-drug-route-2024": 1,
+    "article:pcc-formulations-fxa-reversal-2026": 1,
     "article:peachy-m-pediatric-agitation-2026": 1,
     "article:pediatric-bystander-cpr-japan-2026": 1,
     "article:pediatric-hereditary-angioedema-guideline-2026": 1,
@@ -79,6 +80,7 @@
     "article:protect-mt-balloon-guide-stroke-2024": 1,
     "article:recent-immunization-febrile-infants-meta-analysis-2026": 1,
     "article:remap-cap-hydrocortisone-2025": 1,
+    "article:remap-cap-oseltamivir-influenza-2026": 1,
     "article:rsi-ketamine-etomidate-2025": 1,
     "article:sahara-transfusion-sah-2024": 1,
     "article:sccm-adult-ccus-focused-update-2025": 1,
@@ -160,6 +162,7 @@
     "audit:daily-2026-12-16": 2,
     "audit:daily-2026-12-17": 1,
     "audit:daily-2026-12-18": 1,
+    "audit:daily-2026-12-19": 1,
     "audit:weekly-2026-11-02": 5,
     "audit:weekly-2026-11-09": 4,
     "issue:2024-06-17": 1,
@@ -169,7 +172,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 71
+    "state:publishing": 72
   },
-  "revisionFingerprint": "093f6f338f02755ffc46fc2e679deb4a"
+  "revisionFingerprint": "abeaf0843f7a9e63287c8fc00fda0db6"
 }
