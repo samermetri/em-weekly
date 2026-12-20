@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "ac65546320145fa36ed3d47629ce2d470260a2ed3c85b2b85aceb9fc4702dd44",
+  "snapshotHash": "930cafb110fb9d979a941ec588c32611ef1cf61eec4b7f6933aaa7cd7d48cdbb",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -78,6 +78,7 @@
     "article:prevact-pcc-mild-tbi-2024": 1,
     "article:prompt-bolus": 1,
     "article:protect-mt-balloon-guide-stroke-2024": 1,
+    "article:rapids-fentanyl-test-strips-rct-2026": 1,
     "article:recent-immunization-febrile-infants-meta-analysis-2026": 1,
     "article:remap-cap-hydrocortisone-2025": 1,
     "article:remap-cap-oseltamivir-influenza-2026": 1,
@@ -163,6 +164,7 @@
     "audit:daily-2026-12-17": 1,
     "audit:daily-2026-12-18": 1,
     "audit:daily-2026-12-19": 1,
+    "audit:daily-2026-12-20": 2,
     "audit:weekly-2026-11-02": 5,
     "audit:weekly-2026-11-09": 4,
     "issue:2024-06-17": 1,
@@ -172,7 +174,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 72
+    "state:publishing": 73
   },
-  "revisionFingerprint": "abeaf0843f7a9e63287c8fc00fda0db6"
+  "revisionFingerprint": "445f0d57f9d15abecef5f97157b6d4a3"
 }

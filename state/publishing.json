@@ -1920,7 +1920,7 @@
     {
       "doi": "10.1001/jamanetworkopen.2026.48847",
       "pmid": "43197445",
-      "reason": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial. Actual indexed original publisher https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858144 verifies Marshall/Li/Goldman et al, December16,2026 first online (not cacheDecember1),OA and limited original conclusion. Direct open failed; targeted indexed abstract query did not retrieve adequate numerical target results. Retrieve complete population/denominator, randomized intervention/comparator, overdose ascertainment/follow-up, effects/CIs, adherence/contamination, harms and correction/supersession checks. No general inference that all drug checking is ineffective; not a completed abstract/full-text clinical appraisal.",
+      "reason": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial. Actual indexed original publisher https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858144 verifies Marshall/Li/Goldman et al, December16,2026 first online (not cacheDecember1),OA and limited original conclusion. Direct open failed; targeted indexed abstract query did not retrieve adequate numerical target results. Retrieve complete population/denominator, randomized intervention/comparator, overdose ascertainment/follow-up, effects/CIs, adherence/contamination, harms and correction/supersession checks. No general inference that all drug checking is ineffective; not a completed abstract/full-text clinical appraisal.\n\nDecember20: Legal publisher main text and tables now retrieved; selected as rapids-fentanyl-test-strips-rct-2026, original publisher first-online December16. Remaining supplemental methods/adverse-event details and primary PMID confirmation may be checked for a future revision; do not duplicate the published DOI. Main-text review and limits disclosed in the record.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-general",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43197445/",
@@ -2042,34 +2042,79 @@
       "sourceId": "ena",
       "canonicalUrl": "https://www.ena.org/sites/default/files/2026-11/ResuscitativeDecisionsintheEmergencyCareSetting.pdf",
       "discoveredDate": "2026-12-19"
+    },
+    {
+      "doi": "10.1111/acem.70462",
+      "pmid": "43213263",
+      "reason": "Observation-unit multimodal intervention for uncontrolled type2 diabetes, interrupted time-series trial. Current cache metadata only, no exact electronic day. Primary Wiley open Internal Error/URL not accessible; distinct exactDOI/title publisher searches did not retrieve target. Retrieve legal original/history, exclusion of DKA/HHS, denominator, regimen/follow-up and admission/glycemic outcomes with uncertainty, hypoglycemia/harms, time confounding and corrections; possible meaningful ED disposition improvement, no regimen inferred.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43213263/",
+      "discoveredDate": "2026-12-20"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057755",
+      "pmid": "43208870",
+      "reason": "Safety of IV alteplase in children29days\u20136years with acute ischemic stroke. Current cache electronic hint December18 is not primary verified. Original AHA DOI open Internal Error/URL not accessible; distinct exactPMID/DOI primary searches did not retrieve target. Retrieve original design/denominator, eligibility/dose/timing, comparator, sICH/death/function and CIs, selection/missingness, earliest history/corrections; no pediatric safety claim from title. Important stroke applicability remains unverified.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208870/",
+      "discoveredDate": "2026-12-20"
+    },
+    {
+      "doi": "10.1097/TA.0000000000005285",
+      "pmid": "43210660",
+      "reason": "AAST/ACS-COT adult blunt cerebrovascular injury clinical protocol. Current cache electronic hint December18 not primary verified. Original DOI open Internal Error/URL not accessible; distinct exactPMID/DOI LWW searches did not retrieve target. Retrieve legal complete algorithm/history/authors/method, screening/imaging and antithrombotic timing/contraindications in bleeding/TBI, follow-up/disposition/transfer, harms/strength and corrections; important possible in-window guidance held, do not infer treatment from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43210660/",
+      "discoveredDate": "2026-12-20"
+    },
+    {
+      "doi": "10.1093/ehjcvp/pvag112",
+      "pmid": "43213304",
+      "reason": "ESC oral-anticoagulant measurement consensus: actual original OUP abstract/history retrieved, Gouin-Thibault/Shaw etal., firstonlineDecember17,2026. Abstract available/full text paywalled; no bypass. PICO/Delphi and Oxford evidence framework described, not full recommendation review. Obtain legal complete current statement and supplement, assay performance/availability and turnaround, emergency bleeding/urgent-procedure/thrombolysis thresholds and exceptions, harms, recommendation-specific strength and comparison to US guidance; correction search identified no verified applicable notice, absence not proven. Important full primary appraisal remains held.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://academic.oup.com/ehjcvp/advance-article/doi/10.1093/ehjcvp/pvag112/9259174",
+      "discoveredDate": "2026-12-20"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.11.043",
+      "pmid": "43211419",
+      "reason": "Pediatric ED ultrasound-guided regional anesthesia registry: current public cache metadata/date hintDecember9 only. Retrieve original multi-year denominator/procedure mix, block efficacy and complications/uncertainty, ascertainment and selection, first-online/corrections and ED implementation relevance before selection; no safety claim from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43211419/",
+      "discoveredDate": "2026-12-20"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December19 partial: all exact-query cache titles screened (EM496/general285/specialty444/guidance287), actual EDAT2026-10-17\u20132026-12-18 snapshots retrievedDecember18~14:57Z. Recovery EDAT2026-09-27\u20132026-12-19 incomplete; official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 source/manual entries and12 scoped final checks logged. ACOG coverage and important fullICH/finalCoSTR/ACC-MI/trauma/obstetric primary appraisals remain. Influenza RCT and PCC cohort primary holds resolved with limited currentness disclosures. Previous successfulThrough preserved; see daily-2026-12-19.",
+      "lastError": "December20 partial: fresh exact-query cache snapshotsDecember19~14:03Z, EDATOctober17\u2013December19; all1539 source titles screened (EM503/general291/specialty447/guidance298). RecoveryEDATSeptember27\u2013December20 remains incomplete; official E-utilities and identical-query PubMedHTML each failed Internal Error/URL not accessible.22 source/manual checks and12 exact-scope final checks logged. ACOG coverage and important guideline/correction appraisals remain held. RAPIDS primary main-text appraisal saved with limits. Prior successfulThrough/resultCount and all-source success preserved; see daily-2026-12-20.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-19T10:11:01Z",
+      "lastAttemptAt": "2026-12-20T10:07:35Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December19 partial: all exact-query cache titles screened (EM496/general285/specialty444/guidance287), actual EDAT2026-10-17\u20132026-12-18 snapshots retrievedDecember18~14:57Z. Recovery EDAT2026-09-27\u20132026-12-19 incomplete; official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 source/manual entries and12 scoped final checks logged. ACOG coverage and important fullICH/finalCoSTR/ACC-MI/trauma/obstetric primary appraisals remain. Influenza RCT and PCC cohort primary holds resolved with limited currentness disclosures. Previous successfulThrough preserved; see daily-2026-12-19.",
+      "lastError": "December20 partial: fresh exact-query cache snapshotsDecember19~14:03Z, EDATOctober17\u2013December19; all1539 source titles screened (EM503/general291/specialty447/guidance298). RecoveryEDATSeptember27\u2013December20 remains incomplete; official E-utilities and identical-query PubMedHTML each failed Internal Error/URL not accessible.22 source/manual checks and12 exact-scope final checks logged. ACOG coverage and important guideline/correction appraisals remain held. RAPIDS primary main-text appraisal saved with limits. Prior successfulThrough/resultCount and all-source success preserved; see daily-2026-12-20.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-19T10:11:01Z",
+      "lastAttemptAt": "2026-12-20T10:07:35Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December19 partial: all exact-query cache titles screened (EM496/general285/specialty444/guidance287), actual EDAT2026-10-17\u20132026-12-18 snapshots retrievedDecember18~14:57Z. Recovery EDAT2026-09-27\u20132026-12-19 incomplete; official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 source/manual entries and12 scoped final checks logged. ACOG coverage and important fullICH/finalCoSTR/ACC-MI/trauma/obstetric primary appraisals remain. Influenza RCT and PCC cohort primary holds resolved with limited currentness disclosures. Previous successfulThrough preserved; see daily-2026-12-19.",
+      "lastError": "December20 partial: fresh exact-query cache snapshotsDecember19~14:03Z, EDATOctober17\u2013December19; all1539 source titles screened (EM503/general291/specialty447/guidance298). RecoveryEDATSeptember27\u2013December20 remains incomplete; official E-utilities and identical-query PubMedHTML each failed Internal Error/URL not accessible.22 source/manual checks and12 exact-scope final checks logged. ACOG coverage and important guideline/correction appraisals remain held. RAPIDS primary main-text appraisal saved with limits. Prior successfulThrough/resultCount and all-source success preserved; see daily-2026-12-20.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-19T10:11:01Z",
+      "lastAttemptAt": "2026-12-20T10:07:35Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December19 partial: all exact-query cache titles screened (EM496/general285/specialty444/guidance287), actual EDAT2026-10-17\u20132026-12-18 snapshots retrievedDecember18~14:57Z. Recovery EDAT2026-09-27\u20132026-12-19 incomplete; official E-utilities and identical-query PubMedHTML failed Internal Error/URL not accessible.22 source/manual entries and12 scoped final checks logged. ACOG coverage and important fullICH/finalCoSTR/ACC-MI/trauma/obstetric primary appraisals remain. Influenza RCT and PCC cohort primary holds resolved with limited currentness disclosures. Previous successfulThrough preserved; see daily-2026-12-19.",
+      "lastError": "December20 partial: fresh exact-query cache snapshotsDecember19~14:03Z, EDATOctober17\u2013December19; all1539 source titles screened (EM503/general291/specialty447/guidance298). RecoveryEDATSeptember27\u2013December20 remains incomplete; official E-utilities and identical-query PubMedHTML each failed Internal Error/URL not accessible.22 source/manual checks and12 exact-scope final checks logged. ACOG coverage and important guideline/correction appraisals remain held. RAPIDS primary main-text appraisal saved with limits. Prior successfulThrough/resultCount and all-source success preserved; see daily-2026-12-20.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-19T10:11:01Z",
+      "lastAttemptAt": "2026-12-20T10:07:35Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -2084,9 +2129,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-19T11:55:34.495887+00:00",
-    "commit": "d863b86ee1eed03f0572182c493d4cb84d293a9f",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/50484126047",
+    "at": "2026-12-20T12:00:25.043694+00:00",
+    "commit": "b2c709d805cf5b7cb04e9c2786d323f5372b2e72",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/50622171064",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null

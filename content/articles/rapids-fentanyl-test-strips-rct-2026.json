@@ -1,0 +1,61 @@
+{
+  "id": "rapids-fentanyl-test-strips-rct-2026",
+  "doi": "10.1001/jamanetworkopen.2026.48847",
+  "pmid": null,
+  "title": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial",
+  "pinned": false,
+  "sample": false,
+  "source": "JAMA Network Open",
+  "status": "published",
+  "topics": [
+    "toxicology"
+  ],
+  "authors": [
+    "Brandon D. L. Marshall",
+    "Yu Li",
+    "Jacqueline E. Goldman",
+    "Carolyn J. Park",
+    "Alexandria Macmadu",
+    "Josiah D. Rich",
+    "Traci C. Green",
+    "Jane A. Buxton",
+    "Scott E. Hadland",
+    "Susan G. Sherman",
+    "Katie B. Biello"
+  ],
+  "ranking": {
+    "design": 4,
+    "novelty": 4,
+    "edImpact": 3,
+    "guidelineRelevance": 1
+  },
+  "section": "Worth Knowing",
+  "summary": "In Rhode Island, 520 participants were randomized (491 analyzed). Nonfatal overdose at 15 months was 19.5% versus 13.7%; difference 5.9 percentage points (95% CI −0.6 to 12.4), without demonstrated benefit.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Nonfatal overdose adjusted HR 1.23 (95% CI 0.75–2.03).",
+    "Two-year fatal-overdose adjusted HR 0.32 (95% CI 0.10–1.05); benefit unproven."
+  ],
+  "studyType": "Randomized trial",
+  "comparator": "Brief overdose education; both groups received naloxone.",
+  "population": "Adults 18–65 using unregulated drugs.",
+  "sampleSize": 520,
+  "shortTitle": "Fentanyl test-strip education: uncertain overdose benefit",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Unmasked interviews, substantial attrition and control-group strip use limit inference. Predominantly opioid-exposed participants in one fentanyl-saturated state limit generalizability; mortality estimates were imprecise.",
+  "retrievedAt": "2026-12-20",
+  "canonicalUrl": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858144",
+  "intervention": "Thirty-minute training, strips and three monthly boosters.",
+  "whyItMatters": "Pair strips with broader overdose prevention during ED discharge counseling; this trial does not establish that drug checking is ineffective.",
+  "evidenceNotes": "Main text/tables reviewed; supplements unreviewed. Additional adverse-event counts unavailable there. Bounded currentness searches found no applicable notice; absence unproven. PMID unverified.",
+  "discoveredDate": "2026-12-20",
+  "fullTextStatus": "Open-access full text available",
+  "firstOnlineDate": "2026-12-16",
+  "primaryEndpoint": "At least one nonfatal overdose within 15 months.",
+  "reviewedMaterial": "full text",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-20"
+}
