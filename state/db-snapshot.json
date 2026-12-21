@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "930cafb110fb9d979a941ec588c32611ef1cf61eec4b7f6933aaa7cd7d48cdbb",
+  "snapshotHash": "3a3086bddb8dbb9db342f01615662420621042bc6e93ee1f1cd2c662eace132f",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -35,6 +35,7 @@
     "article:danger-shock-renal-outcomes-2024": 3,
     "article:device": 1,
     "article:distal-thrombectomy-2025": 1,
+    "article:ed-boarding-inpatient-outcomes-2026": 1,
     "article:ehr-troponin-pathway-los-2026": 1,
     "article:embolise-mmae-subdural-2024": 1,
     "article:emphasis-minocycline-stroke-2026": 1,
@@ -165,8 +166,9 @@
     "audit:daily-2026-12-18": 1,
     "audit:daily-2026-12-19": 1,
     "audit:daily-2026-12-20": 2,
-    "audit:weekly-2026-11-02": 5,
-    "audit:weekly-2026-11-09": 4,
+    "audit:daily-2026-12-21": 2,
+    "audit:weekly-2026-11-02": 6,
+    "audit:weekly-2026-11-09": 5,
     "issue:2024-06-17": 1,
     "issue:2026-10-26": 5,
     "probe:daily-connection-2026-10-26": 3,
@@ -174,7 +176,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 73
+    "state:publishing": 76
   },
-  "revisionFingerprint": "445f0d57f9d15abecef5f97157b6d4a3"
+  "revisionFingerprint": "353971799f2f720f54b52672d983f11e"
 }

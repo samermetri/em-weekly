@@ -1,0 +1,59 @@
+{
+  "id": "ed-boarding-inpatient-outcomes-2026",
+  "doi": "10.1001/jamanetworkopen.2026.49823",
+  "pmid": null,
+  "title": "Emergency Department Boarding and Inpatient Outcomes Across Boarding Time Intervals",
+  "pinned": false,
+  "sample": false,
+  "source": "JAMA Network Open",
+  "status": "published",
+  "topics": [
+    "resuscitation"
+  ],
+  "authors": [
+    "Nathaniel Fessehaie",
+    "Rose M. Olson",
+    "Trishathi Malagar Nandakumar",
+    "Julie Fiskio",
+    "DaMarcus E. Baymon",
+    "Regan H. Marsh",
+    "Bram Wispelwey",
+    "Jeffrey Schnipper"
+  ],
+  "ranking": {
+    "design": 2,
+    "novelty": 2,
+    "edImpact": 3,
+    "guidelineRelevance": 0
+  },
+  "section": "Worth Knowing",
+  "summary": "Among 19,257 medical admissions, boarding ≥24 hours versus <4 hours was associated with mortality (adjusted OR 1.58, 95% CI 1.08–2.32). Adding admission year attenuated this association (1.46, 0.96–2.23), underscoring temporal confounding.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Unadjusted mortality: 1.81% versus 1.19% (≥24 versus <4 hours).",
+    "Additional LOS: 2.81 days (95% CI 2.31–3.29) with ≥24-hour boarding."
+  ],
+  "studyType": "Observational study",
+  "comparator": "Boarding <4 hours.",
+  "population": "Adult medical admissions, Boston academic ED, March 2018–February 2024.",
+  "sampleSize": 19257,
+  "shortTitle": "Extreme boarding and inpatient outcomes",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Single-center retrospective evidence cannot establish causation. Direct ICU/specialty admissions were excluded; contemporaneous hospital strain was unmeasured.",
+  "retrievedAt": "2026-12-21",
+  "canonicalUrl": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858245",
+  "intervention": "Observed boarding ≥24 hours or 4–<24 hours.",
+  "whyItMatters": "Prioritize reassessment and hospital escalation during prolonged boarding; 24 hours is not a safe waiting target.",
+  "evidenceNotes": "Publisher main text/tables reviewed; supplements unavailable. No intervention or treatment adverse-event assessment. Bounded correction/later-evidence searches found no verified applicable notice. PMID unconfirmed.",
+  "discoveredDate": "2026-12-21",
+  "fullTextStatus": "Open-access full text available",
+  "officialPdfUrl": null,
+  "firstOnlineDate": "2026-12-18",
+  "primaryEndpoint": "Inpatient mortality.",
+  "reviewedMaterial": "full text",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-21"
+}
