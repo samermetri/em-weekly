@@ -1938,7 +1938,7 @@
     {
       "doi": "10.1161/STR.0000000000000541",
       "pmid": null,
-      "reason": "2026 spontaneous ICH guideline: December17 exact official citation verified; limited summary-reviewed article aha-asa-spontaneous-ich-guideline-2026 selectedDecember18. Remaining appraisal task, never duplicate: retrieve legal full Stroke guideline/appendix, recommendation-specific COR/LOE, complete reversal-agent dosing/eligibility/contraindications, severe/large-ICH BP exceptions, airway/inpatient ceftriaxone/transfusion/temperature and neurosurgical pathways/selection/harms, prior2022 changes and correction/currentness checks. Official ED PDF and society overview retrieved, original failed. No comprehensive full-guideline review claimed; unresolved details retain issue hold.",
+      "reason": "2026 spontaneous ICH guideline: December17 exact official citation verified; limited summary-reviewed article aha-asa-spontaneous-ich-guideline-2026 selectedDecember18. Remaining appraisal task, never duplicate: retrieve legal full Stroke guideline/appendix, recommendation-specific COR/LOE, complete reversal-agent dosing/eligibility/contraindications, severe/large-ICH BP exceptions, airway/inpatient ceftriaxone/transfusion/temperature and neurosurgical pathways/selection/harms, prior2022 changes and correction/currentness checks. Official ED PDF and society overview retrieved, original failed. No comprehensive full-guideline review claimed; unresolved details retain issue hold.\n\nDecember22: Official AHA hub retrieved again (datedDecember17). Indexed original Stroke PDF pages1/8 establish full guideline title/authorship, adult scope and replacement of2022; direct full PDF and HTML open both failed Internal Error/URL not accessible. Indexed excerpts are not comprehensive full-text review. Existing summary-reviewed article preserved, complete recommendation-specific reversal/BP/surgery/harms appraisal remains required.",
       "status": "needs-primary-review",
       "sourceId": "aha-asa",
       "canonicalUrl": "https://professional.heart.org/en/science-news/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage/top-things-to-know",
@@ -2090,40 +2090,67 @@
     },
     {
       "doi": "10.1542/peds.2026-079587",
-      "pmid": null,
-      "reason": "Possible Correction to Comparison of Cervical Spine Injury Prediction Rule Across Ages, secondary bibliographic discovery listsDecember18. Exact DOI official-publisher search did not retrieve the primary target; title/date/scope are not primary verified. Retrieve actual AAP notice and corrected original, identify any changed accuracy/false-negative/clearance implications and earliest date/corrections. Hold any correction-dependent recommendations; do not infer a new clearance rule from this metadata. After first save, direct DOI open also failed search-service Internal Error/URL not accessible onDecember21. Keep primary-verification hold; no successful original retrieval claimed.",
+      "pmid": "43205447",
+      "reason": "Possible Correction to Comparison of Cervical Spine Injury Prediction Rule Across Ages, secondary bibliographic discovery listsDecember18. Exact DOI official-publisher search did not retrieve the primary target; title/date/scope are not primary verified. Retrieve actual AAP notice and corrected original, identify any changed accuracy/false-negative/clearance implications and earliest date/corrections. Hold any correction-dependent recommendations; do not infer a new clearance rule from this metadata. After first save, direct DOI open also failed search-service Internal Error/URL not accessible onDecember21. Keep primary-verification hold; no successful original retrieval claimed.\n\nDecember22: Actual indexed official PubMed page retrieved and opened (PMID43205447): erratum datedDecember18,2026; corrects original DOI10.1542/peds.2025-075341, PMID42061904 (June2026 print). Direct PubMed open initially Internal Error/URL not accessible; indexed primary route succeeded. Publisher correction content remains unavailable in exact-DOI official search. Retrieve actual AAP notice and corrected original; identify changed diagnostic accuracy/false-negative implications before clearance advice. Metadata identifies the correction, not its clinical effect.",
       "status": "needs-primary-review",
       "sourceId": "aap",
       "canonicalUrl": "https://doi.org/10.1542/peds.2026-079587",
       "discoveredDate": "2026-12-21"
+    },
+    {
+      "doi": "10.1016/j.jemermed.2026.09.019",
+      "pmid": "43217901",
+      "reason": "CVST D-dimer/noncontrastCT diagnostic meta-analysis. Actual indexed legal JEM publisher abstract retrieved:33studies/4056patients; authors and full publication history not recovered. Publisher in-press archive gives October21,2026; exact cache metadata agrees but earliest history requires confirmation. Abstract-only appraisal: pooled test sensitivities imperfect; combined analysis assumes independence, not a prospectively validated ED rule-out pathway. Direct JEM/PubMed/ScienceDirect retrieval failed Internal Error/URL not accessible. Next: verify authors/DOI/history, full QUADAS-2/heterogeneity and low-probability definition, paired-test validation/missed-CVST harms, correction/retraction/later guidance before selection. Do not recommend deferring venography from an exploratory combination.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://doi.org/10.1016/j.jemermed.2026.09.019",
+      "discoveredDate": "2026-12-22"
+    },
+    {
+      "doi": "10.1016/j.bas.2026.107763",
+      "pmid": "43219748",
+      "reason": "Consensus guidelines for management of pregnant women with moderate-to-severe TBI in countries with limited resources. Newly screened exact-query public metadata:December10 electronic hint, unverified primary. Direct PubMed/DOI failed Internal Error/URL not accessible; distinct indexed primary searches retrieved older EANS/WSES and2022 viewpoint, not target. Next: retrieve complete legal original/authors/history, distinguish related consensus, ED airway/hemodynamic/ICP/imaging/transfer and obstetric thresholds/contraindications, recommendation certainty and resource/US differences, corrections. Important possible in-window guidance remains held for primary verification; no recommendation inferred from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://doi.org/10.1016/j.bas.2026.107763",
+      "discoveredDate": "2026-12-22"
+    },
+    {
+      "doi": "10.1016/j.acepjo.2026.100550",
+      "pmid": "43219704",
+      "reason": "Pregnant ED patients/asymptomatic bacteriuria guideline implementation, retrospective observational study. Newly screened cache metadata only,December12 electronic hint not primary verified. Lower priority than major unresolved guidance. Next: retrieve original denominator, pregnancy inclusion and bacteriuria/culture definitions, distinguish appropriate treatment in pregnancy from contamination or true overtreatment, comparative numerical effects/uncertainty/harms/confounding, earliest history and corrections before selection. No recommendation to withhold treatment for pregnancy-associated bacteriuria from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43219704/",
+      "discoveredDate": "2026-12-22"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December21 partial: fresh exact-query current_discovery snapshotsDecember20~14:25Z; EDATOctober17\u2013December20, all1543 metadata titles screened (EM506/general291/specialty447/guidance299). RecoveryEDATSeptember27\u2013December21 still incomplete: exact E-utilities and identical-query PubMedHTML both failed search-service Internal Error/URL not accessible. All22 configured source/manual checks and12 explicit final checks documented. ENA/ACOG and important guideline/correction primary appraisals unresolved. One December18 boarding cohort primary main-text/table appraisal selected with temporal-confounding limits. Prior successfulThrough/resultCount and all-source success preserved; see daily-2026-12-21.",
+      "lastError": "December22 partial: four fresh exact-query current_discovery snapshots December21~17:51Z, EDATOctober17\u2013December21; all1547 unique metadata candidates screened in ordinal pages\u2264100 (EM508/general291/specialty447/guidance301). Required recoveryEDATSeptember27\u2013December22 remains incomplete: exact E-utilities and identical-query PubMed HTML both failed search-service Internal Error/URL not accessible. Cache is narrower than recovery and ends at actual snapshot, not today. All22 source/manual checks and12 explicit final checks recorded, ACOG and important primary guideline/correction appraisals unresolved. Three new candidates queued; pediatric cervical-spine erratum PMID/parent verified, clinical correction scope still unknown. Preserve prior successfulThrough/resultCount and all-source success; see daily-2026-12-22.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-21T10:05:56Z",
+      "lastAttemptAt": "2026-12-22T10:08:40Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December21 partial: fresh exact-query current_discovery snapshotsDecember20~14:25Z; EDATOctober17\u2013December20, all1543 metadata titles screened (EM506/general291/specialty447/guidance299). RecoveryEDATSeptember27\u2013December21 still incomplete: exact E-utilities and identical-query PubMedHTML both failed search-service Internal Error/URL not accessible. All22 configured source/manual checks and12 explicit final checks documented. ENA/ACOG and important guideline/correction primary appraisals unresolved. One December18 boarding cohort primary main-text/table appraisal selected with temporal-confounding limits. Prior successfulThrough/resultCount and all-source success preserved; see daily-2026-12-21.",
+      "lastError": "December22 partial: four fresh exact-query current_discovery snapshots December21~17:51Z, EDATOctober17\u2013December21; all1547 unique metadata candidates screened in ordinal pages\u2264100 (EM508/general291/specialty447/guidance301). Required recoveryEDATSeptember27\u2013December22 remains incomplete: exact E-utilities and identical-query PubMed HTML both failed search-service Internal Error/URL not accessible. Cache is narrower than recovery and ends at actual snapshot, not today. All22 source/manual checks and12 explicit final checks recorded, ACOG and important primary guideline/correction appraisals unresolved. Three new candidates queued; pediatric cervical-spine erratum PMID/parent verified, clinical correction scope still unknown. Preserve prior successfulThrough/resultCount and all-source success; see daily-2026-12-22.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-21T10:05:56Z",
+      "lastAttemptAt": "2026-12-22T10:08:40Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December21 partial: fresh exact-query current_discovery snapshotsDecember20~14:25Z; EDATOctober17\u2013December20, all1543 metadata titles screened (EM506/general291/specialty447/guidance299). RecoveryEDATSeptember27\u2013December21 still incomplete: exact E-utilities and identical-query PubMedHTML both failed search-service Internal Error/URL not accessible. All22 configured source/manual checks and12 explicit final checks documented. ENA/ACOG and important guideline/correction primary appraisals unresolved. One December18 boarding cohort primary main-text/table appraisal selected with temporal-confounding limits. Prior successfulThrough/resultCount and all-source success preserved; see daily-2026-12-21.",
+      "lastError": "December22 partial: four fresh exact-query current_discovery snapshots December21~17:51Z, EDATOctober17\u2013December21; all1547 unique metadata candidates screened in ordinal pages\u2264100 (EM508/general291/specialty447/guidance301). Required recoveryEDATSeptember27\u2013December22 remains incomplete: exact E-utilities and identical-query PubMed HTML both failed search-service Internal Error/URL not accessible. Cache is narrower than recovery and ends at actual snapshot, not today. All22 source/manual checks and12 explicit final checks recorded, ACOG and important primary guideline/correction appraisals unresolved. Three new candidates queued; pediatric cervical-spine erratum PMID/parent verified, clinical correction scope still unknown. Preserve prior successfulThrough/resultCount and all-source success; see daily-2026-12-22.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-21T10:05:56Z",
+      "lastAttemptAt": "2026-12-22T10:08:40Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December21 partial: fresh exact-query current_discovery snapshotsDecember20~14:25Z; EDATOctober17\u2013December20, all1543 metadata titles screened (EM506/general291/specialty447/guidance299). RecoveryEDATSeptember27\u2013December21 still incomplete: exact E-utilities and identical-query PubMedHTML both failed search-service Internal Error/URL not accessible. All22 configured source/manual checks and12 explicit final checks documented. ENA/ACOG and important guideline/correction primary appraisals unresolved. One December18 boarding cohort primary main-text/table appraisal selected with temporal-confounding limits. Prior successfulThrough/resultCount and all-source success preserved; see daily-2026-12-21.",
+      "lastError": "December22 partial: four fresh exact-query current_discovery snapshots December21~17:51Z, EDATOctober17\u2013December21; all1547 unique metadata candidates screened in ordinal pages\u2264100 (EM508/general291/specialty447/guidance301). Required recoveryEDATSeptember27\u2013December22 remains incomplete: exact E-utilities and identical-query PubMed HTML both failed search-service Internal Error/URL not accessible. Cache is narrower than recovery and ends at actual snapshot, not today. All22 source/manual checks and12 explicit final checks recorded, ACOG and important primary guideline/correction appraisals unresolved. Three new candidates queued; pediatric cervical-spine erratum PMID/parent verified, clinical correction scope still unknown. Preserve prior successfulThrough/resultCount and all-source success; see daily-2026-12-22.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-21T10:05:56Z",
+      "lastAttemptAt": "2026-12-22T10:08:40Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -2138,9 +2165,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-21T14:59:00.986918+00:00",
-    "commit": "b87557cf3152a47d2acd99d7b79cf5aede5ac590",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/50827985420",
+    "at": "2026-12-22T13:53:14.413159+00:00",
+    "commit": "a9b44ab6b2a9b30127e66d1128160196095560ad",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/51074466522",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
