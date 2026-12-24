@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "5ea727025007916a13bf1a08f11a2bbf335d43d306a17b49fdaff44923c9975b",
+  "snapshotHash": "611bc6ef050dc174742cef4d839a7f632f11abbb9e71554a50e4d26d242d7b14",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -47,6 +47,7 @@
     "article:iap-acute-pancreatitis-guideline-2025": 1,
     "article:icare-faster": 2,
     "article:idsa-complicated-uti-2025": 1,
+    "article:idsa-immunomodulator-infection-risk-2026": 1,
     "article:ilcor-costr-2024": 1,
     "article:inpatient-ibuprofen-aki-2026": 1,
     "article:ivio-vascular-access-2024": 1,
@@ -169,6 +170,7 @@
     "audit:daily-2026-12-21": 2,
     "audit:daily-2026-12-22": 2,
     "audit:daily-2026-12-23": 1,
+    "audit:daily-2026-12-24": 2,
     "audit:weekly-2026-11-02": 6,
     "audit:weekly-2026-11-09": 5,
     "issue:2024-06-17": 1,
@@ -178,7 +180,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 78
+    "state:publishing": 80
   },
-  "revisionFingerprint": "1368807d3459f8f1e526c9cffcf0438c"
+  "revisionFingerprint": "8a9a8055ef94c663c3649a8adaf218dd"
 }
