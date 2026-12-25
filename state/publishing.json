@@ -2127,7 +2127,7 @@
     {
       "doi": "10.1016/j.resuscitation.2026.111444",
       "pmid": "43223444",
-      "reason": "Serial ETCO2 during CPR prospective multicentre prognostic study: fresh exact-query public metadata only. Direct PubMed/DOI opens failed search-service Internal Error/URL not accessible; distinct exacttitle/DOI primary-publisher search did not recover target. Secondary summaries are discovery only. Retrieve legal original/history/authors, denominators/IHCA-OHCA mix, measurement-time origin, thresholds/CIs, missingness/termination bias, external validation, neurological survival/harms/corrections. No standalone termination cutoff inferred from a title or secondary zero-event subgroup.",
+      "reason": "Serial ETCO2 during CPR prospective multicentre prognostic study: fresh exact-query public metadata only. Direct PubMed/DOI opens failed search-service Internal Error/URL not accessible; distinct exacttitle/DOI primary-publisher search did not recover target. Secondary summaries are discovery only. Retrieve legal original/history/authors, denominators/IHCA-OHCA mix, measurement-time origin, thresholds/CIs, missingness/termination bias, external validation, neurological survival/harms/corrections. No standalone termination cutoff inferred from a title or secondary zero-event subgroup.\n\nDecember25: Working legal ScienceDirect original abstract/history retrieved via PII S0300957226024913; availableonlineDecember21,2026. Prospective516adults(IHCA246/OHCA270),151ROSC. Monitoring starts afterintubation; arrest-to-monitoring interval unknown. At20monitoringminutes,0/66withETCO2<10mmHg hadROSC,95%CI0\u20135.4%, so not provenfutility. Late discrimination sensitive to terminalmeasurements/fewROSCevents; externalvalidation required. CRediTfirstauthors retrieved but completebyline/history and full methods/supplement not recovered; originalPubMed route remains unavailable. ExactDOI/currentness searches recovered target but no verified applicablecorrection; absence not proven. Next: verify fullbyline/earliesthistory/corrections and legalmethods/supplement, missingness/selection/TORbias and neurologicalsurvival. No standalone terminationthreshold or time-from-arrest inference.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43223444/",
@@ -2181,30 +2181,30 @@
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December24 partial: exact-query fresh cache 513 unique metadata titles fully screened in pages<=100; EDAT 2026-10-17\u20132026-12-23, snapshot 2026-12-23T15:44:44.996084+00:00. Recovery EDAT2026-09-27\u20132026-12-24 incomplete: search-service E-utilities and identical-query officialPubMedHTML inaccessible. Important CHEST/ACC/correction primary appraisals held; daily-2026-12-24. Prior success checkpoint preserved.",
+      "lastError": "December25 partial: recovery EDAT2026-09-27\u20132026-12-25 incomplete. Exact configured-query E-utilities and identical-query official PubMedHTML failed search-service Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-24 too narrow; not accepted as source completion and not fully screened. Important primary-guideline/correction holds persist; see daily-2026-12-25. Prior success checkpoint preserved.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-24T10:09:17Z",
+      "lastAttemptAt": "2026-12-25T10:05:52Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December24 partial: exact-query fresh cache 297 unique metadata titles fully screened in pages<=100; EDAT 2026-10-17\u20132026-12-23, snapshot 2026-12-23T15:44:45.499192+00:00. Recovery EDAT2026-09-27\u20132026-12-24 incomplete: search-service E-utilities and identical-query officialPubMedHTML inaccessible. Important CHEST/ACC/correction primary appraisals held; daily-2026-12-24. Prior success checkpoint preserved.",
+      "lastError": "December25 partial: recovery EDAT2026-09-27\u20132026-12-25 incomplete. Exact configured-query E-utilities and identical-query official PubMedHTML failed search-service Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-24 too narrow; not accepted as source completion and not fully screened. Important primary-guideline/correction holds persist; see daily-2026-12-25. Prior success checkpoint preserved.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-24T10:09:17Z",
+      "lastAttemptAt": "2026-12-25T10:05:52Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December24 partial: exact-query fresh cache 310 unique metadata titles fully screened in pages<=100; EDAT 2026-10-17\u20132026-12-23, snapshot 2026-12-23T15:44:46.626488+00:00. Recovery EDAT2026-09-27\u20132026-12-24 incomplete: search-service E-utilities and identical-query officialPubMedHTML inaccessible. Important CHEST/ACC/correction primary appraisals held; daily-2026-12-24. Prior success checkpoint preserved.",
+      "lastError": "December25 partial: recovery EDAT2026-09-27\u20132026-12-25 incomplete. Exact configured-query E-utilities and identical-query official PubMedHTML failed search-service Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-24 too narrow; not accepted as source completion and not fully screened. Important primary-guideline/correction holds persist; see daily-2026-12-25. Prior success checkpoint preserved.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-24T10:09:17Z",
+      "lastAttemptAt": "2026-12-25T10:05:52Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December24 partial: exact-query fresh cache 457 unique metadata titles fully screened in pages<=100; EDAT 2026-10-17\u20132026-12-23, snapshot 2026-12-23T15:44:46.088313+00:00. Recovery EDAT2026-09-27\u20132026-12-24 incomplete: search-service E-utilities and identical-query officialPubMedHTML inaccessible. Important CHEST/ACC/correction primary appraisals held; daily-2026-12-24. Prior success checkpoint preserved.",
+      "lastError": "December25 partial: recovery EDAT2026-09-27\u20132026-12-25 incomplete. Exact configured-query E-utilities and identical-query official PubMedHTML failed search-service Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-24 too narrow; not accepted as source completion and not fully screened. Important primary-guideline/correction holds persist; see daily-2026-12-25. Prior success checkpoint preserved.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-24T10:09:17Z",
+      "lastAttemptAt": "2026-12-25T10:05:52Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -2219,9 +2219,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-24T13:43:26.319844+00:00",
-    "commit": "9dc1e05d559b89b9cd2aad15d32d6e423bf6f7b0",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/51597026311",
+    "at": "2026-12-25T13:35:07.740309+00:00",
+    "commit": "1852218ae297975e47023d1f0c491a198ae5a45f",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/51793086297",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
