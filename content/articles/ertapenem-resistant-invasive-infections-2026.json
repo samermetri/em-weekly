@@ -1,0 +1,60 @@
+{
+  "id": "ertapenem-resistant-invasive-infections-2026",
+  "doi": "10.1093/cid/ciag696",
+  "pmid": "42974756",
+  "title": "Are Higher-Order Carbapenems Effective Therapy for People With Ertapenem-Resistant Enterobacterales Invasive Infections?",
+  "pinned": false,
+  "sample": false,
+  "source": "Clinical Infectious Diseases",
+  "status": "published",
+  "topics": [
+    "infectious-disease"
+  ],
+  "authors": [
+    "Anne S Peters",
+    "Lorena Diaz",
+    "José R W Martínez",
+    "Pamela Rojas",
+    "María L Rioseco",
+    "Lina Rivas",
+    "Patricia Garcia",
+    "William R Miller",
+    "Pranita D Tamma",
+    "José M Munita"
+  ],
+  "ranking": {
+    "design": 3,
+    "novelty": 3,
+    "edImpact": 4,
+    "guidelineRelevance": 3
+  },
+  "section": "Worth Knowing",
+  "summary": "Among 374 hospitalized patients receiving imipenem or meropenem for carbapenemase-negative invasive Enterobacterales infection, 136 had ertapenem-resistant isolates. In this prospective multicenter cohort, resistance was associated with higher 30-day mortality after weighting (OR 2.24, 95% CI 1.26–3.98) than susceptible isolates.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Susceptible group: 238/374; resistant: 136/374."
+  ],
+  "studyType": "Observational study",
+  "comparator": "Ertapenem-susceptible infections receiving these carbapenems.",
+  "population": "Hospitalized patients with invasive ceftriaxone-resistant Enterobacterales infection.",
+  "sampleSize": 374,
+  "shortTitle": "Ertapenem resistance and invasive-infection mortality",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Residual confounding and requiring >72 hours of definitive therapy limit inference. Abstract lacked absolute mortality and adverse-event detail.",
+  "retrievedAt": "2026-12-28",
+  "canonicalUrl": "https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciag696/9010816",
+  "intervention": "Observed ertapenem resistance during imipenem/meropenem treatment; doses unavailable.",
+  "whyItMatters": "A signal for microbiology/ID review; this comparison does not establish a superior alternative antibiotic.",
+  "evidenceNotes": "Publisher abstract/history reviewed; November 20 typesetting followed November 3 release. Bounded correction/later-trial searches found no applicable notice, not proof of absence. Current IDSA 2026 §3.3 still suggests extended-infusion meropenem/imipenem for appropriate susceptible, non-carbapenemase isolates, with critical-illness/source-control cautions: https://www.idsociety.org/practice-guideline/amr-guidance/ . Full methods/safety remain queued.",
+  "discoveredDate": "2026-12-28",
+  "fullTextStatus": "Abstract available; full text paywalled",
+  "officialPdfUrl": null,
+  "firstOnlineDate": "2026-11-03",
+  "primaryEndpoint": "30-day mortality.",
+  "reviewedMaterial": "abstract",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-28"
+}
