@@ -2262,7 +2262,7 @@
     {
       "doi": "10.1016/j.annemergmed.2026.10.019",
       "pmid": "43238913",
-      "reason": "Potentially important Guidelines for Management of Pit Viper Envenomations in United States and Canada (Annals). Cache December23hint is not primary verified; types list Review/JournalArticle, society endorsement/newguideline status unconfirmed. DirectPubMed/DOI and Annalsinpress failed search-service Internal Error/URL not accessible; distinct indexed exacttitle/DOI searches did not recover targetprimary. Retrieve original complete current recommendations, authors/earliesthistory/corrections and establish whether this is new guidance, review or republication. Compare separate WMS2026 original (May30) and November8COI correction without assuming same work. Important possible in-window guidance hold; no antivenom thresholds/doses/disposition from title.",
+      "reason": "December29 primary progress: indexed legal ScienceDirect original S0196064426015568 confirms exact title and first-online December23,2026, Open Access/Creative Commons. AGREEII/modified Delphi;17-member panel,186 included publications, mostly low/very-low-certainty evidence. Selected original methods, initial assessment, product dosing, initial control, observation, recurrence and discharge passages inspected; not complete full-text/algorithm/supplement review. Direct PubMed/Annals/ScienceDirect opens failed Internal Error/URL not accessible. Exact-DOI currentness search did not establish an applicable correction, not proof of absence. Next: retrieve complete original Figure/appendices, exact byline, all indications/contraindications/pediatric/pregnancy exceptions, reaction management, delayed hematologic follow-up and trial/currentness/strength reconciliation. Distinguish separate May WMS guideline and its COI correction. Important date-eligible issue hold persists; no comprehensive clinical record yet.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43238913/",
@@ -2348,34 +2348,70 @@
       "sourceId": "acc",
       "canonicalUrl": "https://www.acc.org/Guidelines/Guidelines/2026/05/22/12/08/Postpartum-Care-ECDP",
       "discoveredDate": "2026-12-28"
+    },
+    {
+      "doi": "10.1016/j.jemermed.2026.10.028",
+      "pmid": "43243690",
+      "reason": "Published limited abstract-reviewed article antipsychotic-benzodiazepine-agitation-cohort-2026. Original indexed publisher confirms November6 first-online, byline/DOI and paywall; do not relabel late indexing as Decemberpublication. Next: legal full methods/supplement, exposure/crossover/rescue definitions, time-zero/outcome timing, exact agents/doses/routes, severity/indication adjustment, geriatric strata and absolute harms/uncertainty. Preserve class association versus causality and current ACEP regimen context; do not duplicate. Exact-DOI correction/retraction query succeeded empty; bounded later comparative-evidence search inspected earlier randomized syntheses/individual trials, not a verified later overturning trial.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43243690/",
+      "discoveredDate": "2026-12-29"
+    },
+    {
+      "doi": "10.1016/j.jemermed.2026.10.020",
+      "pmid": "43243689",
+      "reason": "Medetomidine in the Illicit Drug Supply: Emergency Management of Intoxication and Withdrawal. Supplemental exact-query cache ordinal538, November3 electronic hint only. Actual PubMed open failed Internal Error/URL not accessible. Distinct exact-title/publisher and exactDOI searches returned other medetomidine papers/secondary target listings, not target primary. Retrieve exact legal original and first-online history, establish whether recommendations are substantively new versus narrative review, verify intoxication/withdrawal populations, supportive/alpha2 regimens/harms/contraindications, US availability and currentness before selection. No secondary clinical results adopted; metadata is not completed appraisal.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43243689/",
+      "discoveredDate": "2026-12-29"
+    },
+    {
+      "doi": "10.1016/S2215-0366(26)00097-0",
+      "pmid": "42259329",
+      "reason": "Comparative effectiveness and safety of rapid tranquilisation IPD network meta-analysis. Actual indexed PubMed primary abstract/byline identifies earliest electronic June8,2026, before October19normalstart. Relevant context to new observational agitation safety cohort, not a new Decembertrial. Retrospective only: retrieve complete legal methods/individual-regimen comparisons, setting/age/etiology exclusions, sedation versus airway outcomes, uncertainty/heterogeneity and harms/currentness. No normal/backfill article write here.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/42259329/",
+      "discoveredDate": "2026-12-29"
+    },
+    {
+      "doi": "10.1001/jama.2025.10563",
+      "pmid": null,
+      "reason": "DETECT HepC ED screening RCT: actual indexed primary JAMA December17,2026 correction10.1001/jama.2026.27598 verifies original July9,2025 and changes Figure3 denominators for targeted/nontargeted screening. Direct correction-page click failed Internal Error/URL not accessible; distinct exactDOI search recovered original notice. Parent absent from current article records. Retrospective only: retrieve corrected original Figure3/supplement and quantify effect on screening/completion/linkage denominators, estimates, interpretation and any further correction before clinical appraisal. Do not call correction a new trial or write normal/backfill article here.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://doi.org/10.1001/jama.2025.10563",
+      "discoveredDate": "2026-12-29"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December28 partial: recovery ENTRY DATE2026-09-27\u20132026-12-28 incomplete. Exact-query E-utilities and identical-query officialPubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-27 too narrow; supplemental screened ranges and actual metadata in daily-2026-12-28. Important primary/date/correction holds persist. Prior valid source checkpoint preserved.",
+      "lastError": "December29 partial: recovery ENTRY DATE2026-09-27\u20132026-12-29 incomplete. Exact-query E-utilities and identical-query official PubMed HTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-28 too narrow; supplemental ranges/actual timestamps and manual-check outcomes in daily-2026-12-29. Important primary/date/correction holds persist. Prior valid source checkpoint preserved.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-28T10:12:07Z",
+      "lastAttemptAt": "2026-12-29T10:09:21Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December28 partial: recovery ENTRY DATE2026-09-27\u20132026-12-28 incomplete. Exact-query E-utilities and identical-query officialPubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-27 too narrow; supplemental screened ranges and actual metadata in daily-2026-12-28. Important primary/date/correction holds persist. Prior valid source checkpoint preserved.",
+      "lastError": "December29 partial: recovery ENTRY DATE2026-09-27\u20132026-12-29 incomplete. Exact-query E-utilities and identical-query official PubMed HTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-28 too narrow; supplemental ranges/actual timestamps and manual-check outcomes in daily-2026-12-29. Important primary/date/correction holds persist. Prior valid source checkpoint preserved.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-28T10:12:07Z",
+      "lastAttemptAt": "2026-12-29T10:09:21Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December28 partial: recovery ENTRY DATE2026-09-27\u20132026-12-28 incomplete. Exact-query E-utilities and identical-query officialPubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-27 too narrow; supplemental screened ranges and actual metadata in daily-2026-12-28. Important primary/date/correction holds persist. Prior valid source checkpoint preserved.",
+      "lastError": "December29 partial: recovery ENTRY DATE2026-09-27\u20132026-12-29 incomplete. Exact-query E-utilities and identical-query official PubMed HTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-28 too narrow; supplemental ranges/actual timestamps and manual-check outcomes in daily-2026-12-29. Important primary/date/correction holds persist. Prior valid source checkpoint preserved.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-28T10:12:07Z",
+      "lastAttemptAt": "2026-12-29T10:09:21Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December28 partial: recovery ENTRY DATE2026-09-27\u20132026-12-28 incomplete. Exact-query E-utilities and identical-query officialPubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-27 too narrow; supplemental screened ranges and actual metadata in daily-2026-12-28. Important primary/date/correction holds persist. Prior valid source checkpoint preserved.",
+      "lastError": "December29 partial: recovery ENTRY DATE2026-09-27\u20132026-12-29 incomplete. Exact-query E-utilities and identical-query official PubMed HTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-28 too narrow; supplemental ranges/actual timestamps and manual-check outcomes in daily-2026-12-29. Important primary/date/correction holds persist. Prior valid source checkpoint preserved.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-28T10:12:07Z",
+      "lastAttemptAt": "2026-12-29T10:09:21Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -2390,9 +2426,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-28T16:24:11.163746+00:00",
-    "commit": "82fcede54c1bbed04d10b7dc8adaa45c28e908bb",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/52336008160",
+    "at": "2026-12-29T14:54:59.437497+00:00",
+    "commit": "2f13be8db391aef563acd9fbc57f0c7543be3997",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/52546121509",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null

@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "997ff5719369947a70bda30720e484707211187b2080d75db9660c7fa232a6de",
+  "snapshotHash": "74f643ab6f7731b8d784bfeeef2f8b8703bda9bd5c7ba37f063385ea00056a16",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -21,6 +21,7 @@
     "article:aha-rural-stroke-systems-2024": 1,
     "article:aha-systemic-stroke-complications-2024": 1,
     "article:andromeda-shock-2": 1,
+    "article:antipsychotic-benzodiazepine-agitation-cohort-2026": 1,
     "article:arise-fluids": 1,
     "article:azithromycin-child-cholera-contacts-2026": 1,
     "article:balance-bloodstream-antibiotics-2024": 1,
@@ -176,6 +177,7 @@
     "audit:daily-2026-12-26": 1,
     "audit:daily-2026-12-27": 2,
     "audit:daily-2026-12-28": 2,
+    "audit:daily-2026-12-29": 2,
     "audit:weekly-2026-11-02": 7,
     "audit:weekly-2026-11-09": 6,
     "issue:2024-06-17": 1,
@@ -185,7 +187,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 85
+    "state:publishing": 87
   },
-  "revisionFingerprint": "3bc5263379ccdd255c5eb6726f6f1b4e"
+  "revisionFingerprint": "178ec99f407f090eb4b12560eb9305a1"
 }

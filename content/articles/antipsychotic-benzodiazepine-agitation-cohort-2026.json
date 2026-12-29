@@ -1,0 +1,53 @@
+{
+  "id": "antipsychotic-benzodiazepine-agitation-cohort-2026",
+  "doi": "10.1016/j.jemermed.2026.10.028",
+  "pmid": "43243690",
+  "title": "Outcomes After Antipsychotic Versus Benzodiazepine Treatment for Acute Agitation in the ED",
+  "pinned": false,
+  "sample": false,
+  "source": "The Journal of Emergency Medicine",
+  "status": "published",
+  "topics": [
+    "airway",
+    "resuscitation"
+  ],
+  "authors": [
+    "Joseph O’Brien",
+    "Joseph Brown",
+    "Ryan Tucker"
+  ],
+  "ranking": {
+    "design": 2,
+    "novelty": 3,
+    "edImpact": 4,
+    "guidelineRelevance": 0
+  },
+  "section": "Worth Knowing",
+  "summary": "This retrospective TriNetX cohort included 201,729 adult ED encounters for agitation and analyzed 61,027 propensity-matched pairs. Antipsychotic recipients had fewer intubations within 24 hours than benzodiazepine recipients (0.9% versus 4.8%; OR 0.18, 95% CI 0.17–0.21), an association rather than a demonstrated treatment effect.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Extrapyramidal symptoms, ventricular dysrhythmias and falls were more frequent with antipsychotics; absolute harms and their precision were not available in the reviewed abstract."
+  ],
+  "studyType": "Observational study",
+  "comparator": "Benzodiazepine treatment",
+  "population": "Adults with ED agitation, 2014–2024; seizures and alcohol withdrawal excluded.",
+  "sampleSize": 201729,
+  "shortTitle": "Agitation: a comparative safety signal, not a sedation mandate",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "Residual differences in indication, agitation severity and treatment intensity may explain the association. Class-level exposure does not resolve individual agents, doses, routes or combination/rescue treatment; only the abstract and selected publisher preview passages were reviewed.",
+  "retrievedAt": "2026-12-29",
+  "canonicalUrl": "https://doi.org/10.1016/j.jemermed.2026.10.028",
+  "intervention": "Antipsychotic treatment",
+  "whyItMatters": "Use this as a safety signal, not proof of superiority or a reason to abandon cause-directed sedation.",
+  "evidenceNotes": "Abstract/preview reviewed; full methods and harms remain queued. Bounded correction search was empty, not definitive. ACEP combination guidance remains applicable.",
+  "discoveredDate": "2026-12-29",
+  "fullTextStatus": "Abstract available; full text paywalled",
+  "firstOnlineDate": "2026-11-06",
+  "primaryEndpoint": "Intubation within 24 hours.",
+  "reviewedMaterial": "abstract",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-29"
+}
