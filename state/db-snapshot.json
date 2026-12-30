@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "74f643ab6f7731b8d784bfeeef2f8b8703bda9bd5c7ba37f063385ea00056a16",
+  "snapshotHash": "178fcbf8a3f7b59d0a5c9d408c07c28ce8452c20f113ecb90efad3eb86c986d7",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -33,6 +33,7 @@
     "article:clovers": 1,
     "article:cordmilk-neonatal-resuscitation-2026": 1,
     "article:crp-esr-spinal-infection-2025": 1,
+    "article:ct-sidecare-contrast-reaction-rct-2026": 1,
     "article:danger-shock-renal-outcomes-2024": 3,
     "article:device": 1,
     "article:distal-thrombectomy-2025": 1,
@@ -178,6 +179,7 @@
     "audit:daily-2026-12-27": 2,
     "audit:daily-2026-12-28": 2,
     "audit:daily-2026-12-29": 2,
+    "audit:daily-2026-12-30": 2,
     "audit:weekly-2026-11-02": 7,
     "audit:weekly-2026-11-09": 6,
     "issue:2024-06-17": 1,
@@ -187,7 +189,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 87
+    "state:publishing": 89
   },
-  "revisionFingerprint": "178ec99f407f090eb4b12560eb9305a1"
+  "revisionFingerprint": "d1a936989f613f33643141a3fe9996b9"
 }
