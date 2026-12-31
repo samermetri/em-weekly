@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "178fcbf8a3f7b59d0a5c9d408c07c28ce8452c20f113ecb90efad3eb86c986d7",
+  "snapshotHash": "011e79a6a93d2c768caa951088af8f77f6f54ba50ed1e1e146df0726c02ade99",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -55,6 +55,7 @@
     "article:inpatient-ibuprofen-aki-2026": 1,
     "article:ivio-vascular-access-2024": 1,
     "article:jx10-late-window-stroke-phase2a-2024": 1,
+    "article:ketodose-pediatric-ketorolac-2026": 1,
     "article:late-mt": 1,
     "article:logical-post-arrest-oxygen": 1,
     "article:magic-mt-mmae-subdural-2024": 1,
@@ -180,6 +181,7 @@
     "audit:daily-2026-12-28": 2,
     "audit:daily-2026-12-29": 2,
     "audit:daily-2026-12-30": 2,
+    "audit:daily-2026-12-31": 2,
     "audit:weekly-2026-11-02": 7,
     "audit:weekly-2026-11-09": 6,
     "issue:2024-06-17": 1,
@@ -189,7 +191,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 89
+    "state:publishing": 91
   },
-  "revisionFingerprint": "d1a936989f613f33643141a3fe9996b9"
+  "revisionFingerprint": "35c2dd6171ef3965aa5bfd02fd5d22c3"
 }

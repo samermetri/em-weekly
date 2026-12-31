@@ -1,0 +1,63 @@
+{
+  "id": "ketodose-pediatric-ketorolac-2026",
+  "doi": "10.1001/jamanetworkopen.2026.50730",
+  "pmid": null,
+  "title": "Low- vs Standard-Dose Intravenous Ketorolac for Acute Pain in Children: A Randomized Clinical Trial",
+  "pinned": false,
+  "sample": false,
+  "source": "JAMA Network Open",
+  "status": "published",
+  "topics": [
+    "pediatrics"
+  ],
+  "authors": [
+    "Mohamed Eltorki",
+    "Samina Ali",
+    "Karen Beattie",
+    "Redjana Carciumaru",
+    "Anne Holbrook",
+    "Daeria O. Lawson",
+    "Michael Livingston",
+    "João Pedro Lima",
+    "Oluwatobi Mohammed",
+    "Lawrence Mbuagbaw",
+    "Myanca Rodrigues",
+    "Samira Samiee-Zafarghandy",
+    "Lehana Thabane",
+    "Lucia Giglia"
+  ],
+  "ranking": {
+    "design": 4,
+    "novelty": 4,
+    "edImpact": 4,
+    "guidelineRelevance": 1
+  },
+  "section": "Worth Knowing",
+  "summary": "In 180 children, neither reduced IV ketorolac regimen established noninferiority. Adjusted 60-minute pain differences versus standard dosing were 0.79 points (95% CI −0.13 to 1.72) for the 10-mg cap and 0.25 (−0.67 to 1.18) for half-dose; both upper limits exceeded the 1-point margin.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Drug-related adverse events: 4/59, 0/61 and 10/60, respectively standard, capped and half-dose; none serious."
+  ],
+  "studyType": "Randomized trial",
+  "comparator": "0.5 mg/kg IV, maximum 30 mg.",
+  "population": "Children aged 6–17 with acute pain and vNRS ≥5.",
+  "sampleSize": 180,
+  "shortTitle": "KETODOSE: pediatric IV ketorolac dosing",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "One Canadian pediatric ED; greater variability than anticipated and brief follow-up. Rare serious harms remain uncertain.",
+  "retrievedAt": "2026-12-31",
+  "canonicalUrl": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858419",
+  "intervention": "IV ketorolac 0.5 mg/kg capped at 10 mg; or 0.25 mg/kg, maximum 30 mg.",
+  "whyItMatters": "Avoid automatically importing adult low-dose ceilings into pediatric practice. Failure to establish noninferiority does not prove standard dosing superior.",
+  "evidenceNotes": "US pediatric use is off-label. Main text reviewed; supplements not retrieved. PMID unverified. Bounded DOI/currentness searches identified no applicable correction or later overturning trial.",
+  "discoveredDate": "2026-12-31",
+  "fullTextStatus": "Open-access full text available",
+  "firstOnlineDate": "2026-12-29",
+  "primaryEndpoint": "Baseline-adjusted vNRS at 60 minutes.",
+  "reviewedMaterial": "full text",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2026-12-31"
+}

@@ -2411,34 +2411,115 @@
       "sourceId": "pubmed-general",
       "canonicalUrl": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2858108",
       "discoveredDate": "2026-12-30"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.12.028",
+      "pmid": "43250574",
+      "reason": "December31: Consensus guidelines for initial trauma evaluation of suicidal pediatric near hanging events. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec 18 is not primary-verified except where specified below. Direct PubMed failed Internal Error/URL not accessible; distinct exact-title query returned secondary listings, not legal original. Verify earliest online date/history/corrections, full age/mechanism populations, airway/cervical/vascular imaging criteria, observation/disposition, exceptions and recommendation certainty. Important pediatric guidance remains unverified; hold date-eligible issue.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43250574/",
+      "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.1111/acem.70461",
+      "pmid": "43252786",
+      "reason": "December31: Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec is not primary-verified except where specified below. Actual Wiley December archive verifies full byline and First Published December29,2026. Direct PubMed and Wiley DOI opens failed Internal Error/URL not accessible. Retrieve legal abstract/full methods, sample, block technique/local anesthetic dose, opioid comparator regimen, pain/timepoints/effects/CIs, rescue/harms and currentness before selection.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
+      "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.1136/emermed-2026-216409",
+      "pmid": "43254575",
+      "reason": "December31: Balanced crystalloids versus normal saline in patients with sepsis and septic shock: a systematic review and meta-analysis of randomised trials. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec 29 is not primary-verified except where specified below. PubMed open failed Internal Error/URL not accessible; distinct exact-title query returned other earlier syntheses, not target. Retrieve legal EMJ original/history/corrections, trial membership/sample, mortality/renal effects/CIs, heterogeneity and incremental consequence versus current SSC guidance.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254575/",
+      "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.1136/emermed-2026-216241",
+      "pmid": "43254577",
+      "reason": "December31: ToDay: a study to assess the safety and efficiency of a simplified diagnostic approach to deep vein thrombosis. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec 29 is not primary-verified except where specified below. PubMed returned browser-check shell, no abstract; exact-title query found earlier JTH validation and secondary target listing. Target BMJ DOI open failed Internal Error/URL not accessible. Retrieve target original and distinguish cohorts; verify D-dimer assays/units/thresholds, clinical-probability item, exclusions, sample, follow-up failure/CIs and ultrasound use before a rule-out recommendation.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254577/",
+      "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.1136/emermed-2026-216472",
+      "pmid": "43254579",
+      "reason": "December31: Diagnostic accuracy of cranial point-of-care ultrasound for identifying intracranial haemorrhage in a paediatric emergency department: a systematic review and meta-analysis. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec 29 is not primary-verified except where specified below. Exact-title search returned secondary listings, no target primary. Retrieve legal EMJ original/history/corrections, sample/study count, infant/fontanelle spectrum, CT/MRI reference and verification, sensitivity/specificity/CIs and bias. No CT-avoidance recommendation adopted from secondary summaries.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254579/",
+      "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.12.022",
+      "pmid": "43254674",
+      "reason": "December31: Adenosine versus metoprolol versus diltiazem for the treatment of supraventricular tachycardia. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec 18 is not primary-verified except where specified below. Exact-title search returned secondary target and current AHA ALS, not target primary. Retrieve legal AJEM original/history/corrections, design/sample, ECG/instability eligibility, agents/doses/routes, conversion/rescue effects/CIs, bradycardia/hypotension and confounding. No tachycardia-care change from metadata.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254674/",
+      "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.14309/ajg.0000000000004258",
+      "pmid": "43255278",
+      "reason": "December31: ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec 30 is not primary-verified except where specified below. Actual official ACG dated directory confirms Published December30,2026 and Grover; official legal highlightsPDF retrieved. Full guideline not appraised. Retrieve LWW original/full authors/earliest history/corrections and complete ED grade definitions, alternative diagnoses/infection exclusions, steroid/biologic regimens, liver-failure/disposition/consult criteria, harms and recommendation-specific certainty; compare oncology guidance. Highlights alone insufficient; important in-window issue hold. No PDF generated/uploaded.\n\nPost-milestone December31 10:15UTC: clicked the official ACG directory's original-document link; tool search_service_web_run.click failed Internal Error/URL not accessible at https://www.doi.org/10.14309/ajg.0000000000004258%20 (the supplied link contains a trailing encoded space). Distinct exact-DOI system2_search_query succeeded and returned official ACG highlights plus secondary listings, not complete publisher manuscript. Official summary availability remains verified; full primary appraisal and important issue hold persist. No clinical recommendation inferred from secondary results.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43255278/",
+      "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.1016/j.bas.2026.106091",
+      "pmid": "43255420",
+      "reason": "December31: Multiple intracranial aneurysms: An international consensus statement. Exact-query current_discovery public title/identifier metadata; date hint 2026 May 15 is not primary-verified except where specified below. Electronic May15,2026 date hint predates normalOctober19start; exact-title search request failed actual Mcp -32603 Internal error. Retrospective queue only: verify legal original/history/DOI/corrections and ED-relevant acute/rupture pathways/strength. No normal/backfill write.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-guidance",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43255420/",
+      "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.1001/jamanetworkopen.2026.50730",
+      "pmid": "43253169",
+      "reason": "Published ketodose-pediatric-ketorolac-2026 after full legal publisher main text/byline/December29date/DOI verification. Direct PubMed failed; exact-PMID indexed official search succeeded empty, so article PMID remains null. Next: primary-confirm cache PMID43253169 and obtain legal supplements for rescue/harms detail and subsequent corrections. Do not duplicate. Noninferiority not established is not superiority; adult dose ceilings not automatically pediatric. Main-text adverse-event risk-difference units appear inconsistently labeled: summary uses counts only, no inferred corrected RD or safety equivalence.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-general",
+      "canonicalUrl": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858419",
+      "discoveredDate": "2026-12-31"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December30 partial: recovery ENTRY DATE2026-09-27\u20132026-12-30 incomplete. Exact-query E-utilities and identical-query official PubMed HTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-29 is too narrow; exact metadata/supplemental ordinal ranges and manual/final-check outcomes are in daily-2026-12-30. Important primary/date/correction holds persist. Prior valid successfulThrough preserved.",
+      "lastError": "December31 partial: exact recovery ENTRY DATE2026-09-27\u20132026-12-31 E-utilities and identical-query PubMedHTML opens failed search_service_web_run Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-30 too narrow; supplemental100-title ordinal ranges, actual manual/final checks and important holds in daily-2026-12-31. Prior valid successfulThrough preserved.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-30T10:06:40Z",
+      "lastAttemptAt": "2026-12-31T10:13:09Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December30 partial: recovery ENTRY DATE2026-09-27\u20132026-12-30 incomplete. Exact-query E-utilities and identical-query official PubMed HTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-29 is too narrow; exact metadata/supplemental ordinal ranges and manual/final-check outcomes are in daily-2026-12-30. Important primary/date/correction holds persist. Prior valid successfulThrough preserved.",
+      "lastError": "December31 partial: exact recovery ENTRY DATE2026-09-27\u20132026-12-31 E-utilities and identical-query PubMedHTML opens failed search_service_web_run Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-30 too narrow; supplemental100-title ordinal ranges, actual manual/final checks and important holds in daily-2026-12-31. Prior valid successfulThrough preserved.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-30T10:06:40Z",
+      "lastAttemptAt": "2026-12-31T10:13:09Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December30 partial: recovery ENTRY DATE2026-09-27\u20132026-12-30 incomplete. Exact-query E-utilities and identical-query official PubMed HTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-29 is too narrow; exact metadata/supplemental ordinal ranges and manual/final-check outcomes are in daily-2026-12-30. Important primary/date/correction holds persist. Prior valid successfulThrough preserved.",
+      "lastError": "December31 partial: exact recovery ENTRY DATE2026-09-27\u20132026-12-31 E-utilities and identical-query PubMedHTML opens failed search_service_web_run Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-30 too narrow; supplemental100-title ordinal ranges, actual manual/final checks and important holds in daily-2026-12-31. Prior valid successfulThrough preserved.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-30T10:06:40Z",
+      "lastAttemptAt": "2026-12-31T10:13:09Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December30 partial: recovery ENTRY DATE2026-09-27\u20132026-12-30 incomplete. Exact-query E-utilities and identical-query official PubMed HTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-29 is too narrow; exact metadata/supplemental ordinal ranges and manual/final-check outcomes are in daily-2026-12-30. Important primary/date/correction holds persist. Prior valid successfulThrough preserved.",
+      "lastError": "December31 partial: exact recovery ENTRY DATE2026-09-27\u20132026-12-31 E-utilities and identical-query PubMedHTML opens failed search_service_web_run Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-30 too narrow; supplemental100-title ordinal ranges, actual manual/final checks and important holds in daily-2026-12-31. Prior valid successfulThrough preserved.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-30T10:06:40Z",
+      "lastAttemptAt": "2026-12-31T10:13:09Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -2453,9 +2534,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-30T14:07:46.020841+00:00",
-    "commit": "f6c5ec6e25d57119c85e557d387e6a612eceedc6",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/52766262845",
+    "at": "2026-12-31T14:22:10.732152+00:00",
+    "commit": "54175acb3dc9209dde3b35ac363ddf3d5d2ac351",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/52980690675",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
