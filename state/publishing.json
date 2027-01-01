@@ -2145,7 +2145,7 @@
     {
       "doi": "10.1016/j.chest.2026.11.048",
       "pmid": "43228259",
-      "reason": "NEW important CHEST Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy. Actual primary in-press archive verifies exact title, Douketis/Connors and full17-author list, listed onlineDecember22,2026. DOI/PMID from exact-query public cache, not primary clinical evidence. PubMed/DOI and legal archive-linked fulltext/PDF opens failed search-service Internal Error/URL not accessible; distinct exactPMID/DOI official searches returned empty. Next: retrieve legal complete primary/abstract, reconcile identifiers/earliesthistory, VKA/DOAC bleeding and urgent-procedure reversal agents/doses/routes/timing/thresholds, restart criteria, exceptions/thrombotic harms, recommendation-specific certainty and currentness/corrections. Do not adopt secondary recommendation counts or dosing. Important issue hold.\n\nPost-milestoneDecember24: distinct legalScienceDirect originalPIIroute also failed search-service Internal Error/URL not accessible. Full primary recommendation appraisal remains held.\n\nDecember 26, 2026: The indexed legal original/rss page now exposes the abstract, visible byline and December 22 publication history: https://journal.chestnet.org/article/S0012-3692(26)07217-X/fulltext?rss=yes . It reports eight PICO questions and seven recommendations, none strong, using GRADE. Four highlighted conditional directions concern PCC over FFP for VKA major bleeding; FFP or PCC over no reversal for urgent VKA surgery; DOAC reversal when further bleeding can be limited; and resuming anticoagulation after major bleeding. Complete recommendation-specific agents, doses, timing, thresholds, exceptions, thrombotic harms and certainty remain unreviewed. Initial direct retrieval and linked ScienceDirect failed search-service Internal Error/URL not accessible; indexed primary retrieval worked. Exact-DOI correction/retraction search found the original, no verified notice, not proof of absence. Keep the important full-appraisal and issue hold; no dose or restart interval inferred.\n\nDecember27: Indexed legal original abstract/byline/history re-retrieved; directoriginal and distinctScienceDirect opens failed search-service Internal Error/URL not accessible. No additional complete recommendation appraisal. Keep full-primary/importantissuehold; prior verified metadata retained.\n\nDecember28: Actual legal CHEST original page now opens and confirms abstract/byline/history (December22). This is not complete full-text retrieval; abstract page says PDF-only. Complete recommendation-level dose/threshold/timing/restart/exception/thrombotic-harm/strength appraisal remains required; prior important hold retained.\n\nDecember30: Direct fulltext and PDF failed search_service_web_run.open Internal Error/URL not accessible; indexed RSS original reopened and abstract/byline/December22history reverified. No complete recommendation-level appraisal; important hold and prior verified details retained.",
+      "reason": "NEW important CHEST Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy. Actual primary in-press archive verifies exact title, Douketis/Connors and full17-author list, listed onlineDecember22,2026. DOI/PMID from exact-query public cache, not primary clinical evidence. PubMed/DOI and legal archive-linked fulltext/PDF opens failed search-service Internal Error/URL not accessible; distinct exactPMID/DOI official searches returned empty. Next: retrieve legal complete primary/abstract, reconcile identifiers/earliesthistory, VKA/DOAC bleeding and urgent-procedure reversal agents/doses/routes/timing/thresholds, restart criteria, exceptions/thrombotic harms, recommendation-specific certainty and currentness/corrections. Do not adopt secondary recommendation counts or dosing. Important issue hold.\n\nPost-milestoneDecember24: distinct legalScienceDirect originalPIIroute also failed search-service Internal Error/URL not accessible. Full primary recommendation appraisal remains held.\n\nDecember 26, 2026: The indexed legal original/rss page now exposes the abstract, visible byline and December 22 publication history: https://journal.chestnet.org/article/S0012-3692(26)07217-X/fulltext?rss=yes . It reports eight PICO questions and seven recommendations, none strong, using GRADE. Four highlighted conditional directions concern PCC over FFP for VKA major bleeding; FFP or PCC over no reversal for urgent VKA surgery; DOAC reversal when further bleeding can be limited; and resuming anticoagulation after major bleeding. Complete recommendation-specific agents, doses, timing, thresholds, exceptions, thrombotic harms and certainty remain unreviewed. Initial direct retrieval and linked ScienceDirect failed search-service Internal Error/URL not accessible; indexed primary retrieval worked. Exact-DOI correction/retraction search found the original, no verified notice, not proof of absence. Keep the important full-appraisal and issue hold; no dose or restart interval inferred.\n\nDecember27: Indexed legal original abstract/byline/history re-retrieved; directoriginal and distinctScienceDirect opens failed search-service Internal Error/URL not accessible. No additional complete recommendation appraisal. Keep full-primary/importantissuehold; prior verified metadata retained.\n\nDecember28: Actual legal CHEST original page now opens and confirms abstract/byline/history (December22). This is not complete full-text retrieval; abstract page says PDF-only. Complete recommendation-level dose/threshold/timing/restart/exception/thrombotic-harm/strength appraisal remains required; prior important hold retained.\n\nDecember30: Direct fulltext and PDF failed search_service_web_run.open Internal Error/URL not accessible; indexed RSS original reopened and abstract/byline/December22history reverified. No complete recommendation-level appraisal; important hold and prior verified details retained.\n\nJanuary1: Indexed original CHEST abstract/history/DOI retrieved, published onlineDecember22,2026, DOI10.1016/j.chest.2026.11.048. EightPICO questions, seven conditional recommendations, no strong recommendations. Abstract distinguishes VKA/DOAC bleeding, urgent surgery and resumption. Direct fulltext open failed Internal Error/URL not accessible. Do not infer drug-specific doses, emergency thresholds or restart timing from abstract. Next: retrieve complete legal recommendations/evidence tables, certainty/agents/harms/contraindications and reconcile current US reversal availability/current ACEP/AHA guidance; preserve important date-eligible issue hold.",
       "status": "needs-primary-review",
       "sourceId": "chest",
       "canonicalUrl": "https://journal.chestnet.org/article/S0012-3692(26)07217-X/fulltext",
@@ -2424,7 +2424,7 @@
     {
       "doi": "10.1111/acem.70461",
       "pmid": "43252786",
-      "reason": "December31: Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec is not primary-verified except where specified below. Actual Wiley December archive verifies full byline and First Published December29,2026. Direct PubMed and Wiley DOI opens failed Internal Error/URL not accessible. Retrieve legal abstract/full methods, sample, block technique/local anesthetic dose, opioid comparator regimen, pain/timepoints/effects/CIs, rescue/harms and currentness before selection.",
+      "reason": "December31: Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec is not primary-verified except where specified below. Actual Wiley December archive verifies full byline and First Published December29,2026. Direct PubMed and Wiley DOI opens failed Internal Error/URL not accessible. Retrieve legal abstract/full methods, sample, block technique/local anesthetic dose, opioid comparator regimen, pain/timepoints/effects/CIs, rescue/harms and currentness before selection.\n\nJanuary1: Working indexed original Wiley abstract and full byline/history retrieved; December29,2026 first published. Pragmatic open-label single-center NorthIndia RCT60 adults, isolated clavicle fracture/DVPRS>=7. Studied UGHB5mL1%lidocaine+5mL0.5%ropivacaine versus IVfentanyl1mcg/kg. Abstract: >=50%30min pain reduction96%static/dynamic versus23%static/3%dynamic; rescue3.3%vs43.3%, opioid adverse effects0 observed block vs40%control; abstract lacks CIs/details and cannot establish rare-procedure safety. Direct PubMed/Wiley open failed Internal Error/URL not accessible. Indexed source available is abstract only, full-text legal availability unconfirmed; exact access-status searches returned empty. Next: legal full methods/supplements, allocation/rounding/denominators, operator training, rescue/repeat-dose comparator, adverse-event definitions/CIs and correction/currentness before selection. No paywall inferred from tool failure.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
@@ -2469,7 +2469,7 @@
     {
       "doi": "10.14309/ajg.0000000000004258",
       "pmid": "43255278",
-      "reason": "December31: ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec 30 is not primary-verified except where specified below. Actual official ACG dated directory confirms Published December30,2026 and Grover; official legal highlightsPDF retrieved. Full guideline not appraised. Retrieve LWW original/full authors/earliest history/corrections and complete ED grade definitions, alternative diagnoses/infection exclusions, steroid/biologic regimens, liver-failure/disposition/consult criteria, harms and recommendation-specific certainty; compare oncology guidance. Highlights alone insufficient; important in-window issue hold. No PDF generated/uploaded.\n\nPost-milestone December31 10:15UTC: clicked the official ACG directory's original-document link; tool search_service_web_run.click failed Internal Error/URL not accessible at https://www.doi.org/10.14309/ajg.0000000000004258%20 (the supplied link contains a trailing encoded space). Distinct exact-DOI system2_search_query succeeded and returned official ACG highlights plus secondary listings, not complete publisher manuscript. Official summary availability remains verified; full primary appraisal and important issue hold persist. No clinical recommendation inferred from secondary results.",
+      "reason": "December31: ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec 30 is not primary-verified except where specified below. Actual official ACG dated directory confirms Published December30,2026 and Grover; official legal highlightsPDF retrieved. Full guideline not appraised. Retrieve LWW original/full authors/earliest history/corrections and complete ED grade definitions, alternative diagnoses/infection exclusions, steroid/biologic regimens, liver-failure/disposition/consult criteria, harms and recommendation-specific certainty; compare oncology guidance. Highlights alone insufficient; important in-window issue hold. No PDF generated/uploaded.\n\nPost-milestone December31 10:15UTC: clicked the official ACG directory's original-document link; tool search_service_web_run.click failed Internal Error/URL not accessible at https://www.doi.org/10.14309/ajg.0000000000004258%20 (the supplied link contains a trailing encoded space). Distinct exact-DOI system2_search_query succeeded and returned official ACG highlights plus secondary listings, not complete publisher manuscript. Official summary availability remains verified; full primary appraisal and important issue hold persist. No clinical recommendation inferred from secondary results.\n\nJanuary1: Official ACG highlights indexed primary retrieved, byline/DOI retained; DOI resolver and attempted publisher abstract route failed Internal Error/URL not accessible. Full recommendation appraisal not completed. No secondary recommendations adopted. Next remains legal complete original/history/corrections, GI/hepatic/pancreatic grade/alternative-cause definitions, steroid/biologic regimens, harms/disposition/strength and oncology-guidance comparison; important hold persists.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-guidance",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43255278/",
@@ -2492,34 +2492,70 @@
       "sourceId": "pubmed-general",
       "canonicalUrl": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858419",
       "discoveredDate": "2026-12-31"
+    },
+    {
+      "doi": "10.1136/emermed-2026-216632",
+      "pmid": "43254578",
+      "reason": "New chain of survival for cardiac arrest in pregnancy. Supplemental exact-query cache ordinal556, December29electronic hint only. Exact-title search retrieved official earlierAHA executive-summary context and secondary target listing, no target primary. Retrieve legal EMJ original/history/byline/corrections; determine whether substantially new recommendations or narrative implementation of existing maternal-arrest guidance. Do not publish secondary thresholds or label as new guideline.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254578/",
+      "discoveredDate": "2027-01-01"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.058156",
+      "pmid": "43256639",
+      "reason": "Actual indexed original Stroke abstract and official latest archive verify December30,2026. INTERACT3 secondary effect-modification analysis6320 with SBP>=140/known hypertension history,4505 documented hypertension; bundled-care randomization is not isolatedBP treatment. Direct original open failed Internal Error/URL not accessible. Retrieve legal complete endpoints/interaction estimates/CIs, missingness, prespecification/multiplicity, adverse events, full byline and currentness before selection. No hypertension-history-based treatment change adopted.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43256639/",
+      "discoveredDate": "2027-01-01"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057061",
+      "pmid": "43256657",
+      "reason": "Official AHA dated journal archive verifies listed December30,2026; cache/title is public discovery metadata, not full primary clinical review. FASTEST time-window secondary analysis requires legal original/history/byline, sample/time interaction/multiplicity, functional outcome/CIs, hematoma/arterial-thrombotic harm results, parent-trial and currentguideline/correction comparison. No dose/time treatment recommendation from title.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43256657/",
+      "discoveredDate": "2027-01-01"
+    },
+    {
+      "doi": "10.1161/STROKEAHA.126.057062",
+      "pmid": "43256678",
+      "reason": "Actual indexed original Stroke abstract and official AHA archive identify December30,2026 FASTEST prespecified spot-sign subgroup/exploratory analysis; hematoma-volume signal is not established functional benefit. Direct original open failed Internal Error/URL not accessible. Retrieve legal full subgroup/sample, interaction/multiplicity, ordinalmRS/functional estimates/CIs, thrombotic harms, parentFASTEST results and corrections/currentICH recommendations before selection. No rFVIIa recommendation inferred.\n\nPost-milestone January1: Additional actual indexed PRIMARY Stroke abstract retrieved, DOI10.1161/STROKEAHA.126.057062, originalDecember30. Spot-sign subgroup148 of511CTA participants(626 parenttrial); studied IVrFVIIa80mcg/kg within2h. Primary180day trichotomizedmRS estimate acOR1.86(95%CI0.94\u20133.68), not conclusive; secondary90dayacOR2.7(1.3\u20135.5). Seriousischemic events2.8%vs2.6%, RR1.1(0.16\u20137.5), very imprecise. Abstract reviewed only; no established safety equivalence or practice-changing treatment conclusion. Parent-Lancet targeted search did not retrieve its original this run. Next: legal complete subgroup/parent/supplement, interaction/prespecification/multiplicity, byline/eligibility and correction/current-guideline appraisal before publication. Keep held.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-specialty",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43256678/",
+      "discoveredDate": "2027-01-01"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "December31 partial: exact recovery ENTRY DATE2026-09-27\u20132026-12-31 E-utilities and identical-query PubMedHTML opens failed search_service_web_run Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-30 too narrow; supplemental100-title ordinal ranges, actual manual/final checks and important holds in daily-2026-12-31. Prior valid successfulThrough preserved.",
+      "lastError": "January1 partial: recovery ENTRY DATE2026-09-27\u20132027-01-01 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query cache2026-10-17\u20132026-12-31 too narrow; supplemental100-title ordinal page/source only, exact ranges and manual/final checks in daily-2027-01-01. Important primary-review holds persist; prior successfulThrough preserved.",
       "resultCount": 280,
-      "lastAttemptAt": "2026-12-31T10:13:09Z",
+      "lastAttemptAt": "2027-01-01T10:08:41Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "December31 partial: exact recovery ENTRY DATE2026-09-27\u20132026-12-31 E-utilities and identical-query PubMedHTML opens failed search_service_web_run Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-30 too narrow; supplemental100-title ordinal ranges, actual manual/final checks and important holds in daily-2026-12-31. Prior valid successfulThrough preserved.",
+      "lastError": "January1 partial: recovery ENTRY DATE2026-09-27\u20132027-01-01 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query cache2026-10-17\u20132026-12-31 too narrow; supplemental100-title ordinal page/source only, exact ranges and manual/final checks in daily-2027-01-01. Important primary-review holds persist; prior successfulThrough preserved.",
       "resultCount": 159,
-      "lastAttemptAt": "2026-12-31T10:13:09Z",
+      "lastAttemptAt": "2027-01-01T10:08:41Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "December31 partial: exact recovery ENTRY DATE2026-09-27\u20132026-12-31 E-utilities and identical-query PubMedHTML opens failed search_service_web_run Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-30 too narrow; supplemental100-title ordinal ranges, actual manual/final checks and important holds in daily-2026-12-31. Prior valid successfulThrough preserved.",
+      "lastError": "January1 partial: recovery ENTRY DATE2026-09-27\u20132027-01-01 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query cache2026-10-17\u20132026-12-31 too narrow; supplemental100-title ordinal page/source only, exact ranges and manual/final checks in daily-2027-01-01. Important primary-review holds persist; prior successfulThrough preserved.",
       "resultCount": 158,
-      "lastAttemptAt": "2026-12-31T10:13:09Z",
+      "lastAttemptAt": "2027-01-01T10:08:41Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "December31 partial: exact recovery ENTRY DATE2026-09-27\u20132026-12-31 E-utilities and identical-query PubMedHTML opens failed search_service_web_run Internal Error/URL not accessible. Fresh cache2026-10-17\u20132026-12-30 too narrow; supplemental100-title ordinal ranges, actual manual/final checks and important holds in daily-2026-12-31. Prior valid successfulThrough preserved.",
+      "lastError": "January1 partial: recovery ENTRY DATE2026-09-27\u20132027-01-01 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query cache2026-10-17\u20132026-12-31 too narrow; supplemental100-title ordinal page/source only, exact ranges and manual/final checks in daily-2027-01-01. Important primary-review holds persist; prior successfulThrough preserved.",
       "resultCount": 250,
-      "lastAttemptAt": "2026-12-31T10:13:09Z",
+      "lastAttemptAt": "2027-01-01T10:08:41Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -2534,9 +2570,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2026-12-31T14:22:10.732152+00:00",
-    "commit": "54175acb3dc9209dde3b35ac363ddf3d5d2ac351",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/52980690675",
+    "at": "2027-01-01T19:46:09.166932+00:00",
+    "commit": "848f02921a34c4fa58e5b9e0bbea4ae4de9bde17",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/53189913338",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
