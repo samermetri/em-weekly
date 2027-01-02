@@ -1,0 +1,63 @@
+{
+  "id": "diltiazem-metoprolol-hfref-meta-analysis-2026",
+  "doi": "10.1016/j.jemermed.2026.10.019",
+  "pmid": null,
+  "title": "Intravenous Diltiazem vs. Metoprolol for Rate Control in Atrial Fibrillation With Heart Failure With Reduced Ejection Fraction: A Systematic Review and Meta-Analysis",
+  "pinned": false,
+  "sample": false,
+  "source": "The Journal of Emergency Medicine",
+  "status": "published",
+  "topics": [
+    "cardiology"
+  ],
+  "authors": [
+    "Asadbek Dadaboev",
+    "Malikakhon Shukurova",
+    "Sobirjon Sobitjonov",
+    "Diyora Kurambaeva",
+    "Aziza Tavakkalova",
+    "Ulugbek Jumaev",
+    "Fozilakhon Omonova",
+    "Donokhon Abdullaeva",
+    "Bakhtiyor Mamasodikov",
+    "Sevara Rokhatalieva",
+    "Zukhrakhon Obidova",
+    "Esteban Arevalo"
+  ],
+  "ranking": {
+    "design": 2,
+    "novelty": 2,
+    "edImpact": 4,
+    "guidelineRelevance": 3
+  },
+  "section": "Worth Knowing",
+  "summary": "Six retrospective studies compared IV diltiazem with IV metoprolol for AF/flutter with RVR in HFrEF. Early rate control was 49.3% versus 40.1% (RR 1.15, 95% CI 0.87–1.53), while worsening HF was more frequent with diltiazem (30.7% versus 15.8%; RR 1.98, 95% CI 1.16–3.38). These associations do not establish causation or equivalent rate-control efficacy.",
+  "backfill": false,
+  "excluded": false,
+  "findings": [
+    "Six retrospective observational studies; not randomized evidence.",
+    "Hypotension RR 0.71 (95% CI 0.29–1.72); substantial uncertainty. Bradycardia was rare and inconsistently reported."
+  ],
+  "studyType": "Meta-analysis",
+  "comparator": "IV metoprolol.",
+  "population": "Adults with AF/flutter, RVR and HFrEF in acute-care settings.",
+  "sampleSize": null,
+  "shortTitle": "AF with HFrEF: observational worsening-HF signal with IV diltiazem",
+  "aiGenerated": true,
+  "corrections": [],
+  "humanReview": "Not yet human-reviewed",
+  "limitations": "All studies were retrospective, with heterogeneous HF definitions and limited confounding adjustment. Abstract reviewed; total patient count, dosing, complete methods and supplements were unavailable.",
+  "retrievedAt": "2027-01-02",
+  "canonicalUrl": "https://doi.org/10.1016/j.jemermed.2026.10.019",
+  "intervention": "IV diltiazem; regimens not available in the retrieved abstract.",
+  "whyItMatters": "This reinforces caution with IV diltiazem in reduced LV systolic function; it does not justify relaxing existing US guideline restrictions.",
+  "evidenceNotes": "Publisher abstract/byline and journal history verified October 31, 2026 first-online publication; January 2027 is the print issue. ScienceDirect explicitly offers organizational access/purchase. Cached PMID 43262844 remains unconfirmed and is omitted. Exact-DOI correction and subsequent-trial searches found no verified applicable notice; absence is not proven. US AF guidance prohibits IV nondihydropyridine calcium-channel blockers in known moderate/severe LV systolic dysfunction, including without decompensation (https://www.ahajournals.org/doi/10.1161/HCQ.0000000000000149). Full appraisal queued.",
+  "discoveredDate": "2027-01-02",
+  "fullTextStatus": "Abstract available; full text paywalled",
+  "officialPdfUrl": null,
+  "firstOnlineDate": "2026-10-31",
+  "primaryEndpoint": "Early rate-control success at the earliest analyzable assessment at or after 30 minutes.",
+  "reviewedMaterial": "abstract",
+  "guidelineStrength": null,
+  "sitePublishedDate": "2027-01-02"
+}

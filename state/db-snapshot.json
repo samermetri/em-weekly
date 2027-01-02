@@ -1,5 +1,5 @@
 {
-  "snapshotHash": "f61d68c1f2e7cbec87be0610bde330fa69fb9e2585a9222882ef880b7bf98c47",
+  "snapshotHash": "6c432935c76f16a09dd280d2cadeee38dbcfa1798a87bab33f092c3625ec467c",
   "documentRevisions": {
     "article:aap-child-adolescent-immunization-2026": 1,
     "article:aap-medical-neglect-clinical-report-2026": 1,
@@ -36,6 +36,7 @@
     "article:ct-sidecare-contrast-reaction-rct-2026": 1,
     "article:danger-shock-renal-outcomes-2024": 3,
     "article:device": 1,
+    "article:diltiazem-metoprolol-hfref-meta-analysis-2026": 1,
     "article:distal-thrombectomy-2025": 1,
     "article:ed-boarding-inpatient-outcomes-2026": 1,
     "article:ehr-troponin-pathway-los-2026": 1,
@@ -183,6 +184,7 @@
     "audit:daily-2026-12-30": 2,
     "audit:daily-2026-12-31": 2,
     "audit:daily-2027-01-01": 2,
+    "audit:daily-2027-01-02": 2,
     "audit:weekly-2026-11-02": 7,
     "audit:weekly-2026-11-09": 6,
     "issue:2024-06-17": 1,
@@ -192,7 +194,7 @@
     "probe:scheduled-2026-10-26": 1,
     "probe:weekly-connection-2026-10-26": 2,
     "state:backfill": 196,
-    "state:publishing": 93
+    "state:publishing": 95
   },
-  "revisionFingerprint": "b946f9e1b117721616d5933cd7ce0403"
+  "revisionFingerprint": "0ccf6b7a4588afbadb856b5aa931a9fb"
 }

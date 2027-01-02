@@ -1,0 +1,199 @@
+{
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=1000&term=(%22Ann%20Emerg%20Med%22%5BJournal%5D%20OR%20%22Acad%20Emerg%20Med%22%5BJournal%5D%20OR%20%22J%20Emerg%20Med%22%5BJournal%5D%20OR%20%22Am%20J%20Emerg%20Med%22%5BJournal%5D%20OR%20%22Emerg%20Med%20J%22%5BJournal%5D%20OR%20%22J%20Am%20Coll%20Emerg%20Physicians%20Open%22%5BJournal%5D%20OR%20%22West%20J%20Emerg%20Med%22%5BJournal%5D%20OR%20%22Resuscitation%22%5BJournal%5D%20OR%20%22Prehosp%20Emerg%20Care%22%5BJournal%5D)%20AND%20(%222026%2F09%2F27%22%5Bedat%5D%20%3A%20%222027%2F01%2F02%22%5Bedat%5D)",
+      "notes": "Recovery ENTRY DATE [edat] 2026-09-27–2027-01-02 retains earlier uncompleted start. Exact configured query with escaped quotes normalized. Actual search_service_web_run.open E-utilities failed Internal Error/URL not accessible; distinct identical-query official PubMed HTML fallback also failed: https://pubmed.ncbi.nlm.nih.gov/?term=(%22Ann%20Emerg%20Med%22%5BJournal%5D%20OR%20%22Acad%20Emerg%20Med%22%5BJournal%5D%20OR%20%22J%20Emerg%20Med%22%5BJournal%5D%20OR%20%22Am%20J%20Emerg%20Med%22%5BJournal%5D%20OR%20%22Emerg%20Med%20J%22%5BJournal%5D%20OR%20%22J%20Am%20Coll%20Emerg%20Physicians%20Open%22%5BJournal%5D%20OR%20%22West%20J%20Emerg%20Med%22%5BJournal%5D%20OR%20%22Resuscitation%22%5BJournal%5D%20OR%20%22Prehosp%20Emerg%20Care%22%5BJournal%5D)%20AND%20(%222026%2F09%2F27%22%5Bedat%5D%20%3A%20%222027%2F01%2F02%22%5Bedat%5D)&size=200&format=summary&sort=date . No result count or enumeration page retrieved; not a successful empty search. Preferred current_discovery version1, method PubMed entry-date discovery; primary first-online verification required, exact normalized query match, start2026-10-17,end2027-01-01,retrievedAt2027-01-01T16:36:20.623125+00:00; count/candidate_count/uniquePMIDs 567/567/567. Fresh <36h, but too narrow at both recovery endpoints; not accepted as complete recovery. Supplemental title/identifier screening ONLY ordinals468–567, one100-candidate page; earlier ordinals not screened this run. Metadata is not primary clinical evidence. Prior successfulThrough preserved; important appraisals remain unresolved.",
+      "status": "failed",
+      "sourceId": "pubmed-em",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=1000&term=(%22N%20Engl%20J%20Med%22%5BJournal%5D%20OR%20%22JAMA%22%5BJournal%5D%20OR%20%22BMJ%22%5BJournal%5D%20OR%20%22Lancet%22%5BJournal%5D%20OR%20%22JAMA%20Intern%20Med%22%5BJournal%5D%20OR%20%22JAMA%20Netw%20Open%22%5BJournal%5D%20OR%20%22Nat%20Med%22%5BJournal%5D)%20AND%20(emergency%20OR%20acute%20OR%20resuscitation%20OR%20shock%20OR%20stroke%20OR%20bleeding%20OR%20poisoning%20OR%20sepsis%20OR%20trauma%20OR%20cardiac%20arrest)%20AND%20(%222026%2F09%2F27%22%5Bedat%5D%20%3A%20%222027%2F01%2F02%22%5Bedat%5D)",
+      "notes": "Recovery ENTRY DATE [edat] 2026-09-27–2027-01-02 retains earlier uncompleted start. Exact configured query with escaped quotes normalized. Actual search_service_web_run.open E-utilities failed Internal Error/URL not accessible; distinct identical-query official PubMed HTML fallback also failed: https://pubmed.ncbi.nlm.nih.gov/?term=(%22N%20Engl%20J%20Med%22%5BJournal%5D%20OR%20%22JAMA%22%5BJournal%5D%20OR%20%22BMJ%22%5BJournal%5D%20OR%20%22Lancet%22%5BJournal%5D%20OR%20%22JAMA%20Intern%20Med%22%5BJournal%5D%20OR%20%22JAMA%20Netw%20Open%22%5BJournal%5D%20OR%20%22Nat%20Med%22%5BJournal%5D)%20AND%20(emergency%20OR%20acute%20OR%20resuscitation%20OR%20shock%20OR%20stroke%20OR%20bleeding%20OR%20poisoning%20OR%20sepsis%20OR%20trauma%20OR%20cardiac%20arrest)%20AND%20(%222026%2F09%2F27%22%5Bedat%5D%20%3A%20%222027%2F01%2F02%22%5Bedat%5D)&size=200&format=summary&sort=date . No result count or enumeration page retrieved; not a successful empty search. Preferred current_discovery version1, method PubMed entry-date discovery; primary first-online verification required, exact normalized query match, start2026-10-17,end2027-01-01,retrievedAt2027-01-01T16:36:21.110590+00:00; count/candidate_count/uniquePMIDs 321/321/321. Fresh <36h, but too narrow at both recovery endpoints; not accepted as complete recovery. Supplemental title/identifier screening ONLY ordinals222–321, one100-candidate page; earlier ordinals not screened this run. Metadata is not primary clinical evidence. Prior successfulThrough preserved; important appraisals remain unresolved.",
+      "status": "failed",
+      "sourceId": "pubmed-general",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=1000&term=(%22Circulation%22%5BJournal%5D%20OR%20%22Stroke%22%5BJournal%5D%20OR%20%22Chest%22%5BJournal%5D%20OR%20%22Crit%20Care%20Med%22%5BJournal%5D%20OR%20%22Intensive%20Care%20Med%22%5BJournal%5D%20OR%20%22Clin%20Infect%20Dis%22%5BJournal%5D%20OR%20%22Blood%22%5BJournal%5D%20OR%20%22Pediatrics%22%5BJournal%5D%20OR%20%22Obstet%20Gynecol%22%5BJournal%5D%20OR%20%22J%20Trauma%20Acute%20Care%20Surg%22%5BJournal%5D%20OR%20%22Clin%20Toxicol%20(Phila)%22%5BJournal%5D%20OR%20%22Kidney%20Int%22%5BJournal%5D%20OR%20%22Am%20J%20Psychiatry%22%5BJournal%5D)%20AND%20(emergency%20OR%20acute%20OR%20resuscitation%20OR%20shock%20OR%20stroke%20OR%20bleeding%20OR%20poisoning%20OR%20sepsis%20OR%20trauma%20OR%20cardiac%20arrest)%20AND%20(%222026%2F09%2F27%22%5Bedat%5D%20%3A%20%222027%2F01%2F02%22%5Bedat%5D)",
+      "notes": "Recovery ENTRY DATE [edat] 2026-09-27–2027-01-02 retains earlier uncompleted start. Exact configured query with escaped quotes normalized. Actual search_service_web_run.open E-utilities failed Internal Error/URL not accessible; distinct identical-query official PubMed HTML fallback also failed: https://pubmed.ncbi.nlm.nih.gov/?term=(%22Circulation%22%5BJournal%5D%20OR%20%22Stroke%22%5BJournal%5D%20OR%20%22Chest%22%5BJournal%5D%20OR%20%22Crit%20Care%20Med%22%5BJournal%5D%20OR%20%22Intensive%20Care%20Med%22%5BJournal%5D%20OR%20%22Clin%20Infect%20Dis%22%5BJournal%5D%20OR%20%22Blood%22%5BJournal%5D%20OR%20%22Pediatrics%22%5BJournal%5D%20OR%20%22Obstet%20Gynecol%22%5BJournal%5D%20OR%20%22J%20Trauma%20Acute%20Care%20Surg%22%5BJournal%5D%20OR%20%22Clin%20Toxicol%20(Phila)%22%5BJournal%5D%20OR%20%22Kidney%20Int%22%5BJournal%5D%20OR%20%22Am%20J%20Psychiatry%22%5BJournal%5D)%20AND%20(emergency%20OR%20acute%20OR%20resuscitation%20OR%20shock%20OR%20stroke%20OR%20bleeding%20OR%20poisoning%20OR%20sepsis%20OR%20trauma%20OR%20cardiac%20arrest)%20AND%20(%222026%2F09%2F27%22%5Bedat%5D%20%3A%20%222027%2F01%2F02%22%5Bedat%5D)&size=200&format=summary&sort=date . No result count or enumeration page retrieved; not a successful empty search. Preferred current_discovery version1, method PubMed entry-date discovery; primary first-online verification required, exact normalized query match, start2026-10-17,end2027-01-01,retrievedAt2027-01-01T16:36:21.682901+00:00; count/candidate_count/uniquePMIDs 504/504/504. Fresh <36h, but too narrow at both recovery endpoints; not accepted as complete recovery. Supplemental title/identifier screening ONLY ordinals405–504, one100-candidate page; earlier ordinals not screened this run. Metadata is not primary clinical evidence. Prior successfulThrough preserved; important appraisals remain unresolved.",
+      "status": "failed",
+      "sourceId": "pubmed-specialty",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=1000&term=(emergency%20OR%20acute%20OR%20resuscitation%20OR%20shock%20OR%20stroke%20OR%20bleeding%20OR%20poisoning%20OR%20sepsis%20OR%20trauma%20OR%20cardiac%20arrest)%20AND%20(guideline%5BPublication%20Type%5D%20OR%20practice%20guideline%5BPublication%20Type%5D%20OR%20consensus%5BTitle%5D%20OR%20scientific%20statement%5BTitle%5D%20OR%20clinical%20policy%5BTitle%5D%20OR%20position%20statement%5BTitle%5D)%20AND%20(%222026%2F09%2F27%22%5Bedat%5D%20%3A%20%222027%2F01%2F02%22%5Bedat%5D)",
+      "notes": "Recovery ENTRY DATE [edat] 2026-09-27–2027-01-02 retains earlier uncompleted start. Exact configured query with escaped quotes normalized. Actual search_service_web_run.open E-utilities failed Internal Error/URL not accessible; distinct identical-query official PubMed HTML fallback also failed: https://pubmed.ncbi.nlm.nih.gov/?term=(emergency%20OR%20acute%20OR%20resuscitation%20OR%20shock%20OR%20stroke%20OR%20bleeding%20OR%20poisoning%20OR%20sepsis%20OR%20trauma%20OR%20cardiac%20arrest)%20AND%20(guideline%5BPublication%20Type%5D%20OR%20practice%20guideline%5BPublication%20Type%5D%20OR%20consensus%5BTitle%5D%20OR%20scientific%20statement%5BTitle%5D%20OR%20clinical%20policy%5BTitle%5D%20OR%20position%20statement%5BTitle%5D)%20AND%20(%222026%2F09%2F27%22%5Bedat%5D%20%3A%20%222027%2F01%2F02%22%5Bedat%5D)&size=200&format=summary&sort=date . No result count or enumeration page retrieved; not a successful empty search. Preferred current_discovery version1, method PubMed entry-date discovery; primary first-online verification required, exact normalized query match, start2026-10-17,end2027-01-01,retrievedAt2027-01-01T16:36:22.110870+00:00; count/candidate_count/uniquePMIDs 356/356/356. Fresh <36h, but too narrow at both recovery endpoints; not accepted as complete recovery. Supplemental title/identifier screening ONLY ordinals257–356, one100-candidate page; earlier ordinals not screened this run. Metadata is not primary clinical evidence. Prior successfulThrough preserved; important appraisals remain unresolved.",
+      "status": "failed",
+      "sourceId": "pubmed-guidance",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://journalfeed.org/",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:journalfeed.org guideline statement emergency after:2026-09-26 before:2027-01-03 . JournalFeed homepage plus dated indexed discovery search inspected. Discovery only; no secondary clinical summary adopted. Visible/indexed subset, not historical enumeration. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "journalfeed",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.acep.org/patient-care/clinical-policies",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.acep.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Clinical-policy directory retrieved including DOACs, intubation and early pregnancy; separate dated official-domain and independent policy searches inspected. Adult-psychiatric comment page is explicitly DRAFT, not final guidance. Outstanding final-policy appraisals remain queued. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "acep",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://professional.heart.org/en/guidelines-statements",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:professional.heart.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Recent Guidelines/Statements directory inspected: December 2026 ICH and primary prevention, September perioperative guidance. Separate dated domain and stroke/resuscitation searches retrieved earlier CPR/ischemic-stroke material and current ICH emergency-physician resource. Existing ICH record preserved; no publication date inferred from indexing. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "aha-asa",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.acc.org/guidelines",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.acc.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Guideline directory Recent Documents inspected: pharmacologic MI statement and primary prevention. Separate dated official-domain search performed. Detailed MI/SCAI primary appraisals remain queued; directory is discovery, not completed guideline appraisal. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "acc",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://publications.aap.org/pediatrics/pages/clinical-practice-guidelines",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:publications.aap.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Configured directory open failed search_service_web_run.open Internal Error/URL not accessible. Working dated indexed official-domain alternative retrieved original pediatric-readiness policy/technical report and office-emergency policy. Older publications not relabeled; important pediatric candidate appraisals incomplete. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "aap",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.facs.org/quality-programs/trauma/quality/best-practices-guidelines/",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.facs.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Directory initially retrieved; subsequent find failed Internal Error. Working dated official-domain search retrieved new transfusion guidance release and December15 endovascular hemorrhage-control statement. Original transfusion PDF open failed Internal Error/URL not accessible. Full guideline appraisal remains held; indexed excerpts alone are insufficient. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "acs",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.ena.org/practice-resources",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.ena.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Practice directory/find inspected visible first20 of157 resources, including sedation consensus Parts1/2 and pediatric heat resources. Separate dated domain search retrieved de-escalation public-comment document; draft not final guidance. Bounded visible/indexed check, not all resource enumeration. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "ena",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.saem.org/publications/grace",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.saem.org guideline statement emergency after:2026-09-26 before:2027-01-03 . GRACE directory/find inspected GRACE1–4 and GRACE5 syncope explicitly UPCOMING. Dated official search performed; no final release inferred from an upcoming listing. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "saem",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.aaem.org/statements/",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.aaem.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Statement archive retrieved but find for staffing had no match. Working dated official-domain alternative retrieved safe-staffing, buprenorphine and older urticaria/sedation statements. No newly verified high-consequence clinical recommendation selected; not proof of absence. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "aaem",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.hematology.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Official guideline topics directory redirects to /resources/clinical-practice-guidelines and was inspected. Dated domain search and independent ASH/Blood bleeding/anticoagulation query returned older anticoagulation and current topic material; no new emergency regimen verified. Pregnancy-DVT and CHEST appraisals remain held. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "ash",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.chestnet.org/guidelines-and-topic-collections/guidelines",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.chestnet.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Guideline directory and separate dated official-domain query inspected, including critical-care transfusion/chest-infection resources. Independent dated CHEST journal query and indexed primary December22 anticoagulant-bleeding abstract/history retrieved, DOI10.1016/j.chest.2026.11.048. Direct original open failed. Seven conditional recommendations, none strong; complete recommendation-level appraisal remains held. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "chest",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.sccm.org guideline statement emergency after:2026-09-26 before:2027-01-03 . All-guidelines directory/find and separate dated official-domain and sepsis queries inspected. Official SSC2026/sepsis resource pages retrieved; earlier March releases are not new in this coverage interval. Outstanding important primary reviews remain unresolved. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "sccm",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.idsociety.org/practice-guideline/all-practice-guidelines/",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.idsociety.org guideline statement emergency after:2026-09-26 before:2027-01-03 . A–Z directory retrieved; later find failed Internal Error. Working indexed alternatives and actual Highlights/Status dated archive inspected. Separate dated IDSA query retrieved immunomodulator December22 materials and older SAB/histoplasmosis/antibiotic guidance. Existing records preserved; no date inferred from current crawl. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "idsa",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.acmt.net/statements/",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.acmt.net guideline statement emergency after:2026-09-26 before:2027-01-03 . ACMT statement directory and separate dated domain/independent toxicology queries inspected: NAC2026, naloxone, occupational exposure and other prior statements. AACT dated official-domain query AND actual dated /resources/position-statements directory inspected, latest visible2025. Earlier guidance not relabeled; medetomidine/pit-viper holds persist. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "acmt",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.east.org/education-resources/practice-management-guidelines",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.east.org guideline statement emergency after:2026-09-26 before:2027-01-03 . EAST practice-management directory/find plus dated official search and independent trauma query inspected. Pelvic-fracture update is development/statement-of-need material; older final TXA guidance retained as older. ACS/AAST repository and transfusion discoveries do not replace complete clinical appraisal. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "east-trauma",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://eso-stroke.org/guidelines/eso-guideline-directory/",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:eso-stroke.org guideline statement emergency after:2026-09-26 before:2027-01-03 . ESO directory inspected aneurysmalSAH and BP-update listings. Separate dated official-domain search actually retrieved the directory and indexed guideline context. Year labels/index times do not establish first-online dates; existing primary-review holds retained. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "eso-stroke",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.acog.org/clinical",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.acog.org guideline statement emergency after:2026-09-26 before:2027-01-03 . Configured ACOG /clinical failed search_service_web_run.open Internal Error/URL not accessible. Distinct dated official-domain searches yielded no adequate current clinical directory; incomplete. SMFM publications page initially retrieved but find failed; indexed official maternal-sepsis guidance is2023/reaffirmed2025. RCOG transfusion patient information is older. Obstetric review remains incomplete. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "failed",
+      "sourceId": "acog",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    },
+    {
+      "url": "https://www.erc.edu/science-research/guidelines/",
+      "notes": "Exact coverage2026-09-27–2027-01-02. Actual tools search_service_web_run.open/find and system2_search_query. Dated query: site:www.erc.edu guideline statement emergency after:2026-09-26 before:2027-01-03 . Configured ERC directory redirects to Guidelines2025; actual directory and dated official-domain search inspected guidelines/download-centre/chain-of-survival material. No newly dated clinical release verified; bounded search does not prove absence. Search dates bound requested scope; returned older/indexed items were assessed by actual publication history, not assumed in-window. This is a bounded search, not exhaustive historical certification.",
+      "status": "success",
+      "sourceId": "erc",
+      "checkedAt": "2027-01-02T10:03:26Z"
+    }
+  ],
+  "coverageEnd": "2027-01-02",
+  "coverageStart": "2026-09-27",
+  "finalCrossCheck": [
+    "Check1 (major-em-rcts); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"\"Annals of Emergency Medicine\" OR \"Academic Emergency Medicine\" OR \"Emergency Medicine Journal\" randomized trial emergency after:2026-09-26 before:2027-01-03\". PARTIAL. Independent major-EM RCT query returned many older trials and current AEM archive; queued December29 clavicle-block RCT primary Wiley abstract/byline re-retrieved. Direct DOI/full-page opens failed; full methods/availability/rare-harm appraisal remains incomplete. Supplemental cache screened468–567. PubMed recovery enumeration failed.",
+    "Check2 (general-trials); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"(site:nejm.org OR site:jamanetwork.com OR site:thelancet.com OR site:bmj.com) emergency acute randomized trial after:2026-09-26 before:2027-01-03\". PARTIAL. Independent ED-relevant NEJM/JAMA/Lancet/BMJ search returned predominantly older originals; supplemental dated December2026 query inspected current JAMA/JAMAIM archives and existing CT-SIDECARE/cooling trials. General cache screened222–321. No print/index date used as a new first-online date; complete membership unresolved.",
+    "Check3 (acep-policies); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"site:acep.org/patient-care/clinical-policies clinical policy after:2026-09-26 before:2027-01-03\". BOUNDED SEARCH COMPLETE. Independent clinical-policy query plus actual ACEP directory inspected. Adult-psychiatric public comment explicitly draft, not a final clinical policy. Outstanding final-policy appraisals preserved; no universal negative claim.",
+    "Check4 (aha-asa); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"site:professional.heart.org stroke resuscitation guideline statement after:2026-09-26 before:2027-01-03\". PARTIAL. Independent AHA/ASA stroke/resuscitation query and recent directory inspected. DecemberICH already stored; earlier ischemic-stroke/CPR guidance not redated. FASTEST/INTERACT3 and important guidance primary holds persist.",
+    "Check5 (sccm-sepsis); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"site:sccm.org sepsis guideline after:2026-09-26 before:2027-01-03\". BOUNDED SEARCH COMPLETE. Independent SCCM/sepsis query and actual all-guidelines directory plus official SSC resources inspected; earlier2026 releases not relabeled. Pending important clinical appraisals remain separate.",
+    "Check6 (idsa); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"site:idsociety.org/practice-guideline guideline after:2026-09-26 before:2027-01-03\". BOUNDED SEARCH COMPLETE. Independent IDSA query, A–Z directory and dated Highlights/Status archive inspected; existing December immunomodulator guidance retained. Older guidance and ongoing/planned updates are distinct.",
+    "Check7 (chest); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"site:journal.chestnet.org bleeding urgent surgery guideline after:2026-09-26 before:2027-01-03\". PARTIAL. Independent dated CHEST query retrieved original December22 anticoagulant-bleeding abstract/history. Seven recommendations, no strong recommendations; full agent/threshold/timing/restart/exception/harms appraisal remains held after direct-original access failure.",
+    "Check8 (bleeding-hematology); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"(site:hematology.org OR site:ashpublications.org) bleeding anticoagulation guideline trial after:2026-09-26 before:2027-01-03\". PARTIAL. Independent ASH/Blood bleeding/anticoagulation query and official topics directory inspected. Older2018 anticoagulation primary results not relabeled. LEFt pregnancyDVT/CHEST important appraisal holds persist; full recovery discovery incomplete.",
+    "Check9 (toxicology); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"(site:acmt.net OR site:clintox.org) guideline position statement after:2026-09-26 before:2027-01-03\". PARTIAL. Independent ACMT/AACT query plus separate dated AACT query and actual official directories inspected. Earlier statements not redated; medetomidine, pit-viper/correction and other primary holds remain.",
+    "Check10 (trauma); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"(site:facs.org OR site:east.org OR site:aast.org) trauma hemorrhage guideline after:2026-09-26 before:2027-01-03\". PARTIAL. Independent ACS/EAST/AAST trauma query plus directories inspected. New transfusion/rapid hemorrhage-control primary official material identified; original transfusion PDF failed retrieval. Development pages are not final guidelines; important protocol appraisals remain held.",
+    "Check11 (pediatric-emergencies); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"site:publications.aap.org pediatric emergency guideline trial after:2026-09-26 before:2027-01-03\". PARTIAL. Independent AAP pediatric-emergency query retrieved original readiness/earlier sepsis-trial material. Directory unavailable but working dated indexed official alternative used. New pediatric OHCA airway cohort metadata queued; no clinical outcome inferred. Near-hanging/cranialPOCUS holds persist. Post-milestone actual indexed original pediatricOHCA airway abstract/history/byline retrieved;913patients,280matchedpairs, survivalRR1.13(0.79–1.63), not conclusive. Full methods/attempts/safety/currentness review queued, not a new airway recommendation.",
+    "Check12 (obstetric-emergencies); exact coverage2026-09-27–2027-01-02; actual tool search_service_web_run.system2_search_query; query \"(site:acog.org OR site:smfm.org OR site:rcog.org.uk) emergency hemorrhage sepsis guideline after:2026-09-26 before:2027-01-03\". INCOMPLETE. Independent dated ACOG/SMFM/RCOG query and additional ACOG query performed. ACOG directory unavailable; alternatives insufficient. SMFM original maternal-sepsis resource is2023/reaffirmed2025; RCOG patient transfusion information is older. Maternal emergencies/pregnancy-chain primary holds persist."
+  ],
+  "excludedCandidates": [
+    {
+      "reason": "CHEST anticoagulant bleeding, ACS transfusion, pit-viper, ACG ICI toxicity, SCAI shock, pediatric protocols and other important candidates remain held with primary-review actions. No issue writes or complete-coverage certification.",
+      "identifier": "Unverified important guidance"
+    },
+    {
+      "reason": "Supplemental400-title screen omitted isolated cases, letters/opinion, basic science, chronic specialty and low-impact AI/administrative/simulation work without verified consequential ED outcomes. This is title triage, not completed full-paper appraisal; no filler or Watch List.",
+      "identifier": "Low-priority discovery titles"
+    },
+    {
+      "reason": "Indexed original Wiley abstract/byline/December29history reverified. Direct primary/fulltext retrieval failed; availability status not proven. Exact-DOI correction search retrieved original, no verified applicable notice; broader subsequent-trial search found older/different blocks. Keep pending full methods, confidence intervals/denominators, operator training/rescue regimen and harms; no inferred paywall or rare-event safety.",
+      "identifier": "Clavicle-block RCT, DOI10.1111/acem.70461"
+    },
+    {
+      "reason": "Selected limited abstract-reviewed original after actual ScienceDirect abstract/byline/access page and indexed publisher October31history verification. Six retrospective studies, not RCTs; worsening-HF association and uncertain rate-control/hypotension effects. Total patient count/dose/supplements unavailable, stated explicitly. ExactDOI correction and subsequenttrial searches found no verified applicable notice, not proof of absence. Existing US restriction checked via official AHA primary guidance; no recommendation to expand diltiazem use. CachePMID unconfirmed; omitted from article and queued.",
+      "identifier": "Diltiazem/metoprolol HFrEF meta-analysis, DOI10.1016/j.jemermed.2026.10.019"
+    },
+    {
+      "reason": "Post-milestone January2: Actual indexed legal ScienceDirect original abstract/byline/history retrieved, DOI10.1016/j.ajem.2026.12.033, first-onlineDecember24,2026. Korean retrospective pediatric medical-OHCA cohort913;358 successfulAAM,342(95.5%)i-gel;280 time-dependent risk-set matchedpairs comparing successwithin8min with not-yet-success at same minute. Discharge survival34(12.1%)vs30(10.7%),RR1.13(95%CI0.79–1.63); neurologicalRR0.94(0.56–1.58),ROSC1.17(0.81–1.69). Important benefit/harm remains possible; successful-placement exposure is not random assignment to early airway versus BMV. Direct original open failed Internal Error/URL not accessible; indexed primary worked, no full-text review. Next: legal full methods/supplement, AAMattempts/ventilation/CPRquality, comparator crossover/matching/selection, harms/currentguideline/correction and primaryPMID verification before selection. Keep held for appraisal; no new treatment recommendation.",
+      "identifier": "Pediatric OHCA early successful airway cohort, DOI10.1016/j.ajem.2026.12.033"
+    }
+  ],
+  "finalCrossCheckCompleted": false,
+  "guidelineSearchCompleted": false
+}

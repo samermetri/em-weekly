@@ -2424,7 +2424,7 @@
     {
       "doi": "10.1111/acem.70461",
       "pmid": "43252786",
-      "reason": "December31: Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec is not primary-verified except where specified below. Actual Wiley December archive verifies full byline and First Published December29,2026. Direct PubMed and Wiley DOI opens failed Internal Error/URL not accessible. Retrieve legal abstract/full methods, sample, block technique/local anesthetic dose, opioid comparator regimen, pain/timepoints/effects/CIs, rescue/harms and currentness before selection.\n\nJanuary1: Working indexed original Wiley abstract and full byline/history retrieved; December29,2026 first published. Pragmatic open-label single-center NorthIndia RCT60 adults, isolated clavicle fracture/DVPRS>=7. Studied UGHB5mL1%lidocaine+5mL0.5%ropivacaine versus IVfentanyl1mcg/kg. Abstract: >=50%30min pain reduction96%static/dynamic versus23%static/3%dynamic; rescue3.3%vs43.3%, opioid adverse effects0 observed block vs40%control; abstract lacks CIs/details and cannot establish rare-procedure safety. Direct PubMed/Wiley open failed Internal Error/URL not accessible. Indexed source available is abstract only, full-text legal availability unconfirmed; exact access-status searches returned empty. Next: legal full methods/supplements, allocation/rounding/denominators, operator training, rescue/repeat-dose comparator, adverse-event definitions/CIs and correction/currentness before selection. No paywall inferred from tool failure.",
+      "reason": "December31: Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial. Exact-query current_discovery public title/identifier metadata; date hint 2026 Dec is not primary-verified except where specified below. Actual Wiley December archive verifies full byline and First Published December29,2026. Direct PubMed and Wiley DOI opens failed Internal Error/URL not accessible. Retrieve legal abstract/full methods, sample, block technique/local anesthetic dose, opioid comparator regimen, pain/timepoints/effects/CIs, rescue/harms and currentness before selection.\n\nJanuary1: Working indexed original Wiley abstract and full byline/history retrieved; December29,2026 first published. Pragmatic open-label single-center NorthIndia RCT60 adults, isolated clavicle fracture/DVPRS>=7. Studied UGHB5mL1%lidocaine+5mL0.5%ropivacaine versus IVfentanyl1mcg/kg. Abstract: >=50%30min pain reduction96%static/dynamic versus23%static/3%dynamic; rescue3.3%vs43.3%, opioid adverse effects0 observed block vs40%control; abstract lacks CIs/details and cannot establish rare-procedure safety. Direct PubMed/Wiley open failed Internal Error/URL not accessible. Indexed source available is abstract only, full-text legal availability unconfirmed; exact access-status searches returned empty. Next: legal full methods/supplements, allocation/rounding/denominators, operator training, rescue/repeat-dose comparator, adverse-event definitions/CIs and correction/currentness before selection. No paywall inferred from tool failure.\n\nJanuary2: Indexed Wiley abstract/byline/December29history re-retrieved; direct DOI/fullpage failed search_service_web_run.open Internal Error/URL not accessible. ExactDOI correction and broader subsequent-trial searches retrieved original/older different blocks, no verified applicable notice. No confirmed full-text availability, CIs/denominators, operator/training/rescue and rare-procedure-safety appraisal; hold retained.",
       "status": "needs-primary-review",
       "sourceId": "pubmed-em",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
@@ -2528,34 +2528,61 @@
       "sourceId": "pubmed-specialty",
       "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43256678/",
       "discoveredDate": "2027-01-01"
+    },
+    {
+      "doi": "10.1016/j.jemermed.2026.10.019",
+      "pmid": "43262844",
+      "reason": "Published limited abstract-reviewed record diltiazem-metoprolol-hfref-meta-analysis-2026. Actual ScienceDirect original abstract/full byline/paywall and indexed original publisher October31,2026 first-online verified. Six retrospective cohorts; total patient count and complete regimen/methods/supplements unavailable. Next: legal full text/supplement to verify denominators, HFrEF definitions/time-zero, overlapping cohorts/confounding/heterogeneity, worseningHF definitions and correction/currentness; primary-confirm cachePMID43262844 before adding PMID. No relaxation of US diltiazem restriction.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0736467926003100",
+      "discoveredDate": "2027-01-02"
+    },
+    {
+      "doi": "10.1016/j.jemermed.2026.10.026",
+      "pmid": "43262845",
+      "reason": "Early Diagnostic Ordering and Emergency Department Length of Stay. Supplemental exact-query current_discovery ordinal563; electronic date hint2026 Nov 6 is public discovery metadata, not verified clinical evidence. Retrieve legal original history/byline, design/population/sample, intervention/comparator, numerical outcomes/uncertainty/harms, adjustment and corrections. Determine ED consequence and selection; no publication from metadata.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43262845/",
+      "discoveredDate": "2027-01-02"
+    },
+    {
+      "doi": "10.1016/j.ajem.2026.12.033",
+      "pmid": "43263046",
+      "reason": "Post-milestone January2: Actual indexed legal ScienceDirect original abstract/byline/history retrieved, DOI10.1016/j.ajem.2026.12.033, first-onlineDecember24,2026. Korean retrospective pediatric medical-OHCA cohort913;358 successfulAAM,342(95.5%)i-gel;280 time-dependent risk-set matchedpairs comparing successwithin8min with not-yet-success at same minute. Discharge survival34(12.1%)vs30(10.7%),RR1.13(95%CI0.79\u20131.63); neurologicalRR0.94(0.56\u20131.58),ROSC1.17(0.81\u20131.69). Important benefit/harm remains possible; successful-placement exposure is not random assignment to early airway versus BMV. Direct original open failed Internal Error/URL not accessible; indexed primary worked, no full-text review. Next: legal full methods/supplement, AAMattempts/ventilation/CPRquality, comparator crossover/matching/selection, harms/currentguideline/correction and primaryPMID verification before selection. Keep held for appraisal; no new treatment recommendation.",
+      "status": "needs-primary-review",
+      "sourceId": "pubmed-em",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43263046/",
+      "discoveredDate": "2027-01-02"
     }
   ],
   "sources": {
     "pubmed-em": {
-      "lastError": "January1 partial: recovery ENTRY DATE2026-09-27\u20132027-01-01 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query cache2026-10-17\u20132026-12-31 too narrow; supplemental100-title ordinal page/source only, exact ranges and manual/final checks in daily-2027-01-01. Important primary-review holds persist; prior successfulThrough preserved.",
+      "lastError": "January2 partial: recovery ENTRY DATE2026-09-27\u20132027-01-02 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query current_discovery2026-10-17\u20132027-01-01 too narrow. Supplemental100-title ordinal page/source screened; exact ranges/timestamps and manual/twelve independent checks in daily-2027-01-02. Important primary-review holds persist; prior successfulThrough preserved.",
       "resultCount": 280,
-      "lastAttemptAt": "2027-01-01T10:08:41Z",
+      "lastAttemptAt": "2027-01-02T10:05:42Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-general": {
-      "lastError": "January1 partial: recovery ENTRY DATE2026-09-27\u20132027-01-01 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query cache2026-10-17\u20132026-12-31 too narrow; supplemental100-title ordinal page/source only, exact ranges and manual/final checks in daily-2027-01-01. Important primary-review holds persist; prior successfulThrough preserved.",
+      "lastError": "January2 partial: recovery ENTRY DATE2026-09-27\u20132027-01-02 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query current_discovery2026-10-17\u20132027-01-01 too narrow. Supplemental100-title ordinal page/source screened; exact ranges/timestamps and manual/twelve independent checks in daily-2027-01-02. Important primary-review holds persist; prior successfulThrough preserved.",
       "resultCount": 159,
-      "lastAttemptAt": "2027-01-01T10:08:41Z",
+      "lastAttemptAt": "2027-01-02T10:05:42Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-guidance": {
-      "lastError": "January1 partial: recovery ENTRY DATE2026-09-27\u20132027-01-01 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query cache2026-10-17\u20132026-12-31 too narrow; supplemental100-title ordinal page/source only, exact ranges and manual/final checks in daily-2027-01-01. Important primary-review holds persist; prior successfulThrough preserved.",
+      "lastError": "January2 partial: recovery ENTRY DATE2026-09-27\u20132027-01-02 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query current_discovery2026-10-17\u20132027-01-01 too narrow. Supplemental100-title ordinal page/source screened; exact ranges/timestamps and manual/twelve independent checks in daily-2027-01-02. Important primary-review holds persist; prior successfulThrough preserved.",
       "resultCount": 158,
-      "lastAttemptAt": "2027-01-01T10:08:41Z",
+      "lastAttemptAt": "2027-01-02T10:05:42Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     },
     "pubmed-specialty": {
-      "lastError": "January1 partial: recovery ENTRY DATE2026-09-27\u20132027-01-01 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query cache2026-10-17\u20132026-12-31 too narrow; supplemental100-title ordinal page/source only, exact ranges and manual/final checks in daily-2027-01-01. Important primary-review holds persist; prior successfulThrough preserved.",
+      "lastError": "January2 partial: recovery ENTRY DATE2026-09-27\u20132027-01-02 E-utilities and identical official PubMedHTML failed search_service_web_run.open Internal Error/URL not accessible. Fresh exact-query current_discovery2026-10-17\u20132027-01-01 too narrow. Supplemental100-title ordinal page/source screened; exact ranges/timestamps and manual/twelve independent checks in daily-2027-01-02. Important primary-review holds persist; prior successfulThrough preserved.",
       "resultCount": 250,
-      "lastAttemptAt": "2027-01-01T10:08:41Z",
+      "lastAttemptAt": "2027-01-02T10:05:42Z",
       "lastSuccessfulAt": "2026-10-31T18:41:26Z",
       "successfulThrough": "2026-10-31"
     }
@@ -2570,9 +2597,9 @@
     "2026-10-19"
   ],
   "lastSuccessfulDeployment": {
-    "at": "2027-01-01T19:46:09.166932+00:00",
-    "commit": "848f02921a34c4fa58e5b9e0bbea4ae4de9bde17",
-    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/53189913338",
+    "at": "2027-01-02T13:31:24.911951+00:00",
+    "commit": "957f81046131d2e7a085a7e791759800da9af6d2",
+    "runUrl": "https://github.com/samermetri/em-weekly/actions/runs/53304058814",
     "url": "https://emweekly.samermetri.com/"
   },
   "lastSuccessfulResearchCheck": null
